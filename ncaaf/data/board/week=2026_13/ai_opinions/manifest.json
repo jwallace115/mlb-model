@@ -19784,5 +19784,265 @@
     "6f8b860fa7f8ce3ef4dd841450840e5f": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T230404Z.parquet",
+  "sha256": "66f73afc97d9e9e474e1379eb149d8cce4b4bb811420868c70fab7fe9fb642aa",
+  "logged_utc": "2026-11-28T23:04:04.250992+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.5,
+  "revised_rows": 4,
+  "oldest_source_age_min": 4.0,
+  "first_kickoff_utc": "2026-11-29T02:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T230006Z.parquet",
+   "inputs_digest": "{\"f825e4c4d512e1c0a6db6ac7d8bc0326\": \"d89e72e023a83b2f\", \"a2ecd43208cb856c8d882906463fdbec\": \"f13d460b42e1c748\"}",
+   "components": {
+    "f825e4c4d512e1c0a6db6ac7d8bc0326": {
+     "pinnacle_h2h": [
+      [
+       "Arizona State Sun Devils",
+       0,
+       269
+      ],
+      [
+       "Arizona Wildcats",
+       0,
+       -314
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona State Sun Devils",
+       9.5,
+       -101
+      ],
+      [
+       "Arizona Wildcats",
+       -9.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       52.0,
+       -106
+      ],
+      [
+       "Under",
+       52.0,
+       -110
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Heisman race for Week 12: Wake Forest's Gio Lopez ",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2307Z.parquet"
+    },
+    "a2ecd43208cb856c8d882906463fdbec": {
+     "pinnacle_h2h": [
+      [
+       "Nevada Wolf Pack",
+       0,
+       160
+      ],
+      [
+       "UNLV Rebels",
+       0,
+       -179
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Nevada Wolf Pack",
+       4.5,
+       -113
+      ],
+      [
+       "UNLV Rebels",
+       -4.5,
+       100
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -105
+      ],
+      [
+       "Under",
+       44.5,
+       -111
+      ]
+     ],
+     "news": [
+      "Take a 360-degree look at college football's iconi"
+     ],
+     "kalshi_snap": "snap_20261128T2307Z.parquet"
+    }
+   },
+   "triggers": {
+    "f825e4c4d512e1c0a6db6ac7d8bc0326": "anchor_prekick",
+    "a2ecd43208cb856c8d882906463fdbec": "anchor_prekick"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261128T231903Z.parquet",
+  "sha256": "53f61d0ecc29c19535721d8fe99db79c5dc7bf40a0e10a9738069b6e69098b2e",
+  "logged_utc": "2026-11-28T23:19:03.563505+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.833,
+  "revised_rows": 6,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-11-29T00:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T230006Z.parquet",
+   "inputs_digest": "{\"7f3768e75aa0ea31e6a30cff6cf631be\": \"10d4bc62158d9216\", \"0a1027a4edb364b492a3fee67086e8bc\": \"061b09eb3862b0b3\"}",
+   "components": {
+    "7f3768e75aa0ea31e6a30cff6cf631be": {
+     "pinnacle_h2h": [
+      [
+       "Indiana Hoosiers",
+       0,
+       -1945
+      ],
+      [
+       "Purdue Boilermakers",
+       0,
+       1203
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Indiana Hoosiers",
+       -23.5,
+       -109
+      ],
+      [
+       "Purdue Boilermakers",
+       23.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       52.5,
+       -114
+      ],
+      [
+       "Under",
+       52.5,
+       -103
+      ]
+     ],
+     "news": [
+      "2027 College Football Playoff National Championshi",
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Are Indiana's CFP hopes over after six-spot 'freef",
+      "Betting buzz: Big Ten's odds of national champion ",
+      "College football betting: Should you still bet on ",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "No. 12 Indiana ignoring the title talk and playoff",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "What qualities make the perfect coach? We're borro",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2307Z.parquet"
+    },
+    "0a1027a4edb364b492a3fee67086e8bc": {
+     "pinnacle_h2h": [
+      [
+       "Tennessee Volunteers",
+       0,
+       -529
+      ],
+      [
+       "Vanderbilt Commodores",
+       0,
+       424
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Tennessee Volunteers",
+       -13.5,
+       -109
+      ],
+      [
+       "Vanderbilt Commodores",
+       13.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.0,
+       -108
+      ],
+      [
+       "Under",
+       43.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "No. 7 Tennessee looks for win over Vanderbilt to h",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Taylor Davis reviews Vols' 'reinvented identity', ",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What SEC Championship contender issues could UGA f",
+      "What is the SEC Now crew thankful for?",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2307Z.parquet"
+    }
+   },
+   "triggers": {
+    "7f3768e75aa0ea31e6a30cff6cf631be": "anchor_close",
+    "0a1027a4edb364b492a3fee67086e8bc": "anchor_close"
+   }
+  }
  }
 ]
