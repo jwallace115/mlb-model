@@ -19234,5 +19234,146 @@
     "6f8b860fa7f8ce3ef4dd841450840e5f": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T210403Z.parquet",
+  "sha256": "ad4a041b8f9bf455a2fb00ee412b24d2a6da96c3b8e65517b935f5dfc53b4dca",
+  "logged_utc": "2026-11-28T21:04:03.707421+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 6,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-11-29T00:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T210008Z.parquet",
+   "inputs_digest": "{\"7f3768e75aa0ea31e6a30cff6cf631be\": \"8b2d27cd77f51e52\", \"0a1027a4edb364b492a3fee67086e8bc\": \"611737b7c20e66cb\"}",
+   "components": {
+    "7f3768e75aa0ea31e6a30cff6cf631be": {
+     "pinnacle_h2h": [
+      [
+       "Indiana Hoosiers",
+       0,
+       -1945
+      ],
+      [
+       "Purdue Boilermakers",
+       0,
+       1203
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Indiana Hoosiers",
+       -23.5,
+       -109
+      ],
+      [
+       "Purdue Boilermakers",
+       23.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       52.5,
+       -114
+      ],
+      [
+       "Under",
+       52.5,
+       -103
+      ]
+     ],
+     "news": [
+      "2027 College Football Playoff National Championshi",
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Are Indiana's CFP hopes over after six-spot 'freef",
+      "Betting buzz: Big Ten's odds of national champion ",
+      "College football betting: Should you still bet on ",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "No. 12 Indiana ignoring the title talk and playoff",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "What qualities make the perfect coach? We're borro",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2107Z.parquet"
+    },
+    "0a1027a4edb364b492a3fee67086e8bc": {
+     "pinnacle_h2h": [
+      [
+       "Tennessee Volunteers",
+       0,
+       -520
+      ],
+      [
+       "Vanderbilt Commodores",
+       0,
+       418
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Tennessee Volunteers",
+       -13.5,
+       -106
+      ],
+      [
+       "Vanderbilt Commodores",
+       13.5,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.0,
+       -108
+      ],
+      [
+       "Under",
+       43.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "No. 7 Tennessee looks for win over Vanderbilt to h",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Taylor Davis reviews Vols' 'reinvented identity', ",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What SEC Championship contender issues could UGA f",
+      "What is the SEC Now crew thankful for?",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "7f3768e75aa0ea31e6a30cff6cf631be": "anchor_prekick",
+    "0a1027a4edb364b492a3fee67086e8bc": "anchor_prekick"
+   }
+  }
  }
 ]
