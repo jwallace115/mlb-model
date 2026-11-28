@@ -19572,5 +19572,80 @@
     "6474599b7377102869153e25af140533": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T221905Z.parquet",
+  "sha256": "94b2e48f722fddbd11504dd20da73c635991205579a025aa52318b91b6b15e57",
+  "logged_utc": "2026-11-28T22:19:05.062635+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 19.0,
+  "first_kickoff_utc": "2026-11-28T23:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T220007Z.parquet",
+   "inputs_digest": "{\"fc256824e407a09580ec73661749dc2e\": \"f8c9b025c14e468a\"}",
+   "components": {
+    "fc256824e407a09580ec73661749dc2e": {
+     "pinnacle_h2h": [
+      [
+       "Boise State Broncos",
+       0,
+       -1503
+      ],
+      [
+       "Colorado State Rams",
+       0,
+       989
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Boise State Broncos",
+       -21.5,
+       -106
+      ],
+      [
+       "Colorado State Rams",
+       21.5,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       77.0,
+       -113
+      ],
+      [
+       "Under",
+       77.0,
+       -103
+      ]
+     ],
+     "news": [
+      "Inside the Pac-12's flex schedule decision to boos",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2207Z.parquet"
+    }
+   },
+   "triggers": {
+    "fc256824e407a09580ec73661749dc2e": "anchor_close"
+   }
+  }
  }
 ]
