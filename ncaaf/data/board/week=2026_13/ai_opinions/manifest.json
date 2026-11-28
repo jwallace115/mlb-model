@@ -19375,5 +19375,202 @@
     "0a1027a4edb364b492a3fee67086e8bc": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T213404Z.parquet",
+  "sha256": "dd97635353bf650cd8bd03019b1bb4dd0bbfa47a5f9b33174c0d770ed4bb6cff",
+  "logged_utc": "2026-11-28T21:34:04.028317+00:00",
+  "rows": 9,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 3,
+  "no_view_share": 0.778,
+  "revised_rows": 6,
+  "oldest_source_age_min": 4.0,
+  "first_kickoff_utc": "2026-11-29T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T213005Z.parquet",
+   "inputs_digest": "{\"5f74ef6944e660a91381ecf388633c69\": \"d496d83013df442d\", \"a61934112cd5b5c35c2887f1365af5ec\": \"5fadc98b7330ab0d\", \"6474599b7377102869153e25af140533\": \"33a125997a9ed0d9\"}",
+   "components": {
+    "5f74ef6944e660a91381ecf388633c69": {
+     "pinnacle_h2h": [
+      [
+       "Alabama Crimson Tide",
+       0,
+       -589
+      ],
+      [
+       "Auburn Tigers",
+       0,
+       465
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Alabama Crimson Tide",
+       -14.0,
+       -108
+      ],
+      [
+       "Auburn Tigers",
+       14.0,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       52.0,
+       -105
+      ],
+      [
+       "Under",
+       52.0,
+       -111
+      ]
+     ],
+     "news": [
+      "2027 College Football Playoff National Championshi",
+      "Best friends Pat Surtain II, Jaylen Waddle ecstati",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB: Week 13 ABC Tripleheader",
+      "Future Headlines: Stein downs alma mater, Sellers ",
+      "Greg Byrne shares wise words from Nick Saban, talk",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "Kalen DeBoer details what makes Rivalry Week so sp",
+      "Matt Barrie analyzes the weight of upcoming Iron B",
+      "Resurgent Auburn tries to end a 6-game skid agains",
+      "Russell sits down with Harper ahead of his first I",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Taylor Hicks explains new song 'Iron Bowl Dreams'",
+      "Tiering the CFP favorites: Who's actually built to",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What SEC Championship contender issues could UGA f",
+      "What qualities make the perfect coach? We're borro",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2137Z.parquet"
+    },
+    "a61934112cd5b5c35c2887f1365af5ec": {
+     "pinnacle_h2h": [
+      [
+       "California Golden Bears",
+       0,
+       294
+      ],
+      [
+       "Pittsburgh Panthers",
+       0,
+       -347
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "California Golden Bears",
+       9.5,
+       -109
+      ],
+      [
+       "Pittsburgh Panthers",
+       -9.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.5,
+       -105
+      ],
+      [
+       "Under",
+       47.5,
+       -111
+      ]
+     ],
+     "news": [
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T2137Z.parquet"
+    },
+    "6474599b7377102869153e25af140533": {
+     "pinnacle_h2h": [
+      [
+       "Oregon Ducks",
+       0,
+       -553
+      ],
+      [
+       "Washington Huskies",
+       0,
+       441
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Oregon Ducks",
+       -13.5,
+       -108
+      ],
+      [
+       "Washington Huskies",
+       13.5,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -115
+      ],
+      [
+       "Under",
+       51.5,
+       -101
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Betting buzz: Big Ten's odds of national champion ",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Take a 360-degree look at college football's iconi",
+      "Tiering the CFP favorites: Who's actually built to",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What qualities make the perfect coach? We're borro",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2137Z.parquet"
+    }
+   },
+   "triggers": {
+    "5f74ef6944e660a91381ecf388633c69": "anchor_prekick",
+    "a61934112cd5b5c35c2887f1365af5ec": "anchor_prekick",
+    "6474599b7377102869153e25af140533": "anchor_prekick"
+   }
+  }
  }
 ]
