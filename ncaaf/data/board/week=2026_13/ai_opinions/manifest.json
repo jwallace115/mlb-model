@@ -18881,5 +18881,80 @@
     "ab91c66dfce2e452eb546cde1cf61879": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T200404Z.parquet",
+  "sha256": "6ca6047ad30ed271c76ce37ee1160cf7af0095e696668c0bb7b1e68be2b2e595",
+  "logged_utc": "2026-11-28T20:04:04.104471+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-11-28T23:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T200008Z.parquet",
+   "inputs_digest": "{\"fc256824e407a09580ec73661749dc2e\": \"26b3f1ff590fbf58\"}",
+   "components": {
+    "fc256824e407a09580ec73661749dc2e": {
+     "pinnacle_h2h": [
+      [
+       "Boise State Broncos",
+       0,
+       -1432
+      ],
+      [
+       "Colorado State Rams",
+       0,
+       953
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Boise State Broncos",
+       -21.0,
+       -108
+      ],
+      [
+       "Colorado State Rams",
+       21.0,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       77.0,
+       -110
+      ],
+      [
+       "Under",
+       77.0,
+       -106
+      ]
+     ],
+     "news": [
+      "Inside the Pac-12's flex schedule decision to boos",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2007Z.parquet"
+    }
+   },
+   "triggers": {
+    "fc256824e407a09580ec73661749dc2e": "anchor_prekick"
+   }
+  }
  }
 ]

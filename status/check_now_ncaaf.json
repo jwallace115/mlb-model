@@ -1,25 +1,17 @@
 {
- "started_utc": "2026-11-28T19:19:03.512160+00:00",
- "finished_utc": "2026-11-28T19:36:11.887854+00:00",
+ "started_utc": "2026-11-28T20:04:04.104471+00:00",
+ "finished_utc": "2026-11-28T20:14:49.208273+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
  "triggers": [
   {
-   "game": "5f57756fa0d07d889a7a6727b6f5da2d",
-   "text": "anchor_close"
-  },
-  {
-   "game": "7da02c5fd7efe20c2f61f665def9cbef",
-   "text": "anchor_close"
-  },
-  {
-   "game": "f6a2121d820ed6135db2f9ea131c3115",
-   "text": "anchor_close"
+   "game": "fc256824e407a09580ec73661749dc2e",
+   "text": "anchor_prekick"
   }
  ],
- "games_read": 3,
- "frozen_file": "ai_opinions_20261128T191903Z.parquet",
- "spend_usd": 43.5115,
+ "games_read": 1,
+ "frozen_file": "ai_opinions_20261128T200404Z.parquet",
+ "spend_usd": 43.6447,
  "result": "COMPLETE"
 }
