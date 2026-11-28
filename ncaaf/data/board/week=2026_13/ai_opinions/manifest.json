@@ -18202,5 +18202,684 @@
     "f77049eaeb5b3c0945c4bc2790dda6e6": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T191903Z.parquet",
+  "sha256": "a42a101ad55838e27f1347229c3b0c4aa89f25cce743616e120b62ff046bbc50",
+  "logged_utc": "2026-11-28T19:19:03.512160+00:00",
+  "rows": 9,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 3,
+  "no_view_share": 0.778,
+  "revised_rows": 9,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-11-28T20:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T190010Z.parquet",
+   "inputs_digest": "{\"5f57756fa0d07d889a7a6727b6f5da2d\": \"48bc83d92642c798\", \"7da02c5fd7efe20c2f61f665def9cbef\": \"b1c5055a5298dc24\", \"f6a2121d820ed6135db2f9ea131c3115\": \"3cecdb7a70694f5c\"}",
+   "components": {
+    "5f57756fa0d07d889a7a6727b6f5da2d": {
+     "pinnacle_h2h": [
+      [
+       "Arkansas State Red Wolves",
+       0,
+       -164
+      ],
+      [
+       "Troy Trojans",
+       0,
+       148
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arkansas State Red Wolves",
+       -3.5,
+       100
+      ],
+      [
+       "Troy Trojans",
+       3.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.0,
+       -111
+      ],
+      [
+       "Under",
+       47.0,
+       -105
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T1907Z.parquet"
+    },
+    "7da02c5fd7efe20c2f61f665def9cbef": {
+     "pinnacle_h2h": [
+      [
+       "Clemson Tigers",
+       0,
+       223
+      ],
+      [
+       "South Carolina Gamecocks",
+       0,
+       -255
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Clemson Tigers",
+       7.0,
+       -110
+      ],
+      [
+       "South Carolina Gamecocks",
+       -7.0,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.0,
+       -107
+      ],
+      [
+       "Under",
+       43.0,
+       -109
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Future Headlines: Stein downs alma mater, Sellers ",
+      "Gamecock's Shane Beamer previews challenge with AC",
+      "Heisman race for Week 12: Wake Forest's Gio Lopez ",
+      "How every 2027 five-star college football prospect",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What is the SEC Now crew thankful for?",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T1907Z.parquet"
+    },
+    "f6a2121d820ed6135db2f9ea131c3115": {
+     "pinnacle_h2h": [
+      [
+       "Virginia Cavaliers",
+       0,
+       106
+      ],
+      [
+       "Virginia Tech Hokies",
+       0,
+       -117
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Virginia Cavaliers",
+       2.5,
+       -114
+      ],
+      [
+       "Virginia Tech Hokies",
+       -2.5,
+       102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.0,
+       -112
+      ],
+      [
+       "Under",
+       50.0,
+       -105
+      ]
+     ],
+     "news": [
+      "Best bets for Rivalry Week: Breaking down Michigan",
+      "Best bets for rivalry week: Breaking down Michigan",
+      "Miami tops Virginia Tech to clinch spot in ACC tit",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T1907Z.parquet"
+    }
+   },
+   "triggers": {
+    "5f57756fa0d07d889a7a6727b6f5da2d": "anchor_close",
+    "7da02c5fd7efe20c2f61f665def9cbef": "anchor_close",
+    "f6a2121d820ed6135db2f9ea131c3115": "anchor_close"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261128T194903Z.parquet",
+  "sha256": "950dad35de82b644861f018f36b1fd8b5c31d29ab278be35f4bf0d5ae4dafc5a",
+  "logged_utc": "2026-11-28T19:49:03.059777+00:00",
+  "rows": 29,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 10,
+  "no_view_share": 0.586,
+  "revised_rows": 26,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-11-28T20:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T193008Z.parquet",
+   "inputs_digest": "{\"7677bcc8f40717d8275f5fe3b5f5fb0e\": \"ffe83f7f9b027eea\", \"b34efc2b710eb260f25df93e02c86a0e\": \"29069740f3b1d205\", \"be399d75e553dc20697cf8f734b0f233\": \"160fbe234fa43a7d\", \"4a15b4432ef52d1717887e5badfdc0e3\": \"99508584dc47f1b5\", \"483beae9e865229fff02f961536b181e\": \"8b0a42515105a893\", \"a57feac04a5d9404de66cd40c004fa51\": \"7a460b8a301e4178\", \"eb0172d64d648f5f0697ee382c039564\": \"8c64b423746f0246\", \"e55fde0bfbebc4cfd4ccc010b0e858b4\": \"7f30045e7b1b7bb3\", \"20a5e90b65e1fec4a7be4a08260234a4\": \"e472392b15880bbc\", \"ab91c66dfce2e452eb546cde1cf61879\": \"b20d23e3d3921269\"}",
+   "components": {
+    "7677bcc8f40717d8275f5fe3b5f5fb0e": {
+     "pinnacle_h2h": [
+      [
+       "BYU Cougars",
+       0,
+       -783
+      ],
+      [
+       "Cincinnati Bearcats",
+       0,
+       589
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "BYU Cougars",
+       -17.5,
+       102
+      ],
+      [
+       "Cincinnati Bearcats",
+       17.5,
+       -115
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       54.0,
+       -103
+      ],
+      [
+       "Under",
+       54.0,
+       -113
+      ]
+     ],
+     "news": [
+      "Heisman race for Week 12: Wake Forest's Gio Lopez ",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "b34efc2b710eb260f25df93e02c86a0e": {
+     "pinnacle_h2h": [
+      [
+       "Bowling Green Falcons",
+       0,
+       -172
+      ],
+      [
+       "UMass Minutemen",
+       0,
+       155
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Bowling Green Falcons",
+       -3.5,
+       -108
+      ],
+      [
+       "UMass Minutemen",
+       3.5,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.0,
+       -110
+      ],
+      [
+       "Under",
+       41.0,
+       -106
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "be399d75e553dc20697cf8f734b0f233": {
+     "pinnacle_h2h": [
+      [
+       "Delaware Blue Hens",
+       0,
+       -142
+      ],
+      [
+       "Jacksonville State Gamecocks",
+       0,
+       129
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Delaware Blue Hens",
+       -3.0,
+       -103
+      ],
+      [
+       "Jacksonville State Gamecocks",
+       3.0,
+       -109
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       58.0,
+       -107
+      ],
+      [
+       "Under",
+       58.0,
+       -109
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "4a15b4432ef52d1717887e5badfdc0e3": {
+     "pinnacle_h2h": [
+      [
+       "Duke Blue Devils",
+       0,
+       498
+      ],
+      [
+       "Wake Forest Demon Deacons",
+       0,
+       -640
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Duke Blue Devils",
+       14.5,
+       -110
+      ],
+      [
+       "Wake Forest Demon Deacons",
+       -14.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -108
+      ],
+      [
+       "Under",
+       55.5,
+       -108
+      ]
+     ],
+     "news": [
+      "2026 'College GameDay' Week 13: Duke vs. Wake Fore",
+      "2027 College Football Playoff National Championshi",
+      "Heisman race for Week 12: Wake Forest's Gio Lopez ",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "No. 8 Wake Forest hosts Duke in heat of chase for ",
+      "Tiering the CFP favorites: Who's actually built to",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Viral couple from Wake Forest-Georgia Tech game sp",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Where is 'College GameDay'? 2026 schedule, locatio",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "483beae9e865229fff02f961536b181e": {
+     "pinnacle_spreads": [
+      [
+       "Georgia Bulldogs",
+       -36.5,
+       -107
+      ],
+      [
+       "Georgia Tech Yellow Jackets",
+       36.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -115
+      ],
+      [
+       "Under",
+       55.5,
+       -102
+      ]
+     ],
+     "news": [
+      "2027 College Football Playoff National Championshi",
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB: Week 13 ABC Tripleheader",
+      "Georgia defensive coordinator Glenn Schumann agree",
+      "Georgia remained at No. 1 in CFP rankings",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "No. 1 Georgia is looking to extend 8-game winning ",
+      "SEC Nation crew previews the final SEC Championshi",
+      "Tiering the CFP favorites: Who's actually built to",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Viral couple from Wake Forest-Georgia Tech game sp",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What SEC Championship contender issues could UGA f",
+      "What qualities make the perfect coach? We're borro",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "a57feac04a5d9404de66cd40c004fa51": {
+     "pinnacle_h2h": [
+      [
+       "Maryland Terrapins",
+       0,
+       277
+      ],
+      [
+       "Penn State Nittany Lions",
+       0,
+       -324
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Maryland Terrapins",
+       9.5,
+       -110
+      ],
+      [
+       "Penn State Nittany Lions",
+       -9.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.5,
+       -111
+      ],
+      [
+       "Under",
+       47.5,
+       -105
+      ]
+     ],
+     "news": [
+      "Betting buzz: Big Ten's odds of national champion ",
+      "Memphis' Charles Huff says he's not candidate for ",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "eb0172d64d648f5f0697ee382c039564": {
+     "pinnacle_h2h": [
+      [
+       "Northern Illinois Huskies",
+       0,
+       -212
+      ],
+      [
+       "UTEP Miners",
+       0,
+       188
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Northern Illinois Huskies",
+       -5.0,
+       -116
+      ],
+      [
+       "UTEP Miners",
+       5.0,
+       103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -107
+      ],
+      [
+       "Under",
+       51.5,
+       -109
+      ]
+     ],
+     "news": [
+      "Bottom 10 after Week 12: How the Bruins put the 'L",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Why UTEP-NIU is 2026's most unglamorous Game of th"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "e55fde0bfbebc4cfd4ccc010b0e858b4": {
+     "pinnacle_h2h": [
+      [
+       "SMU Mustangs",
+       0,
+       -289
+      ],
+      [
+       "Stanford Cardinal",
+       0,
+       250
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "SMU Mustangs",
+       -7.5,
+       100
+      ],
+      [
+       "Stanford Cardinal",
+       7.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       60.5,
+       -105
+      ],
+      [
+       "Under",
+       60.5,
+       -111
+      ]
+     ],
+     "news": [
+      "Sources: Stanford quarterback Davis Warren returni",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "20a5e90b65e1fec4a7be4a08260234a4": {
+     "pinnacle_h2h": [
+      [
+       "South Florida Bulls",
+       0,
+       -274
+      ],
+      [
+       "Tulane Green Wave",
+       0,
+       238
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "South Florida Bulls",
+       -7.0,
+       -106
+      ],
+      [
+       "Tulane Green Wave",
+       7.0,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -115
+      ],
+      [
+       "Under",
+       44.5,
+       -101
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    },
+    "ab91c66dfce2e452eb546cde1cf61879": {
+     "pinnacle_h2h": [
+      [
+       "UCLA Bruins",
+       0,
+       169
+      ],
+      [
+       "USC Trojans",
+       0,
+       -190
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "UCLA Bruins",
+       4.5,
+       -104
+      ],
+      [
+       "USC Trojans",
+       -4.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       45.5,
+       -109
+      ],
+      [
+       "Under",
+       45.5,
+       -107
+      ]
+     ],
+     "news": [
+      "2027 College Football Playoff National Championshi",
+      "Betting buzz: Big Ten's odds of national champion ",
+      "Bottom 10 after Week 12: How the Bruins put the 'L",
+      "Breaking down notable USC-UCLA football matchups t",
+      "College football Week 13: USC-UCLA tops schedule w",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "One-loss UCLA\u2019s Big Ten title bid meets USC in a r",
+      "Sources: UCLA QB Ty Dieffenbach likely available v",
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "USC band won't perform at UCLA football game after",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What qualities make the perfect coach? We're borro",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T1937Z.parquet"
+    }
+   },
+   "triggers": {
+    "7677bcc8f40717d8275f5fe3b5f5fb0e": "anchor_close",
+    "b34efc2b710eb260f25df93e02c86a0e": "anchor_close",
+    "be399d75e553dc20697cf8f734b0f233": "anchor_close",
+    "4a15b4432ef52d1717887e5badfdc0e3": "anchor_close",
+    "483beae9e865229fff02f961536b181e": "anchor_close",
+    "a57feac04a5d9404de66cd40c004fa51": "anchor_close",
+    "eb0172d64d648f5f0697ee382c039564": "anchor_close",
+    "e55fde0bfbebc4cfd4ccc010b0e858b4": "anchor_close",
+    "20a5e90b65e1fec4a7be4a08260234a4": "anchor_close",
+    "ab91c66dfce2e452eb546cde1cf61879": "anchor_close"
+   }
+  }
  }
 ]
