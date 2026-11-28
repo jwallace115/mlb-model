@@ -18956,5 +18956,283 @@
     "fc256824e407a09580ec73661749dc2e": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T201903Z.parquet",
+  "sha256": "650cfd5dad14f1384add95c6332589b7411e4803e3c30fe93c85bccbe553e21a",
+  "logged_utc": "2026-11-28T20:19:03.930185+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 6,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-11-28T21:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T200008Z.parquet",
+   "inputs_digest": "{\"7e42ee2b96752d8e1bc6fab8c0ad998f\": \"9e34794565ba89cc\", \"2e180a350fe1c67db1b12cf36a1c1324\": \"9fde9bb4065af720\"}",
+   "components": {
+    "7e42ee2b96752d8e1bc6fab8c0ad998f": {
+     "pinnacle_h2h": [
+      [
+       "North Texas Mean Green",
+       0,
+       -125
+      ],
+      [
+       "UAB Blazers",
+       0,
+       113
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "North Texas Mean Green",
+       -2.5,
+       -105
+      ],
+      [
+       "UAB Blazers",
+       2.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -106
+      ],
+      [
+       "Under",
+       44.5,
+       -110
+      ]
+     ],
+     "news": [
+      "Take a 360-degree look at college football's iconi",
+      "Who are the winningest college football coaches of"
+     ],
+     "kalshi_snap": "snap_20261128T2007Z.parquet"
+    },
+    "2e180a350fe1c67db1b12cf36a1c1324": {
+     "pinnacle_h2h": [
+      [
+       "Kansas Jayhawks",
+       0,
+       194
+      ],
+      [
+       "Oklahoma State Cowboys",
+       0,
+       -219
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Kansas Jayhawks",
+       5.5,
+       100
+      ],
+      [
+       "Oklahoma State Cowboys",
+       -5.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       65.0,
+       -112
+      ],
+      [
+       "Under",
+       65.0,
+       -104
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Sources: Oklahoma State extends Morris with new 6-",
+      "Take a 360-degree look at college football's iconi",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T2007Z.parquet"
+    }
+   },
+   "triggers": {
+    "7e42ee2b96752d8e1bc6fab8c0ad998f": "anchor_close",
+    "2e180a350fe1c67db1b12cf36a1c1324": "anchor_prekick"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261128T204903Z.parquet",
+  "sha256": "3a56e06771c43c86a6509e2bec4f4a4cd6e66644cdb5ed56ee1e7f82d4c4bb16",
+  "logged_utc": "2026-11-28T20:49:03.020849+00:00",
+  "rows": 9,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 3,
+  "no_view_share": 0.889,
+  "revised_rows": 6,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-11-28T21:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T203008Z.parquet",
+   "inputs_digest": "{\"0ebe196ce469f86aba61ded8de5fe9a8\": \"5bfeeefd3bf1b50b\", \"f77049eaeb5b3c0945c4bc2790dda6e6\": \"97e13d37532a73c0\", \"6f8b860fa7f8ce3ef4dd841450840e5f\": \"640b21fd63e2766d\"}",
+   "components": {
+    "0ebe196ce469f86aba61ded8de5fe9a8": {
+     "pinnacle_h2h": [
+      [
+       "Michigan State Spartans",
+       0,
+       -130
+      ],
+      [
+       "Rutgers Scarlet Knights",
+       0,
+       117
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Michigan State Spartans",
+       -2.5,
+       -110
+      ],
+      [
+       "Rutgers Scarlet Knights",
+       2.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       46.0,
+       -105
+      ],
+      [
+       "Under",
+       46.0,
+       -111
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Take a 360-degree look at college football's iconi",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T2037Z.parquet"
+    },
+    "f77049eaeb5b3c0945c4bc2790dda6e6": {
+     "pinnacle_h2h": [
+      [
+       "Missouri Tigers",
+       0,
+       -104
+      ],
+      [
+       "Oklahoma Sooners",
+       0,
+       -106
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Missouri Tigers",
+       1.0,
+       -113
+      ],
+      [
+       "Oklahoma Sooners",
+       -1.0,
+       100
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.5,
+       -114
+      ],
+      [
+       "Under",
+       41.5,
+       -102
+      ]
+     ],
+     "news": [
+      "Take a 360-degree look at college football's iconi",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Venables on how Mateer shows up as a role model fo",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2037Z.parquet"
+    },
+    "6f8b860fa7f8ce3ef4dd841450840e5f": {
+     "pinnacle_h2h": [
+      [
+       "San Diego State Aztecs",
+       0,
+       145
+      ],
+      [
+       "Washington State Cougars",
+       0,
+       -161
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "San Diego State Aztecs",
+       3.5,
+       -111
+      ],
+      [
+       "Washington State Cougars",
+       -3.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       46.0,
+       -117
+      ],
+      [
+       "Under",
+       46.0,
+       101
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T2037Z.parquet"
+    }
+   },
+   "triggers": {
+    "0ebe196ce469f86aba61ded8de5fe9a8": "anchor_close",
+    "f77049eaeb5b3c0945c4bc2790dda6e6": "anchor_close",
+    "6f8b860fa7f8ce3ef4dd841450840e5f": "anchor_prekick"
+   }
+  }
  }
 ]
