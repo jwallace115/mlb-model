@@ -19647,5 +19647,142 @@
     "fc256824e407a09580ec73661749dc2e": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T223405Z.parquet",
+  "sha256": "fb448db74754775918a8769f5e8bed824edd5d648e1078b5c28504e8bbbe89d5",
+  "logged_utc": "2026-11-28T22:34:05.917046+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 4.0,
+  "first_kickoff_utc": "2026-11-28T23:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T223007Z.parquet",
+   "inputs_digest": "{\"2e180a350fe1c67db1b12cf36a1c1324\": \"439a0fdd3f90d2ac\"}",
+   "components": {
+    "2e180a350fe1c67db1b12cf36a1c1324": {
+     "pinnacle_h2h": [
+      [
+       "Kansas Jayhawks",
+       0,
+       189
+      ],
+      [
+       "Oklahoma State Cowboys",
+       0,
+       -213
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Kansas Jayhawks",
+       5.5,
+       -104
+      ],
+      [
+       "Oklahoma State Cowboys",
+       -5.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       65.0,
+       -114
+      ],
+      [
+       "Under",
+       65.0,
+       -102
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Sources: Oklahoma State extends Morris with new 6-",
+      "Take a 360-degree look at college football's iconi",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T2237Z.parquet"
+    }
+   },
+   "triggers": {
+    "2e180a350fe1c67db1b12cf36a1c1324": "anchor_close"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261128T224903Z.parquet",
+  "sha256": "c6915328989d68fbd6e012753394a0bf8beb29503dd4cd91d3c6e7652fbf2102",
+  "logged_utc": "2026-11-28T22:49:03.538529+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 2,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-11-28T23:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T223007Z.parquet",
+   "inputs_digest": "{\"6f8b860fa7f8ce3ef4dd841450840e5f\": \"cc69f86633259d84\"}",
+   "components": {
+    "6f8b860fa7f8ce3ef4dd841450840e5f": {
+     "pinnacle_h2h": [
+      [
+       "San Diego State Aztecs",
+       0,
+       149
+      ],
+      [
+       "Washington State Cougars",
+       0,
+       -166
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "San Diego State Aztecs",
+       3.5,
+       -107
+      ],
+      [
+       "Washington State Cougars",
+       -3.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       46.0,
+       -118
+      ],
+      [
+       "Under",
+       46.0,
+       101
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T2237Z.parquet"
+    }
+   },
+   "triggers": {
+    "6f8b860fa7f8ce3ef4dd841450840e5f": "anchor_close"
+   }
+  }
  }
 ]
