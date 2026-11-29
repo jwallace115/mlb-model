@@ -1,29 +1,12 @@
 {
- "started_utc": "2026-11-29T13:17:04.161510+00:00",
- "finished_utc": "2026-11-29T13:23:52.347916+00:00",
+ "started_utc": "2026-11-29T13:47:03.331759+00:00",
+ "finished_utc": "2026-11-29T13:47:03.690243+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "6a05021bdb6bab24b9bb381ffff10f0c",
-   "text": "new_props: pull 2026-11-29T13:17:48.957790+00:00; injury_change: inj_Atlanta Falcons"
-  },
-  {
-   "game": "81a8fee5b649a3ad5ad59e9528f2f376",
-   "text": "line_move: pinnacle spreads Jacksonville Jaguars -14.5\u2192-13.5; line_move: pinnacle spreads Tennessee Titans 14.5\u219213.5"
-  },
-  {
-   "game": "69a1dbe9de3d3212c3a7a55be5d204ab",
-   "text": "new_props: pull 2026-11-29T13:17:48.957790+00:00; injury_change: inj_Arizona Cardinals"
-  },
-  {
-   "game": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-   "text": "new_props: pull 2026-11-29T13:17:48.957790+00:00; injury_change: inj_Carolina Panthers"
-  }
- ],
- "games_read": 4,
- "frozen_file": "ai_opinions_20261129T131704Z.parquet",
- "spend_usd": 45.663,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }
