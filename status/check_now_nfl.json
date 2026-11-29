@@ -1,12 +1,41 @@
 {
- "started_utc": "2026-11-29T00:17:03.818981+00:00",
- "finished_utc": "2026-11-29T00:17:04.203377+00:00",
+ "started_utc": "2026-11-29T00:47:04.149297+00:00",
+ "finished_utc": "2026-11-29T00:56:45.635958+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+   "text": "new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_Cincinnati Bengals; new_news: 1 availability items"
+  },
+  {
+   "game": "e9da808e36e1b7475698a57465ad4519",
+   "text": "new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_Indianapolis Colts; injury_change: inj_New York Giants"
+  },
+  {
+   "game": "81a8fee5b649a3ad5ad59e9528f2f376",
+   "text": "new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_Tennessee Titans"
+  },
+  {
+   "game": "5ea0e3ea5944b0ad5169f21c0787b331",
+   "text": "new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_Miami Dolphins; injury_change: inj_New York Jets"
+  },
+  {
+   "game": "c64ceba13ede564e8658693e3171e7f9",
+   "text": "ml_move: pinnacle novig 0.415\u21920.385; new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_New England Patriots; new_news: 1 availability items"
+  },
+  {
+   "game": "d68dced0b26726890b9c79bd19a5ffe5",
+   "text": "new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_San Francisco 49ers"
+  },
+  {
+   "game": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+   "text": "new_props: pull 2026-11-29T00:47:52.807305+00:00; injury_change: inj_Cleveland Browns; injury_change: inj_Las Vegas Raiders"
+  }
+ ],
+ "games_read": 7,
+ "frozen_file": "ai_opinions_20261129T004704Z.parquet",
+ "spend_usd": 44.2474,
+ "result": "COMPLETE"
 }
