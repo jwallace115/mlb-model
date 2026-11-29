@@ -16379,5 +16379,238 @@
     "eaa993c3d62d6b5aeb6142cdd7862fd5": "line_move: pinnacle totals Under 39.5\u219237.5; line_move: pinnacle totals Over 39.5\u219237.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T030203Z.parquet",
+  "sha256": "e87d67a40cfa0ac550e022e7001c6a472a7a306e0702f7088b24eaf9ae8a28b0",
+  "logged_utc": "2026-11-29T03:02:03.658771+00:00",
+  "rows": 115,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.939,
+  "revised_rows": 64,
+  "oldest_source_age_min": 6284.0,
+  "first_kickoff_utc": "2026-11-30T01:20:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T030008Z.parquet",
+   "inputs_digest": "{\"eaa993c3d62d6b5aeb6142cdd7862fd5\": \"eb260fc45ac2445a\", \"2cdaecba7c0bff9b58a48a82e6ee17a7\": \"f38647e1858d7fbf\"}",
+   "components": {
+    "eaa993c3d62d6b5aeb6142cdd7862fd5": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Cleveland Browns",
+       0,
+       -260
+      ],
+      [
+       "Las Vegas Raiders",
+       0,
+       220
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Cleveland Browns",
+       -5.5,
+       -115
+      ],
+      [
+       "Las Vegas Raiders",
+       5.5,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       38.5,
+       -110
+      ],
+      [
+       "Under",
+       38.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Cleveland Browns",
+       0,
+       -234
+      ],
+      [
+       "Las Vegas Raiders",
+       0,
+       201
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Cleveland Browns",
+       -6.0,
+       -104
+      ],
+      [
+       "Las Vegas Raiders",
+       6.0,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.0,
+       -105
+      ],
+      [
+       "Under",
+       39.0,
+       -109
+      ]
+     ],
+     "props_ts": "2026-11-29T00:47:52.807305+00:00",
+     "inj_Cleveland Browns": "a38c9d69e4976eff",
+     "inj_Las Vegas Raiders": "568ab182ce03f924",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "A must-listen: KC Concepcion's powerful message on",
+      "Deshaun Watson and No. 1 pick Fernando Mendoza fac",
+      "Fernando Mendoza credits Tom Brady for his develop",
+      "How has Fernando Mendoza played in his first two s",
+      "KC Concepcion's special cleats",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11 arrivals: Tee Higgins pays homage to F",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "Raiders TE Brock Bowers (ankle) doesn't practice F",
+      "What Todd Monken's six keys reveal about the Brown",
+      "Will Brock Bowers make the field on Sunday?"
+     ],
+     "kalshi_snap": "snap_20261129T0235Z.parquet"
+    },
+    "2cdaecba7c0bff9b58a48a82e6ee17a7": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       145
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       -170
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Carolina Panthers",
+       3.0,
+       -115
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       -3.0,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       43.5,
+       -115
+      ],
+      [
+       "Under",
+       43.5,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       147
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       -168
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Carolina Panthers",
+       3.0,
+       -104
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       -3.0,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.5,
+       -114
+      ],
+      [
+       "Under",
+       43.5,
+       -101
+      ]
+     ],
+     "props_ts": "2026-11-28T14:00:11.876522+00:00",
+     "inj_Tampa Bay Buccaneers": "d9886dde113a60ca",
+     "inj_Carolina Panthers": "8fd2c38272d4a6c8",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Buccaneers will need more from Baker Mayfield and ",
+      "Chuba Hubbard explains how Dave Canales has change",
+      "Chuba Hubbard makes the difference again in anothe",
+      "Commanders' Jayden Daniels-themed post aimed at Be",
+      "How Panthers rookie's big play became an all-timer",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11 arrivals: Tee Higgins pays homage to F",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "Panthers OLB Patrick Jones II (ankle) out vs. Bucc",
+      "Panthers face decision on Jonathon Brooks' return",
+      "Panthers look to rebound against the Buccaneers",
+      "Playoff hero Patrick Jeffers is now in the ESPN fa"
+     ],
+     "kalshi_snap": "snap_20261129T0235Z.parquet"
+    }
+   },
+   "triggers": {
+    "eaa993c3d62d6b5aeb6142cdd7862fd5": "line_move: pinnacle totals Under 37.5\u219239.0; line_move: pinnacle totals Over 37.5\u219239.0",
+    "2cdaecba7c0bff9b58a48a82e6ee17a7": "horizon_entry: kick in 46h, no prior read"
+   }
+  }
  }
 ]
