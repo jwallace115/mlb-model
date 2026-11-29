@@ -20044,5 +20044,315 @@
     "0a1027a4edb364b492a3fee67086e8bc": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T233403Z.parquet",
+  "sha256": "15c519b05fb1fad82910e887a26713b1b87c4045bc6751812c7264b7b0ecc9f4",
+  "logged_utc": "2026-11-28T23:34:03.838903+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.5,
+  "revised_rows": 6,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-11-29T02:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T233007Z.parquet",
+   "inputs_digest": "{\"3ed1c65f3b2b8392d0ca7c806c559898\": \"8c89474e9f773a9b\", \"8e7c8bc1e0c6b7514f811010faaec76d\": \"0ab5f1f7c39dea41\"}",
+   "components": {
+    "3ed1c65f3b2b8392d0ca7c806c559898": {
+     "pinnacle_h2h": [
+      [
+       "Baylor Bears",
+       0,
+       144
+      ],
+      [
+       "Houston Cougars",
+       0,
+       -160
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Baylor Bears",
+       3.5,
+       -114
+      ],
+      [
+       "Houston Cougars",
+       -3.5,
+       101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       56.5,
+       -112
+      ],
+      [
+       "Under",
+       56.5,
+       -104
+      ]
+     ],
+     "news": [
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "Houston, rivalry color rushes lead top uniforms of",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2337Z.parquet"
+    },
+    "8e7c8bc1e0c6b7514f811010faaec76d": {
+     "pinnacle_h2h": [
+      [
+       "Texas State Bobcats",
+       0,
+       -278
+      ],
+      [
+       "Utah State Aggies",
+       0,
+       241
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas State Bobcats",
+       -7.0,
+       -112
+      ],
+      [
+       "Utah State Aggies",
+       7.0,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.0,
+       -111
+      ],
+      [
+       "Under",
+       53.0,
+       -105
+      ]
+     ],
+     "kalshi_snap": "snap_20261128T2337Z.parquet"
+    }
+   },
+   "triggers": {
+    "3ed1c65f3b2b8392d0ca7c806c559898": "anchor_prekick",
+    "8e7c8bc1e0c6b7514f811010faaec76d": "anchor_prekick"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261128T234904Z.parquet",
+  "sha256": "23d717147bb6a3650ad0151c1e870145dff3ab49fb12c7abe54bbc100107f396",
+  "logged_utc": "2026-11-28T23:49:04.691549+00:00",
+  "rows": 9,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 3,
+  "no_view_share": 0.444,
+  "revised_rows": 8,
+  "oldest_source_age_min": 19.0,
+  "first_kickoff_utc": "2026-11-29T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261128T233007Z.parquet",
+   "inputs_digest": "{\"5f74ef6944e660a91381ecf388633c69\": \"c7cbab6aed17c510\", \"a61934112cd5b5c35c2887f1365af5ec\": \"410afbc031efb2f7\", \"6474599b7377102869153e25af140533\": \"64e57e49dccdc98d\"}",
+   "components": {
+    "5f74ef6944e660a91381ecf388633c69": {
+     "pinnacle_h2h": [
+      [
+       "Alabama Crimson Tide",
+       0,
+       -535
+      ],
+      [
+       "Auburn Tigers",
+       0,
+       428
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Alabama Crimson Tide",
+       -13.5,
+       -104
+      ],
+      [
+       "Auburn Tigers",
+       13.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.0,
+       -103
+      ],
+      [
+       "Under",
+       53.0,
+       -114
+      ]
+     ],
+     "news": [
+      "2027 College Football Playoff National Championshi",
+      "Best friends Pat Surtain II, Jaylen Waddle ecstati",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB: Week 13 ABC Tripleheader",
+      "Future Headlines: Stein downs alma mater, Sellers ",
+      "Greg Byrne shares wise words from Nick Saban, talk",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "Kalen DeBoer details what makes Rivalry Week so sp",
+      "Matt Barrie analyzes the weight of upcoming Iron B",
+      "Resurgent Auburn tries to end a 6-game skid agains",
+      "Russell sits down with Harper ahead of his first I",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Taylor Hicks explains new song 'Iron Bowl Dreams'",
+      "Tiering the CFP favorites: Who's actually built to",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What SEC Championship contender issues could UGA f",
+      "What qualities make the perfect coach? We're borro",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2337Z.parquet"
+    },
+    "a61934112cd5b5c35c2887f1365af5ec": {
+     "pinnacle_h2h": [
+      [
+       "California Golden Bears",
+       0,
+       299
+      ],
+      [
+       "Pittsburgh Panthers",
+       0,
+       -354
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "California Golden Bears",
+       9.5,
+       -105
+      ],
+      [
+       "Pittsburgh Panthers",
+       -9.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       46.5,
+       -108
+      ],
+      [
+       "Under",
+       46.5,
+       -108
+      ]
+     ],
+     "news": [
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor"
+     ],
+     "kalshi_snap": "snap_20261128T2337Z.parquet"
+    },
+    "6474599b7377102869153e25af140533": {
+     "pinnacle_h2h": [
+      [
+       "Oregon Ducks",
+       0,
+       -560
+      ],
+      [
+       "Washington Huskies",
+       0,
+       445
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Oregon Ducks",
+       -13.5,
+       -110
+      ],
+      [
+       "Washington Huskies",
+       13.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -103
+      ],
+      [
+       "Under",
+       51.5,
+       -113
+      ]
+     ],
+     "news": [
+      "2027 NFL draft Big Board rankings: Mel Kiper's top",
+      "Betting buzz: Big Ten's odds of national champion ",
+      "How every 2027 five-star college football prospect",
+      "Indiana falls from 12-team field in 4th CFP rankin",
+      "Stephen A.: Indiana doesn't belong in 12-team CFP",
+      "Take a 360-degree look at college football's iconi",
+      "Tiering the CFP favorites: Who's actually built to",
+      "Top 25 betting lines: USC favored at UCLA, Texas d",
+      "Week 12 Anger Index: Indiana dropped how many spot",
+      "Week 13 Game Day Kickoff: Nothing compares to the ",
+      "What qualities make the perfect coach? We're borro",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble befor",
+      "Who's on the move? CFP committee's fourth top 25 a"
+     ],
+     "kalshi_snap": "snap_20261128T2337Z.parquet"
+    }
+   },
+   "triggers": {
+    "5f74ef6944e660a91381ecf388633c69": "anchor_close",
+    "a61934112cd5b5c35c2887f1365af5ec": "anchor_close",
+    "6474599b7377102869153e25af140533": "anchor_close"
+   }
+  }
  }
 ]

@@ -15016,5 +15016,135 @@
     "5ea0e3ea5944b0ad5169f21c0787b331": "new_props: pull 2026-11-28T19:03:12.364353+00:00; injury_change: inj_New York Jets"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261128T234703Z.parquet",
+  "sha256": "d8b796b3f6efe0859f08c85f30251cf6f4aded9d9d3378f45509ee03d457270d",
+  "logged_utc": "2026-11-28T23:47:03.556458+00:00",
+  "rows": 65,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.938,
+  "revised_rows": 64,
+  "oldest_source_age_min": 884.2,
+  "first_kickoff_utc": "2026-11-30T01:20:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261128T233007Z.parquet",
+   "inputs_digest": "{\"eaa993c3d62d6b5aeb6142cdd7862fd5\": \"979b506118337620\"}",
+   "components": {
+    "eaa993c3d62d6b5aeb6142cdd7862fd5": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Cleveland Browns",
+       0,
+       -260
+      ],
+      [
+       "Las Vegas Raiders",
+       0,
+       220
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Cleveland Browns",
+       -5.5,
+       -110
+      ],
+      [
+       "Las Vegas Raiders",
+       5.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       39.0,
+       -110
+      ],
+      [
+       "Under",
+       39.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Cleveland Browns",
+       0,
+       -259
+      ],
+      [
+       "Las Vegas Raiders",
+       0,
+       220
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Cleveland Browns",
+       -5.5,
+       -115
+      ],
+      [
+       "Las Vegas Raiders",
+       5.5,
+       102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.5,
+       -101
+      ],
+      [
+       "Under",
+       39.5,
+       -114
+      ]
+     ],
+     "props_ts": "2026-11-28T14:00:11.876522+00:00",
+     "inj_Cleveland Browns": "076d6753cb95bc85",
+     "inj_Las Vegas Raiders": "4f631c896a10ba69",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "A must-listen: KC Concepcion's powerful message on",
+      "Deshaun Watson and No. 1 pick Fernando Mendoza fac",
+      "How has Fernando Mendoza played in his first two s",
+      "KC Concepcion's special cleats",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11 arrivals: George Kittle rocks luchador",
+      "NFL Week 11 arrivals: Tee Higgins pays homage to F",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL players with most at stake over rest of 2026: ",
+      "Raiders TE Brock Bowers (ankle) doesn't practice F",
+      "What Todd Monken's six keys reveal about the Brown",
+      "Will Brock Bowers make the field on Sunday?"
+     ],
+     "kalshi_snap": "snap_20261128T2335Z.parquet"
+    }
+   },
+   "triggers": {
+    "eaa993c3d62d6b5aeb6142cdd7862fd5": "line_move: hardrockbet_fl spreads Cleveland Browns -4.5\u2192-5.5; line_move: hardrockbet_fl spreads Las Vegas Raiders 4.5\u21925.5; line_move: pinnacle spreads Cleveland Browns -4.5\u2192-5.5; line_move: pinnacle spreads Las Vegas Raiders 4.5\u21925.5"
+   }
+  }
  }
 ]
