@@ -1,0 +1,145 @@
+packet built 2026-11-29T14:32Z | snap snap_20261129T143007Z.parquet | props pull 2026-11-29T07:32 | kalshi snap_20261129T1405Z.parquet | injuries injuries_20261129T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: line_move: pinnacle totals Over 48.5→47.5; line_move: pinnacle totals Under 48.5→47.5
+######## Tennessee Titans @ Jacksonville Jaguars  kick 11-29T18:00Z
+  HR ML: Jaguars -1100 / Titans +650 (no-vig home 0.873) | Pinnacle no-vig home 0.872
+  HR spread: Jaguars -14 -110 / Titans +14 -110 | Pinnacle Jaguars -13.5 (-110) | HR open -14.5 (20261124)
+  HR total: 48 O-110/U-110 | Pinnacle 47.5 O-108/U-104 | HR open 47.5
+  Kalshi ML [('Tennessee wins', 0.12, 1083260), ('Jacksonville wins', 0.89, 416884)] | spread [('Jacksonville wins by over 14.5 points?', 0.46, 119898), ('Jacksonville wins by over 13.5 points?', 0.52, 77779)] | total [('Full Game: over 47.5 points scored?', 0.51, 50541), ('Full Game: over 48.5 points scored?', 0.46, 58526)]
+  -- Tennessee Titans injuries (20261129T1230)
+     Inju G  Fernando Carmona: Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.
+     Out  S  Terrell Burgess: Burgess (knee) has been ruled out ahead of Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.
+     Out  CB Cor'Dale Flott: Flott (neck) has been ruled out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.
+     Acti TE Kylen Granson: Granson logged all 16 of his snaps on special teams in Sunday's 51-30 loss to the Cowboys.
+     Acti TE David Martin-Robinson: Martin-Robinson played all but one of his 24 snaps on special teams in Sunday's 51-30 loss to the Cowboys.
+     Acti TE Daniel Bellinger: Bellinger made one catch for five yards in the Titans' 51-30 loss to the Cowboys on Sunday.
+     Acti WR Xavier Restrepo: Restrepo caught his lone target for five yards in Sunday's 51-30 loss to the Cowboys.
+     Acti RB Michael Carter: Carter reverted to the Titans' practice squad Monday, per the NFL's transaction log.
+     Acti WR Elic Ayomanor: Ayomanor caught all three of his targets for 27 yards in Sunday's loss to Dallas.
+     Acti TE Gunnar Helm: Helm caught two of three targets for 14 yards in Sunday's 51-30 loss to the Cowboys.
+     Acti WR Chimere Dike: Dike caught six of seven targets for 69 yards during Sunday's 51-30 loss to the Cowboys.
+     Acti WR Calvin Ridley: Ridley caught five of six targets for 68 yards and a touchdown during Sunday's 51-30 loss to the Cowboys.
+     news 11-27T00:25 NFL Week 12 arrivals: Chris Jones leads arrivals ahead of Chiefs-Bills
+     news 11-27T11:00 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 11-27T18:59 NFL Week 12 arrivals: Cameron Heyward leads arrivals ahead of Steelers-Broncos
+     news 11-28T00:29 Cor'Dale Flott out for Sunday's matchup vs. Jaguars
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+  -- Jacksonville Jaguars injuries (20261129T1230)
+     Acti WR Austin Trammell: The Jaguars elevated Trammell from the practice squad Saturday.
+     Ques C  Robert Hainsey: Hainsey (knee) is questionable for Sunday's game against the Titans.
+     Inju G  Patrick Mekari: Mekari (back) has been ruled out for Sunday's game against the Titans.
+     Inju DE B.J. Green II: Green (forearm) has been ruled out for Sunday's game against the Titans.
+     Acti RB Chris Rodriguez Jr.: With Bhayshul Tuten (ankle/foot) ruled out, Rodriguez is slated to operate as the Jaguars' top backfield option for Sunday's AFC South tilt against th
+     Acti WR Brian Thomas Jr.: Thomas could handle a larger role Sunday against the Titans, as Demetrius Harvey of the Florida Times-Union reports that Parker Washington (shoulder) 
+     Acti WR Josh Cameron: Cameron is in line to handle a larger role Sunday against the Titans, as Demetrius Harvey of the Florida Times-Union reports that Parker Washington (s
+     Acti WR Jakobi Meyers: Meyers (ankle) doesn't have an injury designation for Sunday's game against the Titans, Ryan O'Halloran of the Florida Times-Union reports.
+     Out  RB Bhayshul Tuten: Tuten (ankle) wasn't spotted at Friday's practice, Demetrius Harvey of the Florida Times-Union reports.
+     Acti WR Travis Hunter: Head coach Liam Coen said Friday that it will be tough to pivot to an increased role for Hunter at wide receiver on short notice after Parker Washingt
+     Out  WR Parker Washington: Washington (shoulder) will be out for Sunday's game against the Titans and is considered week-to-week moving forward, Demetrius Harvey of the Florida 
+     Acti RB LeQuint Allen Jr.: Allen caught one pass for minus-1 yard in the Jaguars' 23-18 loss to the Giants on Sunday.
+     Acti TE Quintin Morris: Morris went without a target while logging 11 of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.
+     Acti TE Tanner Koziol: Koziol went without a target while playing four of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.
+     Acti TE Nate Boerkircher: Boerkircher didn't draw a target while playing 22 of the Jaguars' 72 snaps on offense in Sunday's 23-18 loss to the Giants.
+     Acti WR CJ Williams: 
+     news 11-27T18:59 NFL Week 12 arrivals: Cameron Heyward leads arrivals ahead of Steelers-Broncos
+     news 11-27T21:08 Jaguars' Parker Washington, Bhayshul Tuten both out Sunday
+     news 11-27T22:17 Why Josh Cameron should expect more playing time this weekend
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+     news 11-29T12:02 NFL expected to review catch rules again after recent controversial calls
+  -- props (pull 2026-11-29T07:32)
+     * Ameer Abdullah: atd 0.5 (+375), ruyd 19.5 (-110/-120)
+     * Brenton Strange: atd 0.5 (+195), recyd 39.5 (-115/-115), rec 3.5 (-150/+115)
+     * Brian Thomas Jr: atd 0.5 (+230), recyd 30.5 (-115/-115), rec 2.5 (-110/-120)
+     * Calvin Ridley: atd 0.5 (+700), recyd 11.5 (-120/-110), rec 1.5 (+160/-225)
+     * Cam Ward: atd 0.5 (+600), paatt 36.5 (-105/-125), cmp 21.5 (-130/+100), int 0.5 (-145/+115), patd 1.5 (+180/-260), payd 214.5 (-115/-115), ruyd 8.5 (-125/-105)
+     * Carnell Tate: atd 0.5 (+275), recyd 52.5 (-115/-115), rec 4.5 (-115/-115)
+     * Chimere Dike: atd 0.5 (+475), recyd 31.5 (-115/-115), rec 3.5 (+120/-155)
+     * Chris Rodriguez Jr.: atd 0.5 (-185), recyd 7.5 (-110/-120), rec 1.5 (+120/-155), ruatt 18.5 (-105/-125), ruyd 76.5 (-115/-115)
+     * Daniel Bellinger: atd 0.5 (+800), recyd 6.5 (-120/-110), rec 1.5 (+140/-190)
+     * Elic Ayomanor: atd 0.5 (+425), recyd 25.5 (-115/-115), rec 2.5 (+110/-140)
+     * Gunnar Helm: atd 0.5 (+400), recyd 21.5 (-115/-115), rec 2.5 (-165/+130)
+     * Jakobi Meyers: atd 0.5 (+115), recyd 68.5 (-115/-115), rec 4.5 (-140/+110)
+     * Josh Cameron: recyd 42.5 (-115/-115), rec 3.5 (+100/-130)
+     * LeQuint Allen Jr.: atd 0.5 (+600)
+     * Nate Boerkircher: atd 0.5 (+425), recyd 8.5 (-120/-110), rec 1.5 (+150/-200)
+     * Quintin Morris: atd 0.5 (+575)
+     * Tanner Koziol: atd 0.5 (+475)
+     * Tony Pollard: atd 0.5 (+115), recyd 17.5 (-110/-120), rec 3.5 (+120/-155), ruatt 14.5 (-115/-115), ruyd 52.5 (-115/-115)
+     * Travis Hunter: atd 0.5 (+350), recyd 13.5 (-110/-120), rec 1.5 (-130/+100)
+     * Trevor Lawrence: atd 0.5 (+325), paatt 30.5 (-110/-120), cmp 21.5 (-110/-120), int 0.5 (+120/-155), patd 2.5 (+135/-180), payd 257.5 (-115/-115), ruyd 8.5 (-115/-115)
+     * Xavier Restrepo: atd 0.5 (+1500), recyd 2.5 (-115/-115), rec 0.5 (-130/+100)
+
+  WHAT CHANGED: line_move: hardrockbet_fl totals Over 35.0→36.0; line_move: hardrockbet_fl totals Under 35.0→36.0; line_move: pinnacle totals Over 35.5→36.5; line_move: pinnacle totals Under 35.5→36.5
+######## New England Patriots @ Los Angeles Chargers  kick 11-29T21:05Z
+  HR ML: Chargers +150 / Patriots -180 (no-vig home 0.384) | Pinnacle no-vig home 0.375
+  HR spread: Chargers +3.5 -115 / Patriots -3.5 -105 | Pinnacle Chargers 3.5 (-118) | HR open -1.0 (20261124)
+  HR total: 36 O-110/U-110 | Pinnacle 36.5 O-103/U-109 | HR open 35.5
+  Kalshi ML [('New England wins', 0.61, 411496), ('Los Angeles C wins', 0.38, 281969)] | spread [('New England wins by over 3.5 points?', 0.46, 30257), ('New England wins by over 4.5 points?', 0.41, 649)] | total [('Full Game: over 36.5 points scored?', 0.49, 655870), ('Full Game: over 37.5 points scored?', 0.46, 3873)]
+  -- New England Patriots injuries (20261129T1230)
+     Ques G  Alijah Vera-Tucker: The Patriots activated Vera-Tucker (hamstring) from injured reserve Saturday.
+     Inju WR A.J. Brown: The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports.
+     Ques OL Walter Rouse: Rouse (concussion) is officially listed as questionable for Sunday's game against the Chargers.
+     Ques DT Christian Barmore: Barmore (knee) is questionable for Sunday's game against the Chargers.
+     Ques FB Reggie Gilliam: Gilliam (knee) is questionable for Sunday's game against the Chargers.
+     Out  CB Carlton Davis III: Davis (knee) has been ruled out for Sunday's game against the Chargers, Evan Lazar of the Patriots' official site reports.
+     Acti WR DeMario Douglas: Douglas is set to maintain a prominent role Sunday against the Chargers, as A.J. Brown (hamstring) and Romeo Doubs (shoulder, IR) won't play.
+     Acti WR Mack Hollins: Hollins is set to work in a starting role Sunday against the Chargers, as A.J. Brown (hamstring) and Romeo Doubs (shoulder, IR) won't play.
+     Inju WR Romeo Doubs: Doubs (shoulder), who remains on injured reserve, has been ruled out for Sunday's game against the Chargers.
+     Acti RB Rhamondre Stevenson: Stevenson was not listed on the Patriots' practice report Wednesday.
+     Acti QB Tommy DeVito: Patriots head coach Mike Vrabel said Monday that DeVito is the team's starting quarterback, Mike Reiss of ESPN.com reports. "We're excited about that.
+     Out  QB Drake Maye: For now, Maye -- who suffered a fractured right fibula during a Week 10 loss to the Lions -- remains on the Patriots' 53-man roster rather than injure
+     Acti WR Kyle Williams: Williams failed to haul in his lone target during the Patriots' 35-10 loss to the Lions on Sunday in Munich.
+     Acti RB Lan Larison: Larison turned his lone carry into two yards and caught two of three targets for 15 yards and a touchdown during the Patriots' 35-10 loss to the Lions
+     Acti WR Efton Chism III: Chism did not catch his only target during the Patriots' 35-10 loss against the Lions in Munich in Week 10.
+     Acti TE Eli Raridon: Raridon caught his only target for six yards in Sunday's loss to the Lions in Munich.
+     Acti QB Behren Morton: 
+     Acti TE Hunter Henry: Henry caught two of three passes for 22 yards during the Patriots' 35-10 loss to the Lions on Sunday in Munich.
+     news 11-28T00:13 DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol
+     news 11-29T11:00 Ranking the top 10 individual offensive performances (non-QB) in Super Bowl history
+     news 11-29T11:00 Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now?
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+     news 11-29T12:03 Patriots star WR A.J. Brown placed on IR in latest setback
+  -- Los Angeles Chargers injuries (20261129T1230)
+     Ques S  Kendall Williamson: Williamson (calf) is questionable for Sunday's game against the Patriots.
+     Ques LB Tuli Tuipulotu: Tuipulotu (ankle) is listed as questionable for Sunday's game against the Patriots, Omar Navarro of the Chargers' official site reports.
+     Doub WR Brenen Thompson: Thompson (hamstring) is listed as doubtful for Sunday's game against the Patriots, Omar Navarro of the Chargers' official site reports.
+     Ques CB Tarheeb Still: Still (ankle) is officially listed as questionable for Sunday's game versus the Patriots, Omar Navarro of the Chargers' official site reports.
+     Doub LB Akheem Mesidor: Mesidor (ankle) is listed as doubtful for Sunday's game versus the Patriots, Omar Navarro of the Chargers' official site reports.
+     Out  LB Daiyan Henley: Henley (knee) is listed as out for Sunday's game versus New England, Omar Navarro of the Chargers' official site reports.
+     Acti QB DJ Uiagalelei: Uiagalelei will be the Chargers' starting quarterback against the Patriots on Sunday due to the absence of Justin Herbert (concussion), Mike Garafolo 
+     Out  QB Justin Herbert: Herbert (concussion) has been ruled out for Sunday's game against the Patriots.
+     Ques TE David Njoku: Njoku (shoulder) is listed as questionable for Sunday's game against New England.
+     Out  RB Keaton Mitchell: Mitchell (knee) has been ruled out for Sunday's game against the Patriots.
+     Inju CB Deane Leonard: The Chargers placed Leonard (groin) on injured reserve Thursday.
+     Acti QB Jake Browning: The Chargers signed Browning to their active roster Thursday.
+     Ques DT Dalvin Tomlinson: Tomlinson (knee) did not participate in Wednesday's practice.
+     Acti TE Oronde Gadsden: Gadsden went without a target while taking the field for 23 of the Chargers' 60 snaps on offense in Sunday's 27-24 loss to the Jets.
+     Acti TE Charlie Kolar: Kolar brought in his lone target for eight yards during the Chargers' 27-24 loss to the Jets on Sunday.
+     Acti WR Quentin Johnston: Johnston caught one of two targets for nine yards in Sunday's 27-24 loss to the Jets. He added one yard on one rushing attempt.
+     Acti RB Kimani Vidal: Vidal carried the ball seven times for 36 yards and caught both his targets for 18 yards in Sunday's 27-24 loss to the Jets.
+     Acti WR Tre' Harris: Harris caught both his targets for 28 yards in Sunday's 27-24 loss to the Jets.
+     Acti WR Ladd McConkey: McConkey caught five of eight targets for 37 yards and two touchdowns in Sunday's 27-24 loss to the Jets.
+     Acti RB Omarion Hampton: Hampton carried the ball 14 times for 89 yards and caught his only target for four yards in Sunday's 27-24 loss to the Jets.
+     news 11-27T18:59 NFL Week 12 arrivals: Cameron Heyward leads arrivals ahead of Steelers-Broncos
+     news 11-27T23:19 Patriots-Chargers will be battle of backup QBs for 2 of AFC's biggest disappointments
+     news 11-27T23:34 DJ Uiagalelei trying to not overthink first NFL start
+     news 11-28T00:13 DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+  -- props (pull 2026-11-29T07:32)
+     * Charlie Kolar: atd 0.5 (+650)
+     * Corey Kiner: atd 0.5 (+325), ruatt 7.5 (-130/+100), ruyd 27.5 (-115/-115)
+     * DJ Uiagalelei: atd 0.5 (+450), paatt 25.5 (-130/+100), cmp 15.5 (-105/-125), int 0.5 (-145/+110), patd 0.5 (-120/-110), payd 148.5 (-115/-115), ruyd 12.5 (-110/-120)
+     * DeMario Douglas: atd 0.5 (+425), recyd 24.5 (-115/-115), rec 2.5 (-125/-105)
+     * Efton Chism III: atd 0.5 (+600), recyd 12.5 (-115/-115), rec 1.5 (+100/-130)
+     * Eli Raridon: atd 0.5 (+475), recyd 16.5 (-115/-115), rec 1.5 (-165/+125)
+     * Hunter Henry: atd 0.5 (+375), recyd 23.5 (-115/-115), rec 2.5 (-125/-105)
+     * Kimani Vidal: atd 0.5 (+400), recyd 9.5 (-115/-115), rec 1.5 (-145/+115), ruyd 21.5 (-120/-110)
+     * Kyle Williams: atd 0.5 (+800), recyd 11.5 (-115/-115), rec 0.5 (-220/+155)
+     * Ladd McConkey: atd 0.5 (+425), recyd 36.5 (-115/-115), rec 3.5 (+105/-135)
+     * Mack Hollins: atd 0.5 (+400), recyd 27.5 (-115/-115), rec 2.5 (-125/-105)
+     * Omarion Hampton: atd 0.5 (+145), recyd 6.5 (-120/-110), rec 1.5 (+100/-130), ruatt 16.5 (-105/-125), ruyd 63.5 (-115/-115)
+     * Quentin Johnston: atd 0.5 (+700), recyd 18.5 (-110/-120), rec 1.5 (-125/-105)
+     * Rhamondre Stevenson: atd 0.5 (+110), recyd 14.5 (-110/-120), rec 2.5 (+105/-140), ruatt 13.5 (-120/-110), ruyd 48.5 (-120/-110)
+     * Tommy DeVito: atd 0.5 (+450), paatt 27.5 (-110/-120), cmp 17.5 (-110/-120), int 0.5 (-105/-125), patd 0.5 (-240/+170), payd 175.5 (-115/-115), ruyd 20.5 (-115/-115)
+     * Tre Harris: atd 0.5 (+525), recyd 22.5 (-120/-110), rec 2.5 (+110/-145)
