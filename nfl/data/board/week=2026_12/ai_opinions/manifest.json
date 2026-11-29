@@ -17799,5 +17799,138 @@
     "2cdaecba7c0bff9b58a48a82e6ee17a7": "new_props: pull 2026-11-29T07:32:53.828605+00:00; injury_change: inj_Tampa Bay Buccaneers; injury_change: inj_Carolina Panthers"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T121703Z.parquet",
+  "sha256": "9ccfde1fb5cba93bfc88754bc337ee69108df24bb70ad527c33747b3447aea10",
+  "logged_utc": "2026-11-29T12:17:03.378015+00:00",
+  "rows": 72,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.958,
+  "revised_rows": 66,
+  "oldest_source_age_min": 284.2,
+  "first_kickoff_utc": "2026-11-29T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T120009Z.parquet",
+   "inputs_digest": "{\"f7d3ae7a8fe2438cef7d7d7bc67e31db\": \"ed7bd880eee8644e\"}",
+   "components": {
+    "f7d3ae7a8fe2438cef7d7d7bc67e31db": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Cincinnati Bengals",
+       0,
+       -600
+      ],
+      [
+       "New Orleans Saints",
+       0,
+       425
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Cincinnati Bengals",
+       -9.5,
+       -115
+      ],
+      [
+       "New Orleans Saints",
+       9.5,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       47.5,
+       -115
+      ],
+      [
+       "Under",
+       47.5,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Cincinnati Bengals",
+       0,
+       -545
+      ],
+      [
+       "New Orleans Saints",
+       0,
+       418
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Cincinnati Bengals",
+       -10.5,
+       116
+      ],
+      [
+       "New Orleans Saints",
+       10.5,
+       -131
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       48.0,
+       -105
+      ],
+      [
+       "Under",
+       48.0,
+       -109
+      ]
+     ],
+     "props_ts": "2026-11-29T07:32:53.828605+00:00",
+     "inj_Cincinnati Bengals": "3db80a63f49b6ffb",
+     "inj_New Orleans Saints": "2df005d7827d572d",
+     "news": [
+      "2026 NFL awards tracker: Odds for MVP, Rookie of t",
+      "2027 NFL draft order projections for Round 1, chan",
+      "Bengals WR Tee Higgins dealing with 'sore' hamstri",
+      "Bengals activate Andrei Iosivas from IR",
+      "Bengals activate WR Andrei Iosivas from IR after m",
+      "Bengals look to get back on track when they host t",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How the Commanders slowed down the Bengals' offens",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL survivor power rankings: Why this is the week ",
+      "Saints rule TE Juwan Johnson out vs. Bengals; TE N",
+      "Tee Higgins questionable vs. Saints with hamstring",
+      "Why Bengals' 2025 first-rounder Stewart can't crac",
+      "Why Jordyn Tyson needs a big game for Saints",
+      "Why Stephen A. isn't counting out the Bengals afte",
+      "Will the Saints OL be at full strength for Sunday?"
+     ],
+     "kalshi_snap": "snap_20261129T0535Z.parquet"
+    }
+   },
+   "triggers": {
+    "f7d3ae7a8fe2438cef7d7d7bc67e31db": "line_move: hardrockbet_fl totals Under 48.5\u219247.5; line_move: hardrockbet_fl totals Over 48.5\u219247.5"
+   }
+  }
  }
 ]

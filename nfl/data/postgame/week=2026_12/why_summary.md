@@ -1,29 +1,33 @@
 # WHY Summary — Week 12
 
-Generated: 2026-11-28T12:47:33.994537+00:00
+Generated: 2026-11-29T12:09:53.319475+00:00
 
 
 ## Graded rows
 
 - ai_nfl / moneyline / L: 1
 - ai_nfl / moneyline / W: 1
-- ai_nfl / prop:int / L: 3
-- ai_nfl / prop:int / W: 5
-- ai_nfl / prop:pass_att / L: 22
+- ai_nfl / prop:int / L: 6
+- ai_nfl / prop:int / W: 6
+- ai_nfl / prop:pass_att / L: 30
 - ai_nfl / prop:pass_att / W: 24
-- ai_nfl / prop:pass_cmp / L: 14
-- ai_nfl / prop:pass_cmp / W: 3
-- ai_nfl / prop:pass_td / W: 3
+- ai_nfl / prop:pass_cmp / L: 16
+- ai_nfl / prop:pass_cmp / W: 4
+- ai_nfl / prop:pass_td / L: 1
+- ai_nfl / prop:pass_td / W: 4
 - ai_nfl / prop:pass_yds / L: 22
-- ai_nfl / prop:pass_yds / W: 24
-- ai_nfl / prop:rec / L: 20
-- ai_nfl / prop:rec / W: 20
-- ai_nfl / prop:rec_yds / L: 7
-- ai_nfl / prop:rec_yds / W: 20
-- ai_nfl / prop:rush_att / L: 24
-- ai_nfl / prop:rush_att / W: 23
-- ai_nfl / prop:rush_yds / L: 15
-- ai_nfl / prop:rush_yds / W: 12
+- ai_nfl / prop:pass_yds / V: 1
+- ai_nfl / prop:pass_yds / W: 39
+- ai_nfl / prop:rec / L: 27
+- ai_nfl / prop:rec / V: 1
+- ai_nfl / prop:rec / W: 29
+- ai_nfl / prop:rec_yds / L: 12
+- ai_nfl / prop:rec_yds / V: 1
+- ai_nfl / prop:rec_yds / W: 30
+- ai_nfl / prop:rush_att / L: 43
+- ai_nfl / prop:rush_att / W: 25
+- ai_nfl / prop:rush_yds / L: 17
+- ai_nfl / prop:rush_yds / W: 17
 - ai_nfl / spread / L: 5
 - ai_nfl / spread / P: 3
 - ai_nfl / spread / W: 8
@@ -32,38 +36,40 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 
 ## why_code_auto (losses)
 
-- SCRIPT: 52
-- EFFICIENCY: 41
-- ROLE_SHIFT: 28
+- SCRIPT: 84
+- EFFICIENCY: 45
+- ROLE_SHIFT: 34
 - SHARE_OTHER: 10
 - NOISE: 6
+- UNDEFINED: 2
 - TURNOVERS: 1
-- UNDEFINED: 1
 - UNRESOLVED: 1
 
 ## why_code_auto (wins)
 
-- SCRIPT: 69
+- SCRIPT: 76
+- EFFICIENCY: 47
 - TURNOVERS: 36
-- ROLE_SHIFT: 24
-- EFFICIENCY: 22
-- UNDEFINED: 7
+- ROLE_SHIFT: 27
+- UNDEFINED: 14
 - SHARE_OTHER: 5
 - NOISE: 1
 
 ## Thesis verdicts
 
-- thesis_source=freeze: 317 rows
+- thesis_source=freeze: 408 rows
 - thesis_source=nan: 0 rows
 
 ## Freeze-join accounting
 
-- Freeze-sourced thesis: 317
+- Freeze-sourced thesis: 408
 - Tag-map thesis: 0
 - No thesis: 0
 
-## Unresolved player names (1 rows)
+## Unresolved player names (4 rows)
 
+- Darnell Washington (2x): markets=['prop:rec_yds', 'prop:rec']
+- Aaron Rodgers (1x): markets=['prop:pass_yds']
 - Jaydn Ott (1x): markets=['prop:rush_yds']
 
 ## PBP vs official stat mismatches (2 rows)
@@ -74,7 +80,7 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 ## FLAGGED FOR THE TUESDAY READ
 
 
-### Top 20 picks (285 rows)
+### Top 20 picks (349 rows)
 
 - fe131f7afaf62a4a: total None → W
 - a652c0b3f012e4a9: prop:pass_att Jordan Love → W
@@ -223,10 +229,14 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - c733e4c4478822ba: prop:pass_att Dak Prescott → W
 - 1ada84a3127a68e6: prop:pass_cmp Joe Milton → L
 - bc98e34f01d41fdd: prop:pass_yds Joe Milton → L
+- 77e3555c83a3bd97: prop:pass_yds Aaron Rodgers → V
+- 46840a68b76337d8: prop:pass_yds Bo Nix → W
 - b81460bea91d7401: total None → W
 - d7c4809c03bf0230: prop:pass_att Matthew Stafford → W
 - 1768cf7f73057b0a: prop:pass_yds Jordan Love → W
 - 7958c56411b381bd: prop:rush_att Kaleb Johnson → L
+- b13244d4a6c3bf73: prop:pass_yds Mason Rudolph → W
+- 39afac4d93b8b079: prop:rush_att Jonah Coleman → L
 - 166ad57b271c934f: total None → W
 - 95f05aa7abd2cb09: prop:pass_att Matthew Stafford → W
 - 698951b8752fe281: prop:pass_yds Jordan Love → W
@@ -243,6 +253,9 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 5d35a51c62fde1ab: prop:pass_yds Joe Milton → L
 - 3f69c3396b259a01: prop:rush_yds Joe Milton → W
 - c7d608dc8242696e: total None → L
+- fb606e6fee9eefc7: prop:pass_yds Bo Nix → W
+- c6579cfdb8a175c6: prop:pass_yds Mason Rudolph → W
+- 60445fca695d2ff6: prop:rush_att Jaylen Warren → L
 - 0f5f9c37d6c21243: prop:pass_att Caleb Williams → L
 - ee50ec095bf42d32: prop:pass_cmp Caleb Williams → L
 - 513f62213809942f: prop:pass_yds Caleb Williams → L
@@ -263,6 +276,11 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 1dc9aa91b0816b95: prop:pass_yds Joe Milton → L
 - 78541faa28a8aced: prop:rush_att Javonte Williams → W
 - 257bf479fdc1084a: prop:rush_yds Joe Milton → W
+- 60e32ac6303b3df6: prop:int Mason Rudolph → L
+- cc9911abe89499dd: prop:pass_yds Mason Rudolph → W
+- 27ac767c3ba7b980: prop:rec Evan Engram → L
+- 4220dd2f769fcc4c: prop:rush_att Jaylen Warren → L
+- 79885c98dd84a6ae: prop:rush_att Jonah Coleman → L
 - d71218815d0392d5: prop:pass_att Caleb Williams → L
 - 8d017fd7139dafb6: prop:pass_yds Caleb Williams → L
 - 26b685a5a0c28718: spread None → L
@@ -276,6 +294,9 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 52e01963eb16265a: prop:pass_yds Joe Milton → L
 - d9ea4ba1b7122ff2: prop:rush_att Saquon Barkley → L
 - 29f54abcd0a8c75d: prop:rush_yds Joe Milton → W
+- 084d73ca77137668: prop:pass_att Bo Nix → L
+- 929797564b4179c8: prop:rush_att Jaylen Warren → L
+- 6c68c838359ea548: prop:rush_att Jonah Coleman → L
 - d0e42d569164544a: total None → W
 - 937c9bb62ed9709f: prop:int Jared Goff → L
 - fcc0bfede5f95b5d: prop:pass_td Jared Goff → W
@@ -289,6 +310,10 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 4223b2376bed803b: prop:pass_cmp Joe Milton → L
 - 1eb280cd3c3bc078: prop:rush_att Javonte Williams → W
 - ce9d14bad1a167d2: total None → L
+- 7cc837c9e82755cc: prop:pass_cmp Bo Nix → L
+- cbc92fe5d40df642: prop:pass_yds Bo Nix → W
+- 1eababc09bda94b2: prop:pass_yds Mason Rudolph → W
+- 97e313bb95e6d759: prop:rush_att Jonah Coleman → L
 - 953be4a76fb04f02: spread None → W
 - f564c8d0c55f2169: prop:pass_att Caleb Williams → L
 - f294ac89340f2997: prop:pass_att Jared Goff → L
@@ -309,9 +334,15 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 4fe93539fadab107: prop:pass_yds Caleb Williams → L
 - 4d14f6cb253d0040: prop:pass_yds Jared Goff → L
 - 285ece0e6fd75b81: prop:rush_att Jahmyr Gibbs → W
+- 137f25186b246849: prop:pass_att Bo Nix → L
+- 86dc7e4fd00c43a2: prop:pass_yds Mason Rudolph → W
+- a6040d99440722ec: prop:rush_att Jonah Coleman → L
 - 625bc4c1ea4b4701: spread None → W
 - c0124fa7daee4084: prop:pass_cmp Patrick Mahomes → L
 - 22ea0058de5f9a0f: total None → L
+- 813f0c68c525789b: prop:pass_yds Bo Nix → W
+- 6c93125bd1d6da0e: prop:pass_yds Mason Rudolph → W
+- 2a9646dff2420ed8: prop:rush_att Jonah Coleman → L
 - 81625de726c5d37b: prop:pass_att Dak Prescott → W
 - 583b98c72f491ce4: prop:pass_yds Joe Milton → L
 - 268d3a2a659db644: prop:rush_att Javonte Williams → W
@@ -348,7 +379,12 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 0fd51beff022ed68: prop:rec Rashee Rice → W
 - 97675dfddb2f0022: prop:rec Ty Johnson → W
 - 2984175dc5118377: prop:rec Xavier Worthy → W
+- cce2ea5615a5752d: prop:rec_yds Michael Pittman Jr. → W
+- 65647454fbd05237: prop:rush_att Jonah Coleman → L
 - 6f54006d9b8f1d9b: spread None → W
+- 2ca2c712b7f017aa: prop:pass_att Bo Nix → L
+- 5964f891fb5283c6: prop:pass_yds Mason Rudolph → W
+- a9125dc109523f5b: prop:rush_att Jonah Coleman → L
 - e208248faf6a5cd0: prop:pass_att Josh Allen → W
 - e0482b2dfd3acb8c: prop:pass_att Patrick Mahomes → L
 - 3391b237402b1cea: prop:rush_att James Cook → W
@@ -358,24 +394,58 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - b93a05a6ddff427b: prop:rush_att James Cook → W
 - 675c2ef7e4a0e3cb: prop:rush_att Josh Allen → L
 - 1c4f9706d91fb8cb: total None → W
+- 9a9b6a2a749df29a: prop:pass_att Bo Nix → L
+- 619b6173f61e4089: prop:pass_yds Mason Rudolph → W
+- c6d54a8615d42667: prop:rush_att Jonah Coleman → L
 - d1e6003b71bafcbe: total None → W
+- 48ca62b4bf794588: prop:pass_att Bo Nix → L
+- 03e5adcd86274832: prop:rush_att Jaylen Warren → L
+- 6e711fdeee36f9e0: prop:rush_att Jonah Coleman → L
 - 7f38f08c06d6a5a8: total None → W
+- 472ae6346215b1ec: prop:pass_cmp Mason Rudolph → W
+- c9667ad12b4d441d: prop:pass_td Bo Nix → W
+- 92c97c4ac5734228: prop:rec_yds Adam Trautman → L
+- d521a401b33db5b4: prop:rec_yds DK Metcalf → L
+- a5d1809ef138ffb1: prop:rec_yds Darnell Washington → V
+- 4853ab94c8d35dd5: prop:rec_yds Jaylen Warren → W
+- 44146360bc9a4918: prop:rec_yds Marvin Mims Jr. → W
+- e15001e7b904e6da: prop:rec_yds Michael Pittman Jr. → W
+- db313721d6b213e5: prop:rec_yds Pat Bryant → L
+- a699240f027c10d2: prop:rec_yds Roman Wilson → L
+- b01ee84c7c85d315: prop:rec Adam Trautman → L
+- d143ba1a194c52d9: prop:rec DK Metcalf → L
+- fbc00233fef02cd3: prop:rec Darnell Washington → V
+- e646401f72a53226: prop:rec Evan Engram → W
+- d1c03a1f7c6332a6: prop:rec Jaylen Warren → W
+- f30e1b350d40d54d: prop:rec Jonah Coleman → L
+- 862f6a11a9679e7d: prop:rec Michael Pittman Jr. → W
+- 53e14a88de93318e: prop:rec Pat Bryant → L
+- 1670ea8cbdb28866: prop:rec Roman Wilson → W
+- f58745c09db5d45d: prop:rec Troy Franklin → L
+- 6e40e5893fe88154: prop:int Mason Rudolph → L
+- ab8c7d1c8da7bf49: prop:pass_yds Mason Rudolph → W
+- b3a681e2e3011afc: prop:rush_att Jonah Coleman → L
+- b094b4fa1b8a38a0: prop:pass_att Bo Nix → L
+- 049b416ec727d35c: prop:pass_yds Mason Rudolph → W
+- 8e4e572269187bf1: prop:rec_yds Michael Pittman Jr. → W
+- 710b0c4fc680f0dc: prop:rush_att Jaylen Warren → L
+- e621de8c16067e2f: prop:rush_att Jonah Coleman → L
 - 5b8dfe2ca6e6f583: total None → W
 
 ### 10 largest-|ln(A/L)| losses (10 rows)
 
+- 27ac767c3ba7b980: prop:rec Evan Engram A=0.0 L=2.5 |ln|=5.521
 - 231f1bcf19dea9cb: prop:rec Saquon Barkley A=0.0 L=1.5 |ln|=5.011
 - 8f8be91cdf4500f9: prop:rush_yds Patrick Mahomes A=2.0 L=13.5 |ln|=1.910
 - 42528ffa59c52ca4: prop:rush_yds Patrick Mahomes A=2.0 L=9.5 |ln|=1.558
+- b01ee84c7c85d315: prop:rec Adam Trautman A=2.0 L=0.5 |ln|=1.386
+- 92c97c4ac5734228: prop:rec_yds Adam Trautman A=17.0 L=4.5 |ln|=1.329
 - b31a3eef30264f9c: prop:rush_att Saquon Barkley A=5.0 L=16.5 |ln|=1.194
 - d9ea4ba1b7122ff2: prop:rush_att Saquon Barkley A=5.0 L=16.5 |ln|=1.194
 - 88e09bf313336da6: prop:rush_att Saquon Barkley A=5.0 L=16.5 |ln|=1.194
 - 308a485c7935b467: prop:rec_yds DeVonta Smith A=200.0 L=65.5 |ln|=1.116
-- 660c5d4f9bb81d1e: prop:rush_att Blake Corum A=32.0 L=11.5 |ln|=1.023
-- 09888e5070c50ecf: prop:rec Rashee Rice A=2.0 L=4.5 |ln|=0.811
-- be2d43e7c6506c66: prop:rec Rashee Rice A=2.0 L=4.5 |ln|=0.811
 
-### AVAILABILITY / ROLE_SHIFT (52 rows)
+### AVAILABILITY / ROLE_SHIFT (61 rows)
 
 - 17d326ddf301e648: ROLE_SHIFT prop:rec Konata Mumpfield
 - d31d17ed0972fde8: ROLE_SHIFT prop:rush_att Kaleb Johnson
@@ -429,5 +499,14 @@ Generated: 2026-11-28T12:47:33.994537+00:00
 - 298f68aaf3f1e491: ROLE_SHIFT prop:rush_att Emmett Johnson
 - 01f3c1a60cacd2a4: ROLE_SHIFT prop:rush_yds Emmett Johnson
 - db56452928e3c241: ROLE_SHIFT prop:rush_att Emmett Johnson
+- 11fd2a5dbce9f9c2: ROLE_SHIFT prop:pass_att Mason Rudolph
+- 472ae6346215b1ec: ROLE_SHIFT prop:pass_cmp Mason Rudolph
+- 8bc01e31ae1ae3a5: ROLE_SHIFT prop:rec_yds Jonah Coleman
+- db313721d6b213e5: ROLE_SHIFT prop:rec_yds Pat Bryant
+- f30e1b350d40d54d: ROLE_SHIFT prop:rec Jonah Coleman
+- 53e14a88de93318e: ROLE_SHIFT prop:rec Pat Bryant
+- f58745c09db5d45d: ROLE_SHIFT prop:rec Troy Franklin
+- 1588c7b15cec452f: ROLE_SHIFT prop:rush_att Bo Nix
+- 7cfe3e41c925b33a: ROLE_SHIFT prop:rush_yds Bo Nix
 
-Total flagged: 347
+Total flagged: 420
