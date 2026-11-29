@@ -40,23 +40,23 @@
   "freeze_file": null
  },
  {
-  "sport": "ncaaf",
-  "window": "event",
-  "started_utc": "2026-11-28T23:57:03.625437+00:00",
-  "finished_utc": "2026-11-28T23:57:03.625437+00:00",
-  "result": "COMPLETE",
-  "step": "window_watch",
-  "message": "['anchor_close', 'anchor_close', 'anchor_close']",
-  "freeze_file": "ai_opinions_20261128T234904Z.parquet"
- },
- {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-11-28T23:57:36.884572+00:00",
-  "finished_utc": "2026-11-28T23:57:36.884572+00:00",
-  "result": "COMPLETE",
+  "started_utc": "2026-11-29T00:17:04.147671+00:00",
+  "finished_utc": "2026-11-29T00:17:04.147671+00:00",
+  "result": "no_triggers",
   "step": "window_watch",
-  "message": "['line_move: hardrockbet_fl spreads Cleveland Browns -4.5\u2192-5.5; line_move: hardrockbet_fl spreads Las Vegas Raiders 4.5\u21925.5; line_move: pinnacle spreads Cleveland Browns -4.5\u2192-5.5; line_move: pinnacle",
-  "freeze_file": "ai_opinions_20261128T234703Z.parquet"
+  "message": "",
+  "freeze_file": null
+ },
+ {
+  "sport": "ncaaf",
+  "window": "event",
+  "started_utc": "2026-11-29T00:24:33.732167+00:00",
+  "finished_utc": "2026-11-29T00:24:33.732167+00:00",
+  "result": "no_triggers",
+  "step": "window_watch",
+  "message": "",
+  "freeze_file": null
  }
 ]

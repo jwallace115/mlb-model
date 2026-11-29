@@ -20354,5 +20354,74 @@
     "6474599b7377102869153e25af140533": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T000403Z.parquet",
+  "sha256": "1cb0c14d588617f3592818b552914234d2dbfb2471f3453d387aa0272b703afd",
+  "logged_utc": "2026-11-29T00:04:03.924190+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 2,
+  "oldest_source_age_min": 3.6,
+  "first_kickoff_utc": "2026-11-29T03:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261129T000025Z.parquet",
+   "inputs_digest": "{\"59c0c40d83de9865c9f8da6344349353\": \"0ab4f6cb63471c23\"}",
+   "components": {
+    "59c0c40d83de9865c9f8da6344349353": {
+     "pinnacle_h2h": [
+      [
+       "Fresno State Bulldogs",
+       0,
+       -108
+      ],
+      [
+       "Oregon State Beavers",
+       0,
+       -102
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Fresno State Bulldogs",
+       1.0,
+       -115
+      ],
+      [
+       "Oregon State Beavers",
+       -1.0,
+       102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       58.5,
+       -116
+      ],
+      [
+       "Under",
+       58.5,
+       -101
+      ]
+     ],
+     "news": [
+      "Inside the Pac-12's flex schedule decision to boos",
+      "Take a 360-degree look at college football's iconi"
+     ],
+     "kalshi_snap": "snap_20261129T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "59c0c40d83de9865c9f8da6344349353": "anchor_prekick"
+   }
+  }
  }
 ]
