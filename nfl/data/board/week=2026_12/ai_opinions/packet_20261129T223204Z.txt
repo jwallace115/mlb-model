@@ -1,0 +1,68 @@
+packet built 2026-11-29T22:32Z | snap snap_20261129T223010Z.parquet | props pull 2026-11-29T18:33 | kalshi snap_20261129T2205Z.parquet | injuries injuries_20261129T1830Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: anchor_prekick
+######## Las Vegas Raiders @ Cleveland Browns  kick 11-30T01:20Z
+  HR ML: Browns -260 / Raiders +210 (no-vig home 0.691) | Pinnacle no-vig home 0.691
+  HR spread: Browns -6 -110 / Raiders +6 -110 | Pinnacle Browns -6.0 (-104) | HR open -4.5 (20261124)
+  HR total: 37.5 O-110/U-110 | Pinnacle 38.0 O+101/U-113 | HR open 41.0
+  Kalshi ML [('Las Vegas wins', 0.3, 926262), ('Cleveland wins', 0.69, 191505)] | spread [('Cleveland wins by over 6.5 points?', 0.48, 112190), ('Cleveland wins by over 5.5 points?', 0.53, 93395)] | total [('Full Game: over 37.5 points scored?', 0.51, 727668), ('Full Game: over 38.5 points scored?', 0.47, 405105)]
+  -- Las Vegas Raiders injuries (20261129T1830)
+     Ques TE Brock Bowers: Bowers (ankle/quadriceps) remains listed as questionable but is viewed as "unlikely" to play Sunday against the Browns, Ian Rapoport of NFL Network re
+     Out  CB Darrell Luter Jr.: Luter (knee) has been ruled out for Sunday night's game against the Browns, Sam Warren of The Athletic reports.
+     Inju G  Jackson Powers-Johnson: The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.
+     Inju DT Tim Keenan III: The Raiders placed Keenan (knee) on injured reserve Saturday.
+     Ques DE Patrick Johnson: The Raiders activated Johnson (neck) from injured reserve Saturday.
+     Acti TE Carter Runyon: The Raiders signed Runyon from the practice squad Saturday.
+     Out  DT Adam Butler: Butler (concussion) has been ruled out for Sunday night's game against the Browns, Sam Warren of The Athletic reports.
+     Out  DT Tonka Hemingway: Hemingway (stinger) has been ruled out for Sunday's game against the Browns, Scott Petrak of the Elyria Chronicle-Telegram reports.
+     Ques DT JJ Pegues: questionable
+     Acti WR Dareke Young: Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.
+     Acti TE Ian Thomas: Thomas caught his lone target for a 19-yard touchdown during the Raiders' 38-24 loss to the Broncos on Sunday.
+     Acti WR Malik Benson: 
+     Acti WR Jalen Nailor: Nailor caught one of five targets for 16 yards during Sunday's 38-24 loss to the Broncos.
+     Acti WR Tre Tucker: Tucker caught two of 10 targets for 50 yards during Sunday's 38-24 loss to the Broncos.
+     Acti RB Mike Washington Jr.: Washington turned nine carries into 42 yards during Sunday's 38-24 defeat in Denver.
+     Acti TE Michael Mayer: Mayer posted one catch (on four targets) for four yards during Sunday's 38-24 defeat at Denver.
+     Acti QB Fernando Mendoza: Mendoza was 18-for-37 passing for 267 yards, three touchdowns and one interception and had four carries for 22 yards during Sunday's 38-24 loss in Den
+     Acti RB Ashton Jeanty: Jeanty tallied 11 carries for 79 yards and gathered in five of eight targets for 90 yards and one touchdown during Sunday's 38-24 loss at Denver.
+     news 11-29T11:00 Ranking the top 10 individual offensive performances (non-QB) in Super Bowl history
+     news 11-29T11:25 Betting Raiders-Browns: Tips, analysis and top prop plays
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+     news 11-29T16:18 Week 12 NFL highlights: Best plays, moments, touchdowns, more
+     news 11-29T16:38 NFL Week 12 arrivals: Will Anderson Jr. leads arrivals ahead of Ravens-Texans
+  -- Cleveland Browns injuries (20261129T1830)
+     Ques WR Denzel Boston: Boston (quadriceps) remains listed as questionable for Sunday's game against the Raiders but is considered a "long shot" to play, barring a surprise, 
+     Acti TE Carsen Ryan: The Browns elevated Ryan from the practice squad Saturday.
+     Acti TE Zaire Mitchell-Paden: The Browns elevated Mitchell-Paden from the practice squad Saturday.
+     Acti RB Raheim Sanders: The Browns activated Sanders (hip) from injured reserve Saturday, and he does not carry an injury designation into Sunday's game against the Raiders.
+     Ques OT Austin Barber: Barber (knee) is listed as questionable for Sunday's game against the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.
+     Out  DE Derek Barnett: Barnett (hamstring) has been ruled out for Sunday night's game against the Raiders, Mary Kay Cabot of The Cleveland Plain Dealer reports.
+     Acti TE Blake Whiteheart: Whiteheart was listed as full participant in Cleveland's practice estimate Thursday, Sam Warren of The Athletic reports.
+     Acti TE Harold Fannin Jr.: Fannin (groin) was listed as a full practice participant on Thursday's injury report, Sam Warren of The Athletic reports.
+     Acti WR Malachi Corley: Corley caught all three of his targets for 37 yards in addition to returning two kicks for 51 yards during Cleveland's win over the Texans on Sunday.
+     Acti WR Tylan Wallace: Wallace caught both of his two targets for nine yards during Sunday's 27-24 win versus the Texans. He also recorded one tackle in kick coverage.
+     Acti QB Dillon Gabriel: 
+     Acti QB Taylen Green: 
+     Acti RB Dylan Sampson: Sampson rushed four times for six yards and caught four of six targets for 31 yards in Sunday's 27-24 win over the Texans.
+     Acti WR Jerry Jeudy: Jeudy recorded two catches on four targets for 74 yards in a 27-24 victory over the Texans on Sunday.
+     Acti WR KC Concepcion: Concepcion caught three of eight targets for 21 yards in Sunday's 27-24 win over Houston. He also gained six yards on one carry.
+     news 11-28T11:00 A must-listen: KC Concepcion's powerful message on stuttering
+     news 11-29T11:25 Betting Raiders-Browns: Tips, analysis and top prop plays
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+     news 11-29T16:38 NFL Week 12 arrivals: Will Anderson Jr. leads arrivals ahead of Ravens-Texans
+     news 11-29T17:30 Todd Monken defends Browns' decision to start Deshaun Watson
+  -- props (pull 2026-11-29T18:33)
+     * Ashton Jeanty: atd 0.5 (+190), recyd 31.5 (-115/-115), rec 3.5 (-120/-110), ruatt 12.5 (-110/-120), ruyd 43.5 (-115/-115)
+     * Deshaun Watson: atd 0.5 (+375), paatt 30.5 (-110/-120), cmp 17.5 (-130/+100), int 0.5 (+100/-130), patd 1.5 (+130/-175), payd 209.5 (-115/-115), ruatt 6.5 (-110/-120), ruyd 26.5 (-110/-120)
+     * Dylan Sampson: atd 0.5 (+425), recyd 22.5 (-115/-115), rec 3.5 (+130/-175), ruatt 5.5 (-110/-120), ruyd 19.5 (-120/-110)
+     * Fernando Mendoza: atd 0.5 (+525), paatt 30.5 (-115/-115), cmp 16.5 (-105/-125), int 0.5 (-150/+115), patd 0.5 (-200/+145), payd 186.5 (-115/-115), ruyd 16.5 (-115/-115)
+     * Harold Fannin Jr.: atd 0.5 (+170), recyd 50.5 (-115/-115), rec 4.5 (-120/-110)
+     * Jack Bech: atd 0.5 (+400), recyd 27.5 (-115/-115), rec 3.5 (+120/-160)
+     * Jalen Nailor: atd 0.5 (+650), recyd 14.5 (-115/-115), rec 1.5 (+125/-165)
+     * Jerry Jeudy: atd 0.5 (+300), recyd 29.5 (-115/-115), rec 2.5 (-105/-125)
+     * KC Concepcion: atd 0.5 (+195), recyd 44.5 (-115/-115), rec 3.5 (-165/+125), ruyd 2.5 (-125/-105)
+     * Michael Mayer: atd 0.5 (+325), recyd 26.5 (-115/-115), rec 2.5 (-140/+105)
+     * Mike Washington Jr.: atd 0.5 (+450), ruatt 9.5 (-110/-120), ruyd 31.5 (-110/-120)
+     * Quinshon Judkins: atd 0.5 (+110), recyd 7.5 (-115/-115), rec 1.5 (+115/-155), ruatt 16.5 (-105/-125), ruyd 62.5 (-115/-115)
+     * Tre Tucker: atd 0.5 (+450), recyd 31.5 (-115/-115), rec 2.5 (+105/-135)

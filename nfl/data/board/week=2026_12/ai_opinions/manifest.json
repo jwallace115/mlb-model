@@ -22188,5 +22188,136 @@
    "props": "data_2026_11_mac.parquet",
    "lines": "snap_20261129T220008Z.parquet"
   }
+ },
+ {
+  "file": "ai_opinions_20261129T223204Z.parquet",
+  "sha256": "e49591a4ce3d847eb1c93a90808e8e52ce7bb613d32515f2e5b0ae7681b251fc",
+  "logged_utc": "2026-11-29T22:32:04.972758+00:00",
+  "rows": 72,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.903,
+  "revised_rows": 67,
+  "oldest_source_age_min": 238.9,
+  "first_kickoff_utc": "2026-11-30T01:20:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T223010Z.parquet",
+   "inputs_digest": "{\"eaa993c3d62d6b5aeb6142cdd7862fd5\": \"772aa65503763b78\"}",
+   "components": {
+    "eaa993c3d62d6b5aeb6142cdd7862fd5": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Cleveland Browns",
+       0,
+       -260
+      ],
+      [
+       "Las Vegas Raiders",
+       0,
+       210
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Cleveland Browns",
+       -6.0,
+       -110
+      ],
+      [
+       "Las Vegas Raiders",
+       6.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       37.5,
+       -110
+      ],
+      [
+       "Under",
+       37.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Cleveland Browns",
+       0,
+       -245
+      ],
+      [
+       "Las Vegas Raiders",
+       0,
+       215
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Cleveland Browns",
+       -6.0,
+       -104
+      ],
+      [
+       "Las Vegas Raiders",
+       6.0,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       38.0,
+       101
+      ],
+      [
+       "Under",
+       38.0,
+       -113
+      ]
+     ],
+     "props_ts": "2026-11-29T18:33:09.295478+00:00",
+     "inj_Cleveland Browns": "52a3c8040bae2a92",
+     "inj_Las Vegas Raiders": "a6b04caea3cb52c2",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "A must-listen: KC Concepcion's powerful message on",
+      "Betting Raiders-Browns: Tips, analysis and top pro",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Deshaun Watson and No. 1 pick Fernando Mendoza fac",
+      "Fernando Mendoza credits Tom Brady for his develop",
+      "How has Fernando Mendoza played in his first two s",
+      "KC Concepcion's special cleats",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "Raiders TE Brock Bowers (ankle) doesn't practice F",
+      "Ranking the top 10 individual offensive performanc",
+      "Todd Monken defends Browns' decision to start Desh",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Will Brock Bowers make the field on Sunday?"
+     ],
+     "kalshi_snap": "snap_20261129T2235Z.parquet"
+    }
+   },
+   "triggers": {
+    "eaa993c3d62d6b5aeb6142cdd7862fd5": "anchor_prekick"
+   }
+  }
  }
 ]
