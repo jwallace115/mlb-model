@@ -1,33 +1,12 @@
 {
- "started_utc": "2026-11-29T17:17:05.170956+00:00",
- "finished_utc": "2026-11-29T17:22:22.539150+00:00",
+ "started_utc": "2026-11-29T17:47:04.966872+00:00",
+ "finished_utc": "2026-11-29T17:51:28.429759+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "6a05021bdb6bab24b9bb381ffff10f0c",
-   "text": "anchor_close"
-  },
-  {
-   "game": "60d0c074801985c1062795362a24200e",
-   "text": "anchor_close"
-  },
-  {
-   "game": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
-   "text": "anchor_close"
-  },
-  {
-   "game": "81a8fee5b649a3ad5ad59e9528f2f376",
-   "text": "anchor_close"
-  },
-  {
-   "game": "5ea0e3ea5944b0ad5169f21c0787b331",
-   "text": "anchor_close"
-  }
- ],
- "games_read": 5,
- "frozen_file": "ai_opinions_20261129T171705Z.parquet",
- "spend_usd": 46.7638,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }

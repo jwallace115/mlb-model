@@ -21157,5 +21157,137 @@
     "5ea0e3ea5944b0ad5169f21c0787b331": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T173204Z.parquet",
+  "sha256": "5a40fe0b786447257a5c48daab5fd31718e3399a6235a32306632dd4c65e6a29",
+  "logged_utc": "2026-11-29T17:32:04.133974+00:00",
+  "rows": 70,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.943,
+  "revised_rows": 66,
+  "oldest_source_age_min": 12.9,
+  "first_kickoff_utc": "2026-11-29T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T173007Z.parquet",
+   "inputs_digest": "{\"e9da808e36e1b7475698a57465ad4519\": \"b4bd45081eca8004\"}",
+   "components": {
+    "e9da808e36e1b7475698a57465ad4519": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Indianapolis Colts",
+       0,
+       195
+      ],
+      [
+       "New York Giants",
+       0,
+       -240
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Indianapolis Colts",
+       4.0,
+       -105
+      ],
+      [
+       "New York Giants",
+       -4.0,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       42.0,
+       -110
+      ],
+      [
+       "Under",
+       42.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Indianapolis Colts",
+       0,
+       180
+      ],
+      [
+       "New York Giants",
+       0,
+       -203
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Indianapolis Colts",
+       4.0,
+       -110
+      ],
+      [
+       "New York Giants",
+       -4.0,
+       100
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.0,
+       -101
+      ],
+      [
+       "Under",
+       42.0,
+       -111
+      ]
+     ],
+     "props_ts": "2026-11-29T17:32:54.767450+00:00",
+     "inj_Indianapolis Colts": "8bdb9020528a3cdb",
+     "inj_New York Giants": "8272ed3ff5186d0c",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Anthony Richardson gets another shot with Colts",
+      "Cam Skattebo remains Giants' 'best back'",
+      "Colts' Alec Pierce: 'Definitely a chance' to retur",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Giants favored heading into Colts matchup",
+      "Giants have plenty to be thankful for this Thanksg",
+      "How far can Jayden Daniels take the Commanders thi",
+      "How upsets in the 2026 NFL season have upended sur",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL survivor power rankings: Why this is the week ",
+      "QB Anthony Richardson hopes to follow J.J. McCarth",
+      "Seven things Solak thinks for NFL Week 12: Takes o",
+      "Shane Steichen discusses blocking out job speculat"
+     ],
+     "kalshi_snap": "snap_20261129T1705Z.parquet"
+    }
+   },
+   "triggers": {
+    "e9da808e36e1b7475698a57465ad4519": "injury_change: inj_Indianapolis Colts; injury_change: inj_New York Giants"
+   }
+  }
  }
 ]
