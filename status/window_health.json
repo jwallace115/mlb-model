@@ -40,23 +40,23 @@
   "freeze_file": null
  },
  {
-  "sport": "nfl",
+  "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-11-29T12:47:03.984796+00:00",
-  "finished_utc": "2026-11-29T12:47:03.984796+00:00",
+  "started_utc": "2026-11-29T13:19:03.874159+00:00",
+  "finished_utc": "2026-11-29T13:19:03.874159+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
   "freeze_file": null
  },
  {
-  "sport": "ncaaf",
+  "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-11-29T12:49:03.949447+00:00",
-  "finished_utc": "2026-11-29T12:49:03.949447+00:00",
-  "result": "no_triggers",
+  "started_utc": "2026-11-29T13:23:52.046417+00:00",
+  "finished_utc": "2026-11-29T13:23:52.046417+00:00",
+  "result": "COMPLETE",
   "step": "window_watch",
-  "message": "",
-  "freeze_file": null
+  "message": "['new_props: pull 2026-11-29T13:17:48.957790+00:00; injury_change: inj_Atlanta Falcons', 'line_move: pinnacle spreads Jacksonville Jaguars -14.5\u2192-13.5; line_move: pinnacle spreads Tennessee Titans 14.",
+  "freeze_file": "ai_opinions_20261129T131704Z.parquet"
  }
 ]

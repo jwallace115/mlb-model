@@ -1,0 +1,30 @@
+[
+  {
+    "game_id": "2e9a7d84e410bdc748e3ae873274abe8",
+    "game_date": "2026-11-29",
+    "sport": "NHL",
+    "home_team": "Chicago Blackhawks",
+    "away_team": "Minnesota Wild",
+    "commence_time": "2026-11-29T19:10:00Z",
+    "snapshot_type": "midmorning",
+    "total_line": 6.0,
+    "over_price": -105,
+    "under_price": -107,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-11-29T13:25:05.043917+00:00"
+  },
+  {
+    "game_id": "181ab785c9c2ca31d695c5e51238f74e",
+    "game_date": "2026-11-29",
+    "sport": "NHL",
+    "home_team": "Boston Bruins",
+    "away_team": "Vancouver Canucks",
+    "commence_time": "2026-11-29T22:00:00Z",
+    "snapshot_type": "midmorning",
+    "total_line": 6.5,
+    "over_price": -104,
+    "under_price": -108,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-11-29T13:25:05.043917+00:00"
+  }
+]
