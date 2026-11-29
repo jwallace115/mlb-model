@@ -20603,5 +20603,559 @@
     "eaa993c3d62d6b5aeb6142cdd7862fd5": "injury_change: inj_Cleveland Browns; injury_change: inj_Las Vegas Raiders"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T171705Z.parquet",
+  "sha256": "d716b217e1d777ada3dadb620144221170f99b47a2ee532e434baeaf1c2efdf8",
+  "logged_utc": "2026-11-29T17:17:05.170956+00:00",
+  "rows": 364,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 5,
+  "no_view_share": 0.956,
+  "revised_rows": 336,
+  "oldest_source_age_min": 29.2,
+  "first_kickoff_utc": "2026-11-29T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T170011Z.parquet",
+   "inputs_digest": "{\"6a05021bdb6bab24b9bb381ffff10f0c\": \"667d6307339ce448\", \"60d0c074801985c1062795362a24200e\": \"609be3ec7b71edc0\", \"f7d3ae7a8fe2438cef7d7d7bc67e31db\": \"9a80acef72aa2d9a\", \"81a8fee5b649a3ad5ad59e9528f2f376\": \"546d5f0208a9c326\", \"5ea0e3ea5944b0ad5169f21c0787b331\": \"e7f4d4952eb9173f\"}",
+   "components": {
+    "6a05021bdb6bab24b9bb381ffff10f0c": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Atlanta Falcons",
+       0,
+       260
+      ],
+      [
+       "Minnesota Vikings",
+       0,
+       -325
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Atlanta Falcons",
+       6.5,
+       -105
+      ],
+      [
+       "Minnesota Vikings",
+       -6.5,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       41.0,
+       -110
+      ],
+      [
+       "Under",
+       41.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Atlanta Falcons",
+       0,
+       258
+      ],
+      [
+       "Minnesota Vikings",
+       0,
+       -300
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Atlanta Falcons",
+       7.0,
+       -117
+      ],
+      [
+       "Minnesota Vikings",
+       -7.0,
+       106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.5,
+       -102
+      ],
+      [
+       "Under",
+       41.5,
+       -111
+      ]
+     ],
+     "props_ts": "2026-11-29T17:19:09.181066+00:00",
+     "inj_Minnesota Vikings": "0962383f2d473f0b",
+     "inj_Atlanta Falcons": "fc85a4cbe83d36b9",
+     "news": [
+      "'Give him the ball': Falcons focus on feeding Bija",
+      "2027 NFL draft order projections for Round 1, chan",
+      "Can Vikings' offense win when the defense doesn't ",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Falcons 'aware' of insinuations Pearce still tryin",
+      "Falcons release Tua Tagovailoa, ending veteran QB'",
+      "Falcons to play familiar face in Kirk Cousins",
+      "How can the Falcons utilize Bijan Robinson?",
+      "Kirk Cousins makes his home debut in his second ac",
+      "Kyler Murray moves to QB2",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL survivor power rankings: Why this is the week ",
+      "NFL's international plan: More games, new TV deal ",
+      "Pro Football Hall of Fame voters trim Class of 202",
+      "Return to Vikes sparks fiery Cousins",
+      "Seven things Solak thinks for NFL Week 12: Takes o",
+      "Vikings' Cousins says fiery demeanor part of leade"
+     ],
+     "kalshi_snap": "snap_20261129T1705Z.parquet"
+    },
+    "60d0c074801985c1062795362a24200e": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Baltimore Ravens",
+       0,
+       250
+      ],
+      [
+       "Houston Texans",
+       0,
+       -325
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Baltimore Ravens",
+       6.5,
+       -110
+      ],
+      [
+       "Houston Texans",
+       -6.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       47.5,
+       -110
+      ],
+      [
+       "Under",
+       47.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Baltimore Ravens",
+       0,
+       244
+      ],
+      [
+       "Houston Texans",
+       0,
+       -282
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Baltimore Ravens",
+       6.5,
+       -109
+      ],
+      [
+       "Houston Texans",
+       -6.5,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.5,
+       101
+      ],
+      [
+       "Under",
+       47.5,
+       -114
+      ]
+     ],
+     "props_ts": "2026-11-29T17:19:09.181066+00:00",
+     "inj_Houston Texans": "a62e1fdfa6fe63ca",
+     "inj_Baltimore Ravens": "d337707375af32f5",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Are trust issues to blame for the Ravens loss?",
+      "Chuba Hubbard makes the difference again in anothe",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How upsets in the 2026 NFL season have upended sur",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL survivor power rankings: Why this is the week ",
+      "RB Derrick Henry in concussion protocol but Ravens",
+      "Ravens cut punt returner LaJohntay Wester after hi",
+      "Ravens make some lineup changes",
+      "Ravens' Marlon Humphrey to return to lineup; role ",
+      "Ryans says Texans are focused on winning each week",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Vega Ioane has been ruled out for Sunday's game"
+     ],
+     "kalshi_snap": "snap_20261129T1705Z.parquet"
+    },
+    "f7d3ae7a8fe2438cef7d7d7bc67e31db": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Cincinnati Bengals",
+       0,
+       -525
+      ],
+      [
+       "New Orleans Saints",
+       0,
+       400
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Cincinnati Bengals",
+       -9.5,
+       -110
+      ],
+      [
+       "New Orleans Saints",
+       9.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       47.5,
+       -110
+      ],
+      [
+       "Under",
+       47.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Cincinnati Bengals",
+       0,
+       -465
+      ],
+      [
+       "New Orleans Saints",
+       0,
+       380
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Cincinnati Bengals",
+       -9.5,
+       104
+      ],
+      [
+       "New Orleans Saints",
+       9.5,
+       -115
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.5,
+       -104
+      ],
+      [
+       "Under",
+       47.5,
+       -108
+      ]
+     ],
+     "props_ts": "2026-11-29T17:19:09.181066+00:00",
+     "inj_Cincinnati Bengals": "76bbc42209e66ea8",
+     "inj_New Orleans Saints": "83a54f6b41995842",
+     "news": [
+      "2026 NFL awards tracker: Odds for MVP, Rookie of t",
+      "2027 NFL draft order projections for Round 1, chan",
+      "Bengals WR Tee Higgins dealing with 'sore' hamstri",
+      "Bengals activate Andrei Iosivas from IR",
+      "Bengals activate WR Andrei Iosivas from IR after m",
+      "Bengals look to get back on track when they host t",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How the Commanders slowed down the Bengals' offens",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL survivor power rankings: Why this is the week ",
+      "Saints rule TE Juwan Johnson out vs. Bengals; TE N",
+      "Tee Higgins questionable vs. Saints with hamstring",
+      "Why Bengals' 2025 first-rounder Stewart can't crac",
+      "Why Jordyn Tyson needs a big game for Saints",
+      "Why Stephen A. isn't counting out the Bengals afte",
+      "Will the Saints OL be at full strength for Sunday?"
+     ],
+     "kalshi_snap": "snap_20261129T1705Z.parquet"
+    },
+    "81a8fee5b649a3ad5ad59e9528f2f376": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Jacksonville Jaguars",
+       0,
+       -1100
+      ],
+      [
+       "Tennessee Titans",
+       0,
+       650
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Jacksonville Jaguars",
+       -14.0,
+       -110
+      ],
+      [
+       "Tennessee Titans",
+       14.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       47.5,
+       -110
+      ],
+      [
+       "Under",
+       47.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Jacksonville Jaguars",
+       0,
+       -886
+      ],
+      [
+       "Tennessee Titans",
+       0,
+       652
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville Jaguars",
+       -13.5,
+       -108
+      ],
+      [
+       "Tennessee Titans",
+       13.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.5,
+       100
+      ],
+      [
+       "Under",
+       47.5,
+       -112
+      ]
+     ],
+     "props_ts": "2026-11-29T17:19:09.181066+00:00",
+     "inj_Jacksonville Jaguars": "3ee8e35207156996",
+     "inj_Tennessee Titans": "12338121c46fd29e",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Cor'Dale Flott out for Sunday's matchup vs. Jaguar",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Jaguars WR Parker Washington (shoulder) is 'week-t",
+      "Jaguars are simplifying the operation in hopes of ",
+      "Jaguars' Parker Washington, Bhayshul Tuten both ou",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL expected to review catch rules again after rec",
+      "NFL survivor power rankings: Why this is the week ",
+      "NFL's international plan: More games, new TV deal ",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Titans need to simplify the defense",
+      "What will Jaguars do with Parker Washington out we",
+      "Why Josh Cameron should expect more playing time t",
+      "Will the Jaguars' home winning streak continue?"
+     ],
+     "kalshi_snap": "snap_20261129T1705Z.parquet"
+    },
+    "5ea0e3ea5944b0ad5169f21c0787b331": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Miami Dolphins",
+       0,
+       240
+      ],
+      [
+       "New York Jets",
+       0,
+       -300
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Miami Dolphins",
+       6.0,
+       -105
+      ],
+      [
+       "New York Jets",
+       -6.0,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       40.0,
+       -110
+      ],
+      [
+       "Under",
+       40.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Miami Dolphins",
+       0,
+       242
+      ],
+      [
+       "New York Jets",
+       0,
+       -279
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Miami Dolphins",
+       6.0,
+       105
+      ],
+      [
+       "New York Jets",
+       -6.0,
+       -116
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       40.0,
+       -102
+      ],
+      [
+       "Under",
+       40.0,
+       -111
+      ]
+     ],
+     "props_ts": "2026-11-29T17:19:09.181066+00:00",
+     "inj_Miami Dolphins": "c76b4ddbdde2c8b6",
+     "inj_New York Jets": "455cfd01dbadb987",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Can the Jets defense step up?",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "David Bailey on cusp on breaking Hugh Douglas' Jet",
+      "Dolphins aim to slow down Jets DE David Bailey",
+      "Dolphins playing host to Jets, as the NFL's younge",
+      "Jets still feeling effects of loss to Dolphins",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 11: Big takeaways, questions and fantasy ",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "The Aaron Rodgers-Steelers marriage was always bou"
+     ],
+     "kalshi_snap": "snap_20261129T1705Z.parquet"
+    }
+   },
+   "triggers": {
+    "6a05021bdb6bab24b9bb381ffff10f0c": "anchor_close",
+    "60d0c074801985c1062795362a24200e": "anchor_close",
+    "f7d3ae7a8fe2438cef7d7d7bc67e31db": "anchor_close",
+    "81a8fee5b649a3ad5ad59e9528f2f376": "anchor_close",
+    "5ea0e3ea5944b0ad5169f21c0787b331": "anchor_close"
+   }
+  }
  }
 ]

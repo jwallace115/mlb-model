@@ -42,8 +42,8 @@
  {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-11-29T16:49:04.113784+00:00",
-  "finished_utc": "2026-11-29T16:49:04.113784+00:00",
+  "started_utc": "2026-11-29T17:19:05.428970+00:00",
+  "finished_utc": "2026-11-29T17:19:05.428970+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
@@ -52,11 +52,11 @@
  {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-11-29T16:55:24.703309+00:00",
-  "finished_utc": "2026-11-29T16:55:24.703309+00:00",
+  "started_utc": "2026-11-29T17:22:22.495307+00:00",
+  "finished_utc": "2026-11-29T17:22:22.495307+00:00",
   "result": "COMPLETE",
   "step": "window_watch",
-  "message": "['injury_change: inj_Minnesota Vikings; injury_change: inj_Atlanta Falcons', 'injury_change: inj_Houston Texans; injury_change: inj_Baltimore Ravens', 'injury_change: inj_Cincinnati Bengals; injury_ch",
-  "freeze_file": "ai_opinions_20261129T164703Z.parquet"
+  "message": "['anchor_close', 'anchor_close', 'anchor_close', 'anchor_close', 'anchor_close', 'anchor_close']",
+  "freeze_file": "ai_opinions_20261129T171705Z.parquet"
  }
 ]
