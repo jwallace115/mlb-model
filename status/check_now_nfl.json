@@ -1,17 +1,12 @@
 {
- "started_utc": "2026-11-29T12:17:03.378015+00:00",
- "finished_utc": "2026-11-29T12:24:06.098872+00:00",
+ "started_utc": "2026-11-29T12:47:03.710347+00:00",
+ "finished_utc": "2026-11-29T12:47:04.024640+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
-   "text": "line_move: hardrockbet_fl totals Under 48.5\u219247.5; line_move: hardrockbet_fl totals Over 48.5\u219247.5"
-  }
- ],
- "games_read": 1,
- "frozen_file": "ai_opinions_20261129T121703Z.parquet",
- "spend_usd": 45.5,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }
