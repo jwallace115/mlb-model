@@ -21289,5 +21289,156 @@
     "e9da808e36e1b7475698a57465ad4519": "injury_change: inj_Indianapolis Colts; injury_change: inj_New York Giants"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T181901Z.parquet",
+  "sha256": "561e92c34419e0d4ebb4be533b5483ee398665be04f70d98d37f0af25e75772f",
+  "logged_utc": "2026-11-29T18:19:01.329059+00:00",
+  "rows": 222,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "reader_v3b",
+  "pilot": false,
+  "window": "prekick",
+  "games": 3,
+  "no_view_share": 0.356,
+  "revised_rows": 0,
+  "oldest_source_age_min": 646.1,
+  "first_kickoff_utc": "2026-11-29T21:05:00Z",
+  "reader_sha256": "a413d38af2157fcb8a04c1d71cbc17a791cdadaa375e6ec3da56b1e616ba6bfd",
+  "inputs": {
+   "props": "data_2026_11_mac.parquet",
+   "lines": "snap_20261129T180011Z.parquet"
+  }
+ },
+ {
+  "file": "ai_opinions_20261129T181705Z.parquet",
+  "sha256": "500bdb1e442323df8930dc738dda080b52f34acc67ec5daf4e273f8a9694ebbc",
+  "logged_utc": "2026-11-29T18:17:05.454493+00:00",
+  "rows": 70,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.943,
+  "revised_rows": 70,
+  "oldest_source_age_min": 644.2,
+  "first_kickoff_utc": "2026-11-29T21:05:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T180011Z.parquet",
+   "inputs_digest": "{\"c64ceba13ede564e8658693e3171e7f9\": \"1649634d1727b77c\"}",
+   "components": {
+    "c64ceba13ede564e8658693e3171e7f9": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Los Angeles Chargers",
+       0,
+       150
+      ],
+      [
+       "New England Patriots",
+       0,
+       -180
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Los Angeles Chargers",
+       3.0,
+       -105
+      ],
+      [
+       "New England Patriots",
+       -3.0,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       36.0,
+       -110
+      ],
+      [
+       "Under",
+       36.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Los Angeles Chargers",
+       0,
+       161
+      ],
+      [
+       "New England Patriots",
+       0,
+       -180
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Los Angeles Chargers",
+       3.5,
+       -117
+      ],
+      [
+       "New England Patriots",
+       -3.5,
+       107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       36.5,
+       -105
+      ],
+      [
+       "Under",
+       36.5,
+       -107
+      ]
+     ],
+     "props_ts": "2026-11-29T07:32:53.828605+00:00",
+     "inj_Los Angeles Chargers": "a12bcd769b526fa5",
+     "inj_New England Patriots": "6f85360a48558234",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "DJ Uiagalelei trying to not overthink first NFL st",
+      "How upsets in the 2026 NFL season have upended sur",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "Patriots OC Josh McDaniels has done it before: Can",
+      "Patriots star WR A.J. Brown placed on IR in latest",
+      "Patriots-Chargers shaping up to be battle of backu",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Pro Football Hall of Fame voters trim Class of 202",
+      "Ranking the top 10 individual offensive performanc",
+      "Romeo Doubs returns to Patriots practice",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261129T1805Z.parquet"
+    }
+   },
+   "triggers": {
+    "c64ceba13ede564e8658693e3171e7f9": "anchor_prekick"
+   }
+  }
  }
 ]
