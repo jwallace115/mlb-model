@@ -1,12 +1,41 @@
 {
- "started_utc": "2026-11-29T16:17:04.544705+00:00",
- "finished_utc": "2026-11-29T16:18:44.578393+00:00",
+ "started_utc": "2026-11-29T16:47:03.749407+00:00",
+ "finished_utc": "2026-11-29T16:55:24.873296+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "6a05021bdb6bab24b9bb381ffff10f0c",
+   "text": "injury_change: inj_Minnesota Vikings; injury_change: inj_Atlanta Falcons"
+  },
+  {
+   "game": "60d0c074801985c1062795362a24200e",
+   "text": "injury_change: inj_Houston Texans; injury_change: inj_Baltimore Ravens"
+  },
+  {
+   "game": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+   "text": "injury_change: inj_Cincinnati Bengals; injury_change: inj_New Orleans Saints"
+  },
+  {
+   "game": "81a8fee5b649a3ad5ad59e9528f2f376",
+   "text": "injury_change: inj_Jacksonville Jaguars; injury_change: inj_Tennessee Titans"
+  },
+  {
+   "game": "5ea0e3ea5944b0ad5169f21c0787b331",
+   "text": "injury_change: inj_New York Jets"
+  },
+  {
+   "game": "d68dced0b26726890b9c79bd19a5ffe5",
+   "text": "injury_change: inj_San Francisco 49ers; injury_change: inj_Seattle Seahawks"
+  },
+  {
+   "game": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+   "text": "injury_change: inj_Cleveland Browns; injury_change: inj_Las Vegas Raiders"
+  }
+ ],
+ "games_read": 7,
+ "frozen_file": "ai_opinions_20261129T164703Z.parquet",
+ "spend_usd": 46.5285,
+ "result": "COMPLETE"
 }
