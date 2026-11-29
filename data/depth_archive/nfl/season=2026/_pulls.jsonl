@@ -485,3 +485,4 @@
 {"utc": "20261129T0900Z", "feed": "nflverse_depth", "file": "depth_charts.parquet", "sha256": "44f083e30cfc75c585251fc712b01919ca9a84f82a2a701954c2050dcef9d60a", "max_dt": "2026-11-29T07:01:16+00:00", "rows": 7140, "status": "delta"}
 {"utc": "20261129T1230Z", "feed": "espn_depth", "sha256": "91d54a348c244b8607fe36d09a2fe845edb01a22030757c5bb033bde92f48f69", "status": "written"}
 {"utc": "20261129T1640Z", "feed": "espn_depth", "sha256": "02fe7b23f8bab4df08ff3de4cab656588fed8247caab578f65fcf27b0dd5035f", "status": "written"}
+{"utc": "20261129T1830Z", "feed": "espn_depth", "sha256": "af857bda5533da2e631c1bd31f097b2d7a42f91294cdc88b7dc0dceb7fa684d3", "status": "written"}
