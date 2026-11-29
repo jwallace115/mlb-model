@@ -21791,5 +21791,381 @@
     "eaa993c3d62d6b5aeb6142cdd7862fd5": "injury_change: inj_Las Vegas Raiders"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T203203Z.parquet",
+  "sha256": "9122a057032459a0cdadf97710ca572bef26fa4a07e982b644920e218169a225",
+  "logged_utc": "2026-11-29T20:32:03.544678+00:00",
+  "rows": 70,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.9,
+  "revised_rows": 65,
+  "oldest_source_age_min": 74.5,
+  "first_kickoff_utc": "2026-11-29T21:05:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T203006Z.parquet",
+   "inputs_digest": "{\"c64ceba13ede564e8658693e3171e7f9\": \"7e3737aba3e6d7a2\"}",
+   "components": {
+    "c64ceba13ede564e8658693e3171e7f9": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Los Angeles Chargers",
+       0,
+       150
+      ],
+      [
+       "New England Patriots",
+       0,
+       -185
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Los Angeles Chargers",
+       3.0,
+       -105
+      ],
+      [
+       "New England Patriots",
+       -3.0,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       36.0,
+       -110
+      ],
+      [
+       "Under",
+       36.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Los Angeles Chargers",
+       0,
+       155
+      ],
+      [
+       "New England Patriots",
+       0,
+       -173
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Los Angeles Chargers",
+       3.5,
+       -125
+      ],
+      [
+       "New England Patriots",
+       -3.5,
+       113
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       36.5,
+       -105
+      ],
+      [
+       "Under",
+       36.5,
+       -107
+      ]
+     ],
+     "props_ts": "2026-11-29T20:32:33.932235+00:00",
+     "inj_Los Angeles Chargers": "a12bcd769b526fa5",
+     "inj_New England Patriots": "6f85360a48558234",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "DJ Uiagalelei trying to not overthink first NFL st",
+      "How upsets in the 2026 NFL season have upended sur",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "Patriots OC Josh McDaniels has done it before: Can",
+      "Patriots star WR A.J. Brown placed on IR in latest",
+      "Patriots-Chargers shaping up to be battle of backu",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Pro Football Hall of Fame voters trim Class of 202",
+      "Ranking the top 10 individual offensive performanc",
+      "Romeo Doubs returns to Patriots practice",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261129T2005Z.parquet"
+    }
+   },
+   "triggers": {
+    "c64ceba13ede564e8658693e3171e7f9": "anchor_close"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261129T204703Z.parquet",
+  "sha256": "67582503fd20a2719fe62886f900cb9b9125ee9e55f9f120087a037c89b00314",
+  "logged_utc": "2026-11-29T20:47:03.570001+00:00",
+  "rows": 152,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.947,
+  "revised_rows": 138,
+  "oldest_source_age_min": 59.5,
+  "first_kickoff_utc": "2026-11-29T21:25:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=11/data_2026_11_mac.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261129T203006Z.parquet",
+   "inputs_digest": "{\"69a1dbe9de3d3212c3a7a55be5d204ab\": \"5500e152e930d850\", \"d68dced0b26726890b9c79bd19a5ffe5\": \"0b0b798fabf3b152\"}",
+   "components": {
+    "69a1dbe9de3d3212c3a7a55be5d204ab": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Arizona Cardinals",
+       0,
+       260
+      ],
+      [
+       "Washington Commanders",
+       0,
+       -325
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Arizona Cardinals",
+       6.5,
+       -110
+      ],
+      [
+       "Washington Commanders",
+       -6.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       42.0,
+       -110
+      ],
+      [
+       "Under",
+       42.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Arizona Cardinals",
+       0,
+       237
+      ],
+      [
+       "Washington Commanders",
+       0,
+       -272
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona Cardinals",
+       6.5,
+       -113
+      ],
+      [
+       "Washington Commanders",
+       -6.5,
+       102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.5,
+       -114
+      ],
+      [
+       "Under",
+       41.5,
+       101
+      ]
+     ],
+     "props_ts": "2026-11-29T20:47:33.532069+00:00",
+     "inj_Arizona Cardinals": "e77e60bb2438db26",
+     "inj_Washington Commanders": "79aa6f76d36bf5b2",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Brandon Aiyuk impressing at practice",
+      "Brandon Aiyuk joining Commanders, reunites with co",
+      "Brandon Aiyuk scheduled for visit Wednesday with C",
+      "Cardinals to start QB Josh Johnson again with Cars",
+      "Commanders and WR Brandon Aiyuk: What to expect, h",
+      "Commanders coach Dan Quinn fine with Stefon Diggs'",
+      "Commanders try to continue momentum while Cardinal",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How the Commanders confused Joe Burrow",
+      "How upsets in the 2026 NFL season have upended sur",
+      "Jayden Daniels confident in reunion with Brandon A",
+      "Josh Johnson to start for the Cardinals",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL survivor power rankings: Why this is the week ",
+      "Ranking the top 10 individual offensive performanc",
+      "Sources: Commanders eye Week 14 game vs. Texans fo",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261129T2035Z.parquet"
+    },
+    "d68dced0b26726890b9c79bd19a5ffe5": {
+     "hardrockbet_fl_h2h": [
+      [
+       "San Francisco 49ers",
+       0,
+       100
+      ],
+      [
+       "Seattle Seahawks",
+       0,
+       -120
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "San Francisco 49ers",
+       1.0,
+       -110
+      ],
+      [
+       "Seattle Seahawks",
+       -1.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       40.0,
+       -115
+      ],
+      [
+       "Under",
+       40.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "San Francisco 49ers",
+       0,
+       104
+      ],
+      [
+       "Seattle Seahawks",
+       0,
+       -115
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "San Francisco 49ers",
+       1.0,
+       -102
+      ],
+      [
+       "Seattle Seahawks",
+       -1.0,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.0,
+       102
+      ],
+      [
+       "Under",
+       41.0,
+       -115
+      ]
+     ],
+     "props_ts": "2026-11-29T20:47:33.532069+00:00",
+     "inj_San Francisco 49ers": "8b1ea27f831dce6c",
+     "inj_Seattle Seahawks": "cd952452f6b22515",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "49ers QB Brock Purdy has ankle injury, sits out pr",
+      "49ers QB Brock Purdy has ankle injury, won't pract",
+      "49ers release WR Brandon Aiyuk with roster exempti",
+      "49ers rule QB Brock Purdy (ankle) out; Mac Jones t",
+      "49ers turn to Vederian Lowe after Colton McKivitz ",
+      "Can the 49ers lock up the NFC West after exceeding",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Mac Jones to make first 49ers start since last sea",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "Pro Football Hall of Fame voters trim Class of 202",
+      "Purdy and the 49ers prepare for another tough test",
+      "Ranking the top 10 individual offensive performanc",
+      "Sam Darnold 'ready to roll' vs. 49ers as Seahawks ",
+      "Sam Darnold returns to lineup",
+      "The 49ers get another tough test with backup QB Ma",
+      "The 49ers want to keep Mike Evans healthy",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Why the Seahawks are turning back to quarterback S",
+      "Will Brock Purdy suit up for the Niners?"
+     ],
+     "kalshi_snap": "snap_20261129T2035Z.parquet"
+    }
+   },
+   "triggers": {
+    "69a1dbe9de3d3212c3a7a55be5d204ab": "anchor_close",
+    "d68dced0b26726890b9c79bd19a5ffe5": "anchor_close"
+   }
+  }
  }
 ]
