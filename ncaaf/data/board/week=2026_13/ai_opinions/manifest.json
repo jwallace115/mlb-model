@@ -20423,5 +20423,74 @@
     "59c0c40d83de9865c9f8da6344349353": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261129T010405Z.parquet",
+  "sha256": "4fe201fe23bef196288212b4a9678ecb1545c50939963e4fdaa9e1f2a4c0b5b3",
+  "logged_utc": "2026-11-29T01:04:05.724035+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-11-29T04:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261129T010009Z.parquet",
+   "inputs_digest": "{\"bf095bfbd7595f50c6a6062add4655f6\": \"7d674fec0524d846\"}",
+   "components": {
+    "bf095bfbd7595f50c6a6062add4655f6": {
+     "pinnacle_h2h": [
+      [
+       "Hawaii Rainbow Warriors",
+       0,
+       -533
+      ],
+      [
+       "Sacramento State Hornets",
+       0,
+       427
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Hawaii Rainbow Warriors",
+       -13.5,
+       -105
+      ],
+      [
+       "Sacramento State Hornets",
+       13.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.0,
+       -115
+      ],
+      [
+       "Under",
+       39.0,
+       -102
+      ]
+     ],
+     "news": [
+      "Bottom 10 after Week 12: How the Bruins put the 'L",
+      "Week 13 Game Day Kickoff: Nothing compares to the "
+     ],
+     "kalshi_snap": "snap_20261129T0107Z.parquet"
+    }
+   },
+   "triggers": {
+    "bf095bfbd7595f50c6a6062add4655f6": "anchor_prekick"
+   }
+  }
  }
 ]
