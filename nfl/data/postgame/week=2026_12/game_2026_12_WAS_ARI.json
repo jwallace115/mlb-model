@@ -1,0 +1,114 @@
+{
+  "game_id": "2026_12_WAS_ARI",
+  "week": 12,
+  "home": "ARI",
+  "away": "WAS",
+  "final_score": {
+    "home": 17,
+    "away": 27
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 167,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 17,
+        "away": 27
+      },
+      "garbage_time_plays": 17
+    },
+    "away": {
+      "plays_leading_7": 167,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 17,
+        "away": 27
+      },
+      "garbage_time_plays": 17
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 62,
+      "dropbacks": 28,
+      "rush_attempts": 34,
+      "pass_rate": 0.45161290322580644,
+      "run_rate": 0.5483870967741935,
+      "pass_oe": -18.096702817886595
+    },
+    "away": {
+      "plays": 61,
+      "dropbacks": 31,
+      "rush_attempts": 30,
+      "pass_rate": 0.5081967213114754,
+      "run_rate": 0.4918032786885246,
+      "pass_oe": 4.327698712024772
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 4,
+      "fumbles_lost": 2,
+      "total": 6
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 1,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 2
+    }
+  },
+  "injuries": [
+    {
+      "player": "T.Burks",
+      "team": "WAS",
+      "quarter": 1,
+      "play_id": 512,
+      "desc": "(6:12) (Shotgun) 5-J.Daniels pass short left intended for 13-T.Burks INTERCEPTED by 1-Ma.Wilson (16-M.Melton) at ARI 10. 1-Ma.Wilson to ARI 12 for 2 yards (63-L.Patrick). WAS-13-T.Burks was injured du"
+    },
+    {
+      "player": "D.Stevens",
+      "team": "ARI",
+      "quarter": 2,
+      "play_id": 1057,
+      "desc": "19-D.Stevens kicks 58 yards from WAS 35 to ARI 7. 16-M.Melton to WAS 46 for 47 yards (11-L.McCaffrey). WAS-11-L.McCaffrey was injured during the play."
+    },
+    {
+      "player": "R.White",
+      "team": "WAS",
+      "quarter": 2,
+      "play_id": 1642,
+      "desc": "(2:41) (Shotgun) 5-J.Daniels pass short right to 1-R.White to ARI 16 for 4 yards (35-K.King). ARI-97-W.Nolen was injured during the play."
+    },
+    {
+      "player": "Z.Knight",
+      "team": "ARI",
+      "quarter": 2,
+      "play_id": 1719,
+      "desc": "(1:53) 20-Z.Knight right tackle to ARI 44 for 10 yards (0-M.Sainristil). ARI-20-Z.Knight was injured during the play."
+    },
+    {
+      "player": "R.White",
+      "team": "WAS",
+      "quarter": 4,
+      "play_id": 3674,
+      "desc": "(3:46) 1-R.White right tackle to ARI 35 for 2 yards (10-J.Sweat; 51-R.Lopez). ARI-51-R.Lopez was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

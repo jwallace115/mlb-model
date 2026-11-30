@@ -1,0 +1,93 @@
+{
+  "game_id": "2026_12_NO_CIN",
+  "week": 12,
+  "home": "CIN",
+  "away": "NO",
+  "final_score": {
+    "home": 19,
+    "away": 9
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 170,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 19,
+        "away": 9
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 170,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 19,
+        "away": 9
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 55,
+      "dropbacks": 21,
+      "rush_attempts": 34,
+      "pass_rate": 0.38181818181818183,
+      "run_rate": 0.6181818181818182,
+      "pass_oe": 1.52454455301427
+    },
+    "away": {
+      "plays": 68,
+      "dropbacks": 42,
+      "rush_attempts": 26,
+      "pass_rate": 0.6176470588235294,
+      "run_rate": 0.38235294117647056,
+      "pass_oe": -1.0315045714378357
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.Chase",
+      "team": "CIN",
+      "quarter": 1,
+      "play_id": 302,
+      "desc": "(10:41) (Shotgun) 9-J.Burrow pass incomplete short right to 1-J.Chase (29-Q.Riley). NO-29-Q.Riley was injured during the play."
+    },
+    {
+      "player": "T.Etienne",
+      "team": "NO",
+      "quarter": 3,
+      "play_id": 2049,
+      "desc": "(11:58) 66-W.Sherman reported in as eligible. 6-T.Shough pass short middle to 3-T.Etienne to CIN 35 for 4 yards (47-S.Bozeman; 92-B.Hill). NO-6-T.Shough was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
