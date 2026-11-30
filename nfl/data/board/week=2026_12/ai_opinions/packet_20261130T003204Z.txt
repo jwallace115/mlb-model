@@ -1,0 +1,69 @@
+packet built 2026-11-30T00:32Z | snap snap_20261130T003007Z.parquet | props pull 2026-11-29T23:33 | kalshi snap_20261130T0005Z.parquet | injuries injuries_20261130T0030Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: injury_change: inj_Cleveland Browns; injury_change: inj_Las Vegas Raiders
+######## Las Vegas Raiders @ Cleveland Browns  kick 11-30T01:20Z
+  HR ML: Browns -275 / Raiders +225 (no-vig home 0.704) | Pinnacle no-vig home 0.711
+  HR spread: Browns -6 -110 / Raiders +6 -110 | Pinnacle Browns -6.0 (-107) | HR open -4.5 (20261124)
+  HR total: 37 O-110/U-110 | Pinnacle 37.0 O-106/U-106 | HR open 41.0
+  Kalshi ML [('Las Vegas wins', 0.29, 1806377), ('Cleveland wins', 0.7, 425228)] | spread [('Cleveland wins by over 6.5 points?', 0.48, 550752), ('Cleveland wins by over 5.5 points?', 0.53, 167673)] | total [('Full Game: over 37.5 points scored?', 0.47, 894163), ('Full Game: over 38.5 points scored?', 0.45, 463342)]
+  -- Las Vegas Raiders injuries (20261130T0030)
+     Out  WR Dont'e Thornton Jr.: inactive
+     Out  DT JJ Pegues: inactive
+     Out  DT Tonka Hemingway: inactive
+     Out  S  Dalton Johnson: inactive
+     Out  DT Adam Butler: inactive
+     Out  TE Brock Bowers: Bowers (ankle/quadriceps) is inactive for Sunday's game at Cleveland.
+     Out  CB Darrell Luter Jr.: Luter (knee) has been ruled out for Sunday night's game against the Browns, Sam Warren of The Athletic reports.
+     Inju G  Jackson Powers-Johnson: The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.
+     Inju DT Tim Keenan III: The Raiders placed Keenan (knee) on injured reserve Saturday.
+     Acti TE Carter Runyon: The Raiders signed Runyon from the practice squad Saturday.
+     Acti WR Dareke Young: Young (stinger) was a full participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.
+     Acti TE Ian Thomas: Thomas caught his lone target for a 19-yard touchdown during the Raiders' 38-24 loss to the Broncos on Sunday.
+     Acti WR Malik Benson: 
+     Acti WR Jalen Nailor: Nailor caught one of five targets for 16 yards during Sunday's 38-24 loss to the Broncos.
+     Acti WR Tre Tucker: Tucker caught two of 10 targets for 50 yards during Sunday's 38-24 loss to the Broncos.
+     Acti RB Mike Washington Jr.: Washington turned nine carries into 42 yards during Sunday's 38-24 defeat in Denver.
+     Acti TE Michael Mayer: Mayer posted one catch (on four targets) for four yards during Sunday's 38-24 defeat at Denver.
+     Acti QB Fernando Mendoza: Mendoza was 18-for-37 passing for 267 yards, three touchdowns and one interception and had four carries for 22 yards during Sunday's 38-24 loss in Den
+     news 11-29T11:25 Betting Raiders-Browns: Tips, analysis and top prop plays
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+     news 11-29T16:38 NFL Week 12 arrivals: Will Anderson Jr. leads arrivals ahead of Ravens-Texans
+     news 11-29T21:31 NFL Week 12 arrivals: Stefon Diggs leads arrivals on his birthday
+     news 11-29T22:44 Week 12 NFL highlights: Best plays, moments, touchdowns, more
+  -- Cleveland Browns injuries (20261130T0030)
+     Out  QB Dillon Gabriel: Gabriel (coach's decision) is inactive for Sunday's game versus the Raiders but will serve as the Browns' emergency quarterback.
+     Out  WR Denzel Boston: Boston (quadriceps) is inactive for Sunday's game against the Raiders.
+     Out  CB Noah Igbinoghene: inactive
+     Out  DE Jamree Kromah: inactive
+     Out  QB Taylen Green: inactive
+     Out  DE Derek Barnett: inactive
+     Out  C  Parker Brailsford: inactive
+     Acti TE Carsen Ryan: The Browns elevated Ryan from the practice squad Saturday.
+     Acti TE Zaire Mitchell-Paden: The Browns elevated Mitchell-Paden from the practice squad Saturday.
+     Acti RB Raheim Sanders: The Browns activated Sanders (hip) from injured reserve Saturday, and he does not carry an injury designation into Sunday's game against the Raiders.
+     Acti TE Blake Whiteheart: Whiteheart was listed as full participant in Cleveland's practice estimate Thursday, Sam Warren of The Athletic reports.
+     Acti TE Harold Fannin Jr.: Fannin (groin) was listed as a full practice participant on Thursday's injury report, Sam Warren of The Athletic reports.
+     Acti WR Malachi Corley: Corley caught all three of his targets for 37 yards in addition to returning two kicks for 51 yards during Cleveland's win over the Texans on Sunday.
+     Acti WR Tylan Wallace: Wallace caught both of his two targets for nine yards during Sunday's 27-24 win versus the Texans. He also recorded one tackle in kick coverage.
+     Acti RB Dylan Sampson: Sampson rushed four times for six yards and caught four of six targets for 31 yards in Sunday's 27-24 win over the Texans.
+     Acti WR Jerry Jeudy: Jeudy recorded two catches on four targets for 74 yards in a 27-24 victory over the Texans on Sunday.
+     news 11-29T11:25 Betting Raiders-Browns: Tips, analysis and top prop plays
+     news 11-29T11:45 Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage
+     news 11-29T16:38 NFL Week 12 arrivals: Will Anderson Jr. leads arrivals ahead of Ravens-Texans
+     news 11-29T17:30 Todd Monken defends Browns' decision to start Deshaun Watson
+     news 11-29T21:31 NFL Week 12 arrivals: Stefon Diggs leads arrivals on his birthday
+  -- props (pull 2026-11-29T23:33)
+     * Ashton Jeanty: atd 0.5 (+190), recyd 31.5 (-115/-115), rec 3.5 (-125/-105), ruatt 12.5 (-110/-120), ruyd 44.5 (-115/-115)
+     * Deshaun Watson: atd 0.5 (+375), paatt 30.5 (-110/-120), cmp 17.5 (-125/-105), int 0.5 (+100/-130), patd 1.5 (+140/-185), payd 207.5 (-115/-115), ruatt 5.5 (-135/+105), ruyd 26.5 (-115/-115)
+     * Dylan Sampson: atd 0.5 (+425), recyd 20.5 (-110/-120), rec 2.5 (-170/+130), ruatt 5.5 (-110/-120), ruyd 20.5 (-110/-120)
+     * Fernando Mendoza: atd 0.5 (+525), paatt 30.5 (-115/-115), cmp 16.5 (+100/-130), int 0.5 (-150/+115), patd 0.5 (-195/+140), payd 183.5 (-115/-115), ruyd 18.5 (-115/-115)
+     * Harold Fannin Jr.: atd 0.5 (+180), recyd 50.5 (-115/-115), rec 4.5 (-120/-110)
+     * Jack Bech: atd 0.5 (+425), recyd 25.5 (-115/-115), rec 2.5 (-145/+110)
+     * Jalen Nailor: atd 0.5 (+650), recyd 14.5 (-115/-115), rec 1.5 (+120/-165)
+     * Jerry Jeudy: atd 0.5 (+325), recyd 29.5 (-115/-115), rec 2.5 (-110/-120)
+     * KC Concepcion: atd 0.5 (+195), recyd 45.5 (-115/-115), rec 3.5 (-160/+125), ruyd 2.5 (-125/-105)
+     * Michael Mayer: atd 0.5 (+350), recyd 27.5 (-110/-120), rec 2.5 (-150/+115)
+     * Mike Washington Jr.: atd 0.5 (+475), ruatt 9.5 (-105/-125), ruyd 31.5 (-115/-115)
+     * Quinshon Judkins: atd 0.5 (+110), recyd 7.5 (-115/-115), rec 1.5 (+115/-155), ruatt 16.5 (-110/-120), ruyd 63.5 (-115/-115)
+     * Tre Tucker: atd 0.5 (+475), recyd 31.5 (-115/-115), rec 2.5 (+105/-135)
