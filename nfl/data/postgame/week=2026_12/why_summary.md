@@ -1,86 +1,106 @@
 # WHY Summary — Week 12
 
-Generated: 2026-11-29T12:09:53.319475+00:00
+Generated: 2026-11-30T12:37:35.304753+00:00
 
 
 ## Graded rows
 
-- ai_nfl / moneyline / L: 1
-- ai_nfl / moneyline / W: 1
-- ai_nfl / prop:int / L: 6
-- ai_nfl / prop:int / W: 6
-- ai_nfl / prop:pass_att / L: 30
-- ai_nfl / prop:pass_att / W: 24
-- ai_nfl / prop:pass_cmp / L: 16
-- ai_nfl / prop:pass_cmp / W: 4
-- ai_nfl / prop:pass_td / L: 1
-- ai_nfl / prop:pass_td / W: 4
-- ai_nfl / prop:pass_yds / L: 22
+- ai_nfl / moneyline / L: 2
+- ai_nfl / moneyline / W: 4
+- ai_nfl / prop:int / L: 13
+- ai_nfl / prop:int / W: 20
+- ai_nfl / prop:pass_att / L: 81
+- ai_nfl / prop:pass_att / W: 50
+- ai_nfl / prop:pass_cmp / L: 31
+- ai_nfl / prop:pass_cmp / W: 18
+- ai_nfl / prop:pass_td / L: 6
+- ai_nfl / prop:pass_td / W: 7
+- ai_nfl / prop:pass_yds / L: 55
 - ai_nfl / prop:pass_yds / V: 1
-- ai_nfl / prop:pass_yds / W: 39
-- ai_nfl / prop:rec / L: 27
-- ai_nfl / prop:rec / V: 1
-- ai_nfl / prop:rec / W: 29
-- ai_nfl / prop:rec_yds / L: 12
-- ai_nfl / prop:rec_yds / V: 1
-- ai_nfl / prop:rec_yds / W: 30
-- ai_nfl / prop:rush_att / L: 43
-- ai_nfl / prop:rush_att / W: 25
-- ai_nfl / prop:rush_yds / L: 17
-- ai_nfl / prop:rush_yds / W: 17
-- ai_nfl / spread / L: 5
+- ai_nfl / prop:pass_yds / W: 47
+- ai_nfl / prop:rec / L: 76
+- ai_nfl / prop:rec / V: 9
+- ai_nfl / prop:rec / W: 75
+- ai_nfl / prop:rec_yds / L: 50
+- ai_nfl / prop:rec_yds / V: 8
+- ai_nfl / prop:rec_yds / W: 58
+- ai_nfl / prop:rush_att / L: 107
+- ai_nfl / prop:rush_att / W: 73
+- ai_nfl / prop:rush_yds / L: 30
+- ai_nfl / prop:rush_yds / W: 38
+- ai_nfl / spread / L: 25
 - ai_nfl / spread / P: 3
-- ai_nfl / spread / W: 8
-- ai_nfl / total / L: 10
-- ai_nfl / total / W: 29
+- ai_nfl / spread / W: 22
+- ai_nfl / total / L: 31
+- ai_nfl / total / W: 51
 
 ## why_code_auto (losses)
 
-- SCRIPT: 84
-- EFFICIENCY: 45
-- ROLE_SHIFT: 34
+- SCRIPT: 215
+- ROLE_SHIFT: 105
+- EFFICIENCY: 84
+- UNDEFINED: 27
+- TURNOVERS: 18
+- NOISE: 17
 - SHARE_OTHER: 10
-- NOISE: 6
-- UNDEFINED: 2
-- TURNOVERS: 1
+- GARBAGE: 5
+- OT: 4
+- NON_OFFENSIVE_TD: 2
 - UNRESOLVED: 1
 
 ## why_code_auto (wins)
 
-- SCRIPT: 76
-- EFFICIENCY: 47
-- TURNOVERS: 36
-- ROLE_SHIFT: 27
-- UNDEFINED: 14
+- SCRIPT: 139
+- ROLE_SHIFT: 95
+- EFFICIENCY: 89
+- TURNOVERS: 44
+- UNDEFINED: 35
+- NOISE: 18
+- GARBAGE: 6
 - SHARE_OTHER: 5
-- NOISE: 1
+- NON_OFFENSIVE_TD: 4
+- OT: 1
 
 ## Thesis verdicts
 
-- thesis_source=freeze: 408 rows
+- thesis_source=freeze: 972 rows
 - thesis_source=nan: 0 rows
 
 ## Freeze-join accounting
 
-- Freeze-sourced thesis: 408
+- Freeze-sourced thesis: 972
 - Tag-map thesis: 0
 - No thesis: 0
 
-## Unresolved player names (4 rows)
+## Unresolved player names (19 rows)
 
+- Brock Bowers (6x): markets=['prop:rec', 'prop:rec_yds']
+- Tory Horton (2x): markets=['prop:rec_yds', 'prop:rec']
 - Darnell Washington (2x): markets=['prop:rec_yds', 'prop:rec']
+- Kyle Juszczyk (2x): markets=['prop:rec_yds', 'prop:rec']
+- Efton Chism III (2x): markets=['prop:rec_yds', 'prop:rec']
+- Jalen Nailor (2x): markets=['prop:rec_yds', 'prop:rec']
 - Aaron Rodgers (1x): markets=['prop:pass_yds']
+- Tee Higgins (1x): markets=['prop:rec_yds']
 - Jaydn Ott (1x): markets=['prop:rush_yds']
 
-## PBP vs official stat mismatches (2 rows)
+## PBP vs official stat mismatches (10 rows)
 
 - Jameson Williams: prop:rec_yds official=68.0 pbp=59.0
 - Joe Milton: prop:pass_att official=31.0 pbp=33.0
+- Kyle McCord: prop:pass_att official=40.0 pbp=41.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
+- Tyler Shough: prop:pass_att official=38.0 pbp=39.0
 
 ## FLAGGED FOR THE TUESDAY READ
 
 
-### Top 20 picks (349 rows)
+### Top 20 picks (660 rows)
 
 - fe131f7afaf62a4a: total None → W
 - a652c0b3f012e4a9: prop:pass_att Jordan Love → W
@@ -431,21 +451,332 @@ Generated: 2026-11-29T12:09:53.319475+00:00
 - 710b0c4fc680f0dc: prop:rush_att Jaylen Warren → L
 - e621de8c16067e2f: prop:rush_att Jonah Coleman → L
 - 5b8dfe2ca6e6f583: total None → W
+- 7900ac37b9a2c27e: total None → W
+- 167fb82d8abc909e: total None → L
+- b746f6e5feea4284: spread None → W
+- e2fd81344b7de74e: total None → L
+- a1fe0811bf2c85d8: total None → L
+- bf410cdc58395697: total None → L
+- 61eb825272483a74: total None → L
+- 437eef69c07708f7: total None → L
+- 51d743f81151d6c3: spread None → L
+- aeb0fc49050153ea: total None → W
+- bb5c329f6137a7d1: total None → L
+- 34274ac48d9ee39b: total None → L
+- 5cc4a7e8296b8999: spread None → L
+- feb41a0787c69402: total None → W
+- 2b9c1fa0d3168939: spread None → W
+- d896084e4b1107bd: total None → W
+- 8f2203eb6d31761e: prop:pass_att Geno Smith → W
+- 220aa6c8812c4b30: prop:pass_att Jacoby Brissett → L
+- 30a04f3f6b37d796: prop:pass_yds Jacoby Brissett → W
+- a5f1751a4a68c63e: prop:rush_att Woody Marks → W
+- cf4463cba9a9469b: prop:pass_cmp Josh Johnson → W
+- 3c805f4cab57cd2f: prop:pass_yds Josh Johnson → W
+- a025cad7bfd162d8: prop:rec Trey McBride → L
+- 6f8092f9f0a8787c: prop:rush_att Jacory Croskey-Merritt → L
+- 2f8d3a5f0cbb98f5: total None → L
+- f61be51e11b71511: prop:pass_att Michael Penix Jr. → L
+- a3811f12706f6ebf: prop:pass_yds Trevor Lawrence → L
+- 19678b9130fb755d: prop:rush_att Chris Rodriguez Jr. → L
+- 6c69f748b0e7dff4: prop:pass_yds DJ Uiagalelei → L
+- bf5ee8db5cb19c1e: prop:rec DeMario Douglas → L
+- 3b6dead0e013ac48: prop:rush_att Omarion Hampton → W
+- 035976f9e3788b0e: total None → L
+- 43d8ce61ff07b576: prop:rush_att Christian McCaffrey → L
+- bef933ac75b382a2: prop:pass_yds J.J. McCarthy → L
+- efffe2392bfe840a: prop:rush_att Anthony Richardson → W
+- fa068412fd53508f: prop:pass_att Tyler Shough → W
+- 30892681fab43d22: prop:pass_att Geno Smith → W
+- 878367539cb42566: prop:rush_att Braelon Allen → W
+- 1fed2927df7e07cf: prop:pass_att C.J. Stroud → L
+- 5b09e3edca061308: prop:pass_yds C.J. Stroud → L
+- 6967e01cbb2672fd: prop:rush_att David Montgomery → L
+- 6b312dce653de047: prop:rec Tai Felton → L
+- 99bb68acd4c5235f: prop:pass_att Trevor Lawrence → L
+- abf6671aad832781: prop:rec_yds Brian Thomas Jr → L
+- 490a2ecaad4f1666: prop:rush_att Chris Rodriguez Jr. → L
+- a58fa0f2cd4b7ed7: prop:int DJ Uiagalelei → W
+- 09e0b1dc15e3ebd3: prop:rush_att Omarion Hampton → W
+- 060b52ae0e4a2da1: prop:pass_yds Mac Jones → L
+- 493c653cb0eb4285: prop:rec Christian McCaffrey → W
+- 2949dc882a644cd8: prop:pass_cmp Anthony Richardson → W
+- e6a70cd2b5f011b2: prop:rush_att Anthony Richardson → W
+- 197b669586880990: prop:rush_att Jonathan Taylor → W
+- 6b7c0c6c8bc58d44: prop:rush_att Quinshon Judkins → L
+- 962402e42f366ba8: total None → W
+- 4543c6eefa16ff15: prop:pass_cmp Tyler Shough → L
+- a2aa06081068999d: spread None → W
+- 73f66a4bc264a50d: prop:pass_att Geno Smith → W
+- 1d3254793850154d: prop:pass_cmp Kyle McCord → W
+- 98de3853229a384d: prop:rush_att Braelon Allen → W
+- 8332ffb9bc530744: prop:rush_att Ollie Gordon II → L
+- a2673d90cb97abf4: total None → W
+- e2b6cbb08d31284d: prop:pass_att C.J. Stroud → L
+- e89613b4d7d224fc: prop:pass_att Jacoby Brissett → L
+- 78d03afe1741e454: prop:rec Marvin Harrison Jr. → W
+- 52be47f4eecdff76: prop:rush_att David Montgomery → L
+- 48b85fe9d6e50e44: prop:rush_att Derrick Henry → L
+- 5adefb611a47a0d5: prop:rec Tai Felton → L
+- d9867bc6250ad801: prop:rush_att Bijan Robinson → W
+- 3a85b55c064ba51e: spread None → L
+- 194e0efae2487fd7: prop:pass_yds Anthony Richardson → L
+- 4692330b64701c82: prop:rush_att Anthony Richardson → W
+- f0139535e6d6eaa3: prop:rush_att Cam Skattebo → L
+- cc59943d08764cd1: prop:rush_att J.J. McCarthy → L
+- 24a0da6c0d6f87bf: spread None → W
+- 07ab32317e0bc2a7: prop:rec_yds Brock Bowers → V
+- b3902bcaf3a8fb65: prop:rec Brock Bowers → V
+- f1f59ee02b7cc2ca: prop:rush_att Quinshon Judkins → L
+- 570077c3564a37fa: total None → W
+- 68e824d7c11f146c: prop:pass_att Geno Smith → W
+- e8cc1757565dfd53: prop:rush_att Braelon Allen → W
+- 702d6a543178c909: prop:pass_att Trevor Lawrence → L
+- 1eca0a68f27c9f70: prop:rush_att Chris Rodriguez Jr. → L
+- 526a40a2ab927ec4: prop:rush_yds Chris Rodriguez Jr. → L
+- c91c98fe31174c3c: prop:pass_yds DJ Uiagalelei → L
+- 1fc89db1506ab2e6: prop:rush_att Omarion Hampton → W
+- ea1d8ee3251d068f: prop:rush_att Rhamondre Stevenson → W
+- e4e496264c12760b: spread None → L
+- 2bd6d3e9b43e8ac1: prop:rush_att Christian McCaffrey → L
+- daecf73e5ac1ad57: prop:rush_att Zach Charbonnet → W
+- 01a5273ee9ac0edf: prop:pass_att Anthony Richardson → W
+- 376e25f4830b0278: prop:pass_cmp Anthony Richardson → W
+- 3aab0831efd2063b: prop:rush_att Cam Skattebo → L
+- 88c26f27ee6d68c0: prop:pass_att Fernando Mendoza → L
+- 258fe0d440245d76: prop:rec Brock Bowers → V
+- 19272c10dd35a540: prop:pass_att Tyler Shough → W
+- c4871e9d7df864cd: prop:pass_cmp Tyler Shough → L
+- 2c0a0c96dd0a7bd0: prop:rec Chris Olave → W
+- 254c6c36d8e4cfe5: spread None → L
+- 149be53806bec6e2: prop:pass_yds DJ Uiagalelei → L
+- 3fc965808a4a97e2: prop:rush_att Omarion Hampton → W
+- f543ed037f11e1ed: prop:rush_att Rhamondre Stevenson → W
+- 56e29613c4324ed0: prop:rush_yds DJ Uiagalelei → W
+- 147def18108e8203: spread None → W
+- 864d5cc19345b241: prop:pass_yds Mac Jones → L
+- a4e21e37e341e6ae: prop:rec_yds Jaxon Smith-Njigba → L
+- 5599d92ecfc94192: prop:rush_att Zach Charbonnet → W
+- 9f858970a37671bf: total None → W
+- fe5662183d9e45cd: prop:rush_att Quinshon Judkins → L
+- ad2d4584cf717e3a: spread None → L
+- d3a9e8c6ba2eec72: total None → W
+- 703752bec0612d1d: prop:pass_att Tyler Shough → W
+- 90d386816d28c031: prop:pass_cmp Tyler Shough → L
+- c9a97c5e12166fe8: total None → W
+- 12f2c4fdf8e7bf97: prop:pass_att Deshaun Watson → W
+- 271fe9f218d29791: prop:pass_att Fernando Mendoza → L
+- 12fecbd56dd70e31: prop:rush_att Quinshon Judkins → W
+- 0d264df6dca8a305: total None → L
+- 3f67e562bfe86a8b: prop:pass_att Geno Smith → W
+- 1fbd15ee28b17470: prop:pass_att C.J. Stroud → L
+- 1a3626262cb7b1c5: prop:pass_att Jacoby Brissett → L
+- 398107af72b122f5: prop:pass_yds C.J. Stroud → L
+- 750ffe58fbe4a073: prop:rec_yds Marvin Harrison Jr. → W
+- 5b045b6284b3b89a: prop:rush_att David Montgomery → L
+- 2f8654c63caa2b2e: prop:rush_att Derrick Henry → L
+- 542bdf2fabb6f2c4: spread None → L
+- 96b01c68c508b767: prop:rec Trey McBride → L
+- 3b738a3304f24301: prop:rec Jauan Jennings → L
+- 9fd3d115eeacd41a: prop:pass_att Cam Ward → L
+- 72a646b5c442dc55: prop:pass_att Trevor Lawrence → L
+- eb6eda87f14ebff6: prop:rush_att Chris Rodriguez Jr. → L
+- 87282be6783ddc1f: prop:rush_att Tony Pollard → L
+- 40456045572e0995: prop:rush_att Omarion Hampton → W
+- bd59808ec71a16c6: prop:rush_att Rhamondre Stevenson → W
+- 85072e47b7883c48: total None → L
+- 67a052616ce54815: prop:rush_att Christian McCaffrey → L
+- c162a4ad940c1489: spread None → W
+- 5999391cd9b2ed12: prop:pass_cmp Tyler Shough → L
+- 538e0a7cedb94ee4: prop:rush_att Chase Brown → W
+- 7e8b562b35d0e89f: total None → L
+- 824fd0aa7936f121: prop:pass_att Josh Johnson → L
+- effe0fa5e0f6999a: prop:rec Trey McBride → L
+- 715b4dc83af5d915: prop:rush_att Jacory Croskey-Merritt → L
+- d763e31f1f8b312b: prop:pass_cmp Michael Penix Jr. → L
+- 6faeba3dce3045ba: prop:rec_yds Tai Felton → L
+- 47dac451702af675: prop:rec Justin Jefferson → W
+- 72ff38e7315314b6: prop:rec T.J. Hockenson → W
+- 15fab7ab3dd332c3: spread None → W
+- f2b41998e937152d: prop:pass_att Cam Ward → L
+- 2dcdd2e001a94caa: prop:pass_att Trevor Lawrence → L
+- a0339e859cc1572f: prop:rec_yds Brian Thomas Jr → L
+- 3ac3f02350e1d4f7: prop:rec Tony Pollard → W
+- 79ba310f3c862a61: prop:rush_att Chris Rodriguez Jr. → L
+- 573601be1decb6cc: prop:rush_att Tony Pollard → L
+- 2df2b239d68e9948: prop:pass_att Cam Ward → L
+- 8049a190cb5e2789: prop:rec Josh Cameron → W
+- c6c8cca5816cc6c2: prop:rush_att Chris Rodriguez Jr. → L
+- effbd9d1aabde635: total None → L
+- 03a7e5a7e38b9997: prop:pass_att DJ Uiagalelei → L
+- a9f29ee65a84ab89: prop:pass_yds Tommy DeVito → L
+- f799160eda399d81: prop:rush_att Omarion Hampton → W
+- ce4b6b6bea5ff71d: prop:rush_att Rhamondre Stevenson → W
+- 10570c4d8b145caa: spread None → L
+- 39d4ab054ff90afa: total None → W
+- 326c50528bbb634a: prop:pass_yds Geno Smith → L
+- fb34bc79771aa767: prop:rec_yds Marvin Harrison Jr. → W
+- 068dbc77009656d7: prop:rush_att David Montgomery → L
+- 9dc3542807bf7621: prop:rush_att Derrick Henry → W
+- 89bb9fb511086a90: prop:pass_att Josh Johnson → L
+- f0eedddbb9560948: prop:rec Trey McBride → L
+- 95f2e46cf4ba4f04: prop:rush_att Jacory Croskey-Merritt → L
+- 662f9dc332c2ae33: prop:pass_cmp Michael Penix Jr. → L
+- 718589b6eef03c25: prop:pass_att Cam Ward → L
+- d0ad0af34aadf098: prop:pass_yds Trevor Lawrence → L
+- ffa6942fb3a4b77a: prop:rec Josh Cameron → W
+- 7ca55517c0d8afd9: prop:rush_att Chris Rodriguez Jr. → L
+- 97b98fdff114ffa6: prop:pass_yds DJ Uiagalelei → L
+- f2ee27d0e61e2b1f: prop:rec Rhamondre Stevenson → W
+- e50c5a72507ffdff: prop:rush_att Omarion Hampton → W
+- 7a6345baf82ee68b: prop:rec Christian McCaffrey → W
+- 06355524e09ea547: prop:rush_att Christian McCaffrey → L
+- 78e852df8c21602a: prop:rush_att Quinshon Judkins → L
+- e1fbc13758de8674: prop:pass_att Tyler Shough → W
+- 6d29e564b10a38af: prop:rec Chris Olave → W
+- 019a070c2119967a: prop:pass_att C.J. Stroud → L
+- 3a409ec636f2b4cd: prop:pass_att Jacoby Brissett → L
+- 08a20c0795385469: prop:rec Zay Flowers → L
+- 690b84bc04bd67c2: prop:rush_att David Montgomery → L
+- 9fd980802d12edfe: prop:pass_att Michael Penix Jr. → L
+- 3ee30e5b3e0b460e: prop:pass_cmp Michael Penix Jr. → L
+- 45f26e55292b3cd8: prop:pass_att Cam Ward → L
+- 57a07d640eb1d6e2: prop:pass_att Trevor Lawrence → L
+- 09164b20b5aab17a: prop:rec_yds Brian Thomas Jr → L
+- ab9ff1b4ce5a47dc: prop:rush_att Chris Rodriguez Jr. → L
+- 125976595c679ea4: prop:int Mac Jones → W
+- 3265ab340eea514c: prop:rec_yds Jaxon Smith-Njigba → L
+- 1e0ae77a35f70e73: prop:pass_att Deshaun Watson → L
+- 9b05caae0fc6b445: prop:rec_yds Brock Bowers → V
+- 4a87a431beb4bb24: prop:rec Brock Bowers → V
+- f64da2872b0c2748: prop:rush_att Quinshon Judkins → L
+- f5ad9e7d41f3568d: prop:pass_att Tyler Shough → W
+- 96fb5f922362ffac: prop:rec Chris Olave → W
+- 5b022f04374339fa: prop:rec Ja'Marr Chase → L
+- a084d3a5e835fc3a: prop:rec Mike Gesicki → L
+- aecc390069a9db99: prop:pass_att Geno Smith → W
+- 9aacc497c6a2a930: prop:pass_yds Geno Smith → L
+- 6acdbedb06bd0c35: total None → W
+- 7f9cd7363f271b89: prop:pass_att C.J. Stroud → L
+- 1bc7fe11077f7ae3: prop:pass_att Jacoby Brissett → L
+- 9c7aeb5cdfd5eee1: prop:pass_yds C.J. Stroud → L
+- f404a901f2618da9: prop:rush_att David Montgomery → L
+- 4ffe157b4ddaf7a0: prop:pass_att Michael Penix Jr. → L
+- bef6f14777f65fa7: prop:pass_cmp Michael Penix Jr. → L
+- 9c7dad08a27dc2f9: prop:pass_yds Michael Penix Jr. → L
+- 6e459c25af301a39: total None → W
+- 0967f38874ad9c52: prop:pass_att Cam Ward → L
+- 21afea86ec268945: prop:pass_att Trevor Lawrence → L
+- 49b78be0a336bb47: prop:rec Josh Cameron → W
+- 333cf2bf27140671: prop:rush_att Chris Rodriguez Jr. → L
+- 2560f4891714e418: prop:rush_att Tony Pollard → L
+- a6a5ce6794e977f9: prop:pass_yds Anthony Richardson → L
+- e4c5f7fa2849dae6: prop:rec Tyler Warren → W
+- 614fa8c1fc499299: prop:rush_att Cam Skattebo → L
+- 6bed3f8bcb22769b: prop:rush_att Jonathan Taylor → W
+- 9f0814dadae39455: prop:pass_att DJ Uiagalelei → L
+- 84a6b5d2b8a9f3f0: prop:int DJ Uiagalelei → W
+- f62e1dcd44549aa2: prop:pass_yds DJ Uiagalelei → L
+- ca31bee82a44072e: prop:rush_att Rhamondre Stevenson → W
+- 4949a7b52ee66b21: prop:rec_yds Zay Jones → L
+- 6dfc0ec71a4a94b5: prop:rush_att Tyler Allgeier → L
+- b9a571fb3936dfb5: prop:rec Eli Raridon → L
+- 4853602e056dc088: prop:rec Tre Harris → W
+- e678d8ae93d517ce: prop:pass_cmp Mac Jones → W
+- bee84e90b8cfdcad: prop:pass_td Mac Jones → L
+- 1baa90780cc7be99: prop:pass_td Sam Darnold → L
+- cf9b85355d95ac98: prop:pass_yds Mac Jones → L
+- 1793b4ff3c2fedda: prop:pass_yds Sam Darnold → W
+- 3c1f6194b4f3757e: prop:rec_yds Cooper Kupp → L
+- a8a8d2d44eafd0fe: prop:rec_yds George Kittle → L
+- a5161ca390da2333: prop:rec_yds Jadarian Price → W
+- a3e6a926e304e5e6: prop:rec_yds Jaxon Smith-Njigba → L
+- 6e816e8919944285: prop:rec_yds Kyle Juszczyk → V
+- 8636a679ec54728d: prop:rec_yds Mike Evans → W
+- 4c49fe617e0c4a77: prop:rec_yds Zach Charbonnet → L
+- c8492ddcb4362968: prop:rec Christian McCaffrey → L
+- 73cbea9addb01ab0: prop:rec Cooper Kupp → L
+- 57f87b05c19d0a1f: prop:rec Keenan Allen → W
+- 53516d9149763f31: prop:rush_att Christian McCaffrey → W
+- 0969783c00a54852: prop:pass_att Josh Johnson → L
+- 0410d6f30abaecc1: prop:rec_yds Trey McBride → W
+- 11d8e0454f38f5d0: prop:rec Trey McBride → L
+- 364e32fb2abfc492: prop:rush_att Jacory Croskey-Merritt → L
+- bae352730f839d60: prop:rec_yds Jaxon Smith-Njigba → L
+- 3b9a4f8ed87962b9: prop:rec_yds Mike Evans → W
+- e92a826a3917a90a: prop:rec Christian McCaffrey → W
+- 5b9e55a547759b3d: prop:rec George Kittle → L
+- f2a034c21b661abd: prop:rush_att Christian McCaffrey → L
+- eecef9506251aedb: prop:pass_att Deshaun Watson → L
+- 8861d6001174c4cb: prop:pass_att Fernando Mendoza → L
+- 3d2b37ec9c4b778d: prop:pass_cmp Deshaun Watson → L
+- 00bf02f585c7aa38: prop:rush_att Quinshon Judkins → L
+- 173f3a64f45a7bc0: spread None → L
+- a18084dd363be4da: prop:pass_cmp DJ Uiagalelei → L
+- e24b20a7b877af5a: prop:int DJ Uiagalelei → W
+- 1a0a75a6503c1617: prop:int Tommy DeVito → W
+- 296f6176222fb661: prop:pass_yds DJ Uiagalelei → L
+- 19fc3e050ed6347c: prop:rush_att Omarion Hampton → W
+- 8db988657b935ab9: prop:rush_att Rhamondre Stevenson → W
+- 58566ab793827f58: spread None → L
+- d67d1a2e861e9d4a: prop:pass_cmp Josh Johnson → L
+- 6a77417652d7f0c1: prop:rec Trey McBride → L
+- b48ad4071e464351: spread None → L
+- 06a3fe238affd889: prop:int Mac Jones → W
+- fb35c520d0439fb0: prop:pass_yds Mac Jones → L
+- 0be4c7169053da1b: prop:rec_yds Jaxon Smith-Njigba → L
+- f42f05ddfa27c375: prop:rush_att Christian McCaffrey → L
+- efd57bf4939e35c0: prop:rush_att Zach Charbonnet → W
+- 055c97ca9f19fe91: prop:pass_cmp Fernando Mendoza → W
+- 58f25a47d054dd40: prop:int Fernando Mendoza → W
+- e0481222a4d2f4cb: prop:pass_td Deshaun Watson → W
+- 8a6f37762fc66302: prop:pass_td Fernando Mendoza → L
+- b0a83a6b3b6dd91d: prop:rec_yds Ashton Jeanty → L
+- 1a3421162d2bb510: prop:rec_yds Harold Fannin Jr. → L
+- 34c9d74e763cca3f: prop:rec_yds Jalen Nailor → V
+- f3f865b7e877c4c1: prop:rec_yds Michael Mayer → L
+- 9de8a16b20dcbaff: prop:rec_yds Quinshon Judkins → L
+- 811983cc6042e5c6: prop:rec_yds Tre Tucker → W
+- 93b1fef91eb5d66a: prop:rec Dylan Sampson → W
+- dcc515fc00eeca17: prop:rec Jalen Nailor → V
+- 7d013de53c664304: prop:rec KC Concepcion → L
+- 80daa7c3094ba359: prop:rec Michael Mayer → L
+- 1859addfd943c4d6: prop:rec Quinshon Judkins → L
+- 7d71ba8cd8b00442: prop:rec Tre Tucker → W
+- ca8fe89a75f90bf3: prop:rush_att Ashton Jeanty → L
+- 941c610cd20f0f7a: prop:rush_att Deshaun Watson → W
+- e012ba17667c4fde: prop:rush_att Dylan Sampson → W
+- 60fae4c00bc5ffab: prop:rush_yds Ashton Jeanty → W
+- 9ea62ee7d6b58582: prop:pass_att Deshaun Watson → L
+- 5f0e520f4f4d4b69: prop:pass_att Fernando Mendoza → L
+- b893ec95fe53e0dd: prop:int Deshaun Watson → L
+- 1628df0896ab543f: prop:rec Ashton Jeanty → L
+- ab61a89946e7a3d1: prop:rec Harold Fannin Jr. → W
+- 4df2fd2c76135adf: prop:rush_att Quinshon Judkins → L
+- 28f67614ac7cdd52: total None → W
+- fcf170303d4b27d2: prop:pass_att Deshaun Watson → L
+- 1923f8f15ec1cc65: prop:pass_att Fernando Mendoza → L
+- d141ba63b10dfd1b: prop:pass_yds Deshaun Watson → L
+- 7c1caeb8548977cb: prop:rush_att Quinshon Judkins → L
+- 767916bbcdead81c: prop:pass_cmp Fernando Mendoza → L
+- 16adc4a6b2c698e7: prop:rec Jerry Jeudy → W
+- 8264a447a6440b40: prop:rec Tre Tucker → L
+- d404b04bd72a2b04: prop:rush_att Quinshon Judkins → L
 
 ### 10 largest-|ln(A/L)| losses (10 rows)
 
+- 6faeba3dce3045ba: prop:rec_yds Tai Felton A=0.0 L=23.5 |ln|=7.762
 - 27ac767c3ba7b980: prop:rec Evan Engram A=0.0 L=2.5 |ln|=5.521
+- 6b312dce653de047: prop:rec Tai Felton A=0.0 L=2.5 |ln|=5.521
+- 5adefb611a47a0d5: prop:rec Tai Felton A=0.0 L=2.5 |ln|=5.521
+- a57ac39c6df19893: prop:rec Tai Felton A=0.0 L=2.5 |ln|=5.521
+- a37a0815ca210bb4: prop:rec Tai Felton A=0.0 L=2.5 |ln|=5.521
 - 231f1bcf19dea9cb: prop:rec Saquon Barkley A=0.0 L=1.5 |ln|=5.011
-- 8f8be91cdf4500f9: prop:rush_yds Patrick Mahomes A=2.0 L=13.5 |ln|=1.910
-- 42528ffa59c52ca4: prop:rush_yds Patrick Mahomes A=2.0 L=9.5 |ln|=1.558
-- b01ee84c7c85d315: prop:rec Adam Trautman A=2.0 L=0.5 |ln|=1.386
-- 92c97c4ac5734228: prop:rec_yds Adam Trautman A=17.0 L=4.5 |ln|=1.329
-- b31a3eef30264f9c: prop:rush_att Saquon Barkley A=5.0 L=16.5 |ln|=1.194
-- d9ea4ba1b7122ff2: prop:rush_att Saquon Barkley A=5.0 L=16.5 |ln|=1.194
-- 88e09bf313336da6: prop:rush_att Saquon Barkley A=5.0 L=16.5 |ln|=1.194
-- 308a485c7935b467: prop:rec_yds DeVonta Smith A=200.0 L=65.5 |ln|=1.116
+- b5e87c8c49f1f10e: prop:rec Samaje Perine A=0.0 L=1.5 |ln|=5.011
+- 45d0648aa65da535: prop:rec Elijah Higgins A=0.0 L=1.5 |ln|=5.011
+- 5b022f04374339fa: prop:rec Ja'Marr Chase A=1.0 L=7.5 |ln|=2.015
 
-### AVAILABILITY / ROLE_SHIFT (61 rows)
+### AVAILABILITY / ROLE_SHIFT (200 rows)
 
 - 17d326ddf301e648: ROLE_SHIFT prop:rec Konata Mumpfield
 - d31d17ed0972fde8: ROLE_SHIFT prop:rush_att Kaleb Johnson
@@ -508,5 +839,144 @@ Generated: 2026-11-29T12:09:53.319475+00:00
 - f58745c09db5d45d: ROLE_SHIFT prop:rec Troy Franklin
 - 1588c7b15cec452f: ROLE_SHIFT prop:rush_att Bo Nix
 - 7cfe3e41c925b33a: ROLE_SHIFT prop:rush_yds Bo Nix
+- a5f1751a4a68c63e: ROLE_SHIFT prop:rush_att Woody Marks
+- 3580c27bd7e64ed0: ROLE_SHIFT prop:rec Justin Jefferson
+- 19678b9130fb755d: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- 3b6dead0e013ac48: ROLE_SHIFT prop:rush_att Omarion Hampton
+- 5850e818ec41a4e1: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- 8bfcaac7b343b29d: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- b0cf188a06edaad9: ROLE_SHIFT prop:pass_cmp Anthony Richardson
+- efffe2392bfe840a: ROLE_SHIFT prop:rush_att Anthony Richardson
+- d397dd8e27672636: ROLE_SHIFT prop:rec Chris Olave
+- cbc5c9c99ddfbd65: ROLE_SHIFT prop:rec Justin Jefferson
+- abf6671aad832781: ROLE_SHIFT prop:rec_yds Brian Thomas Jr
+- 490a2ecaad4f1666: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- 09e0b1dc15e3ebd3: ROLE_SHIFT prop:rush_att Omarion Hampton
+- 13b8fc6fa3ccd49c: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- 060b52ae0e4a2da1: ROLE_SHIFT prop:pass_yds Mac Jones
+- f8dc39a4968f5c17: ROLE_SHIFT prop:rush_att Zach Charbonnet
+- 2949dc882a644cd8: ROLE_SHIFT prop:pass_cmp Anthony Richardson
+- e6a70cd2b5f011b2: ROLE_SHIFT prop:rush_att Anthony Richardson
+- 38f8531fe2841ad3: ROLE_SHIFT prop:rush_att J.J. McCarthy
+- 194e0efae2487fd7: ROLE_SHIFT prop:pass_yds Anthony Richardson
+- 4692330b64701c82: ROLE_SHIFT prop:rush_att Anthony Richardson
+- cc59943d08764cd1: ROLE_SHIFT prop:rush_att J.J. McCarthy
+- 9a39ecc4622ce27c: ROLE_SHIFT prop:rec Josh Cameron
+- 1eca0a68f27c9f70: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- 526a40a2ab927ec4: ROLE_SHIFT prop:rush_yds Chris Rodriguez Jr.
+- 1fc89db1506ab2e6: ROLE_SHIFT prop:rush_att Omarion Hampton
+- ea1d8ee3251d068f: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- daecf73e5ac1ad57: ROLE_SHIFT prop:rush_att Zach Charbonnet
+- 01a5273ee9ac0edf: ROLE_SHIFT prop:pass_att Anthony Richardson
+- 376e25f4830b0278: ROLE_SHIFT prop:pass_cmp Anthony Richardson
+- 828811b30014c92d: ROLE_SHIFT prop:pass_yds Anthony Richardson
+- 2c0a0c96dd0a7bd0: ROLE_SHIFT prop:rec Chris Olave
+- ccdcb3da8602a0a3: ROLE_SHIFT prop:rush_att Travis Etienne Jr.
+- 3fc965808a4a97e2: ROLE_SHIFT prop:rush_att Omarion Hampton
+- f543ed037f11e1ed: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- 864d5cc19345b241: ROLE_SHIFT prop:pass_yds Mac Jones
+- a4e21e37e341e6ae: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- 5599d92ecfc94192: ROLE_SHIFT prop:rush_att Zach Charbonnet
+- 3b738a3304f24301: ROLE_SHIFT prop:rec Jauan Jennings
+- ad06bf345b199aa1: ROLE_SHIFT prop:rush_att Jordan Mason
+- 5d52922bd4baad53: ROLE_SHIFT prop:rec Brian Thomas Jr
+- 66eb59e15c791174: ROLE_SHIFT prop:rec Josh Cameron
+- eb6eda87f14ebff6: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- 40456045572e0995: ROLE_SHIFT prop:rush_att Omarion Hampton
+- bd59808ec71a16c6: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- d74b4e3e506d499f: ROLE_SHIFT prop:pass_att Mac Jones
+- 3e951e91e76a2c44: ROLE_SHIFT prop:pass_yds Mac Jones
+- 6ba2e52ed7d34133: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- 31ce23acf5e818ad: ROLE_SHIFT prop:rush_att Anthony Richardson
+- a3a78c275cdcf910: ROLE_SHIFT prop:rush_att J.J. McCarthy
+- f7aac556e25e774f: ROLE_SHIFT prop:rush_att Travis Etienne Jr.
+- 47dac451702af675: ROLE_SHIFT prop:rec Justin Jefferson
+- 72ff38e7315314b6: ROLE_SHIFT prop:rec T.J. Hockenson
+- a0339e859cc1572f: ROLE_SHIFT prop:rec_yds Brian Thomas Jr
+- 79ba310f3c862a61: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- 8049a190cb5e2789: ROLE_SHIFT prop:rec Josh Cameron
+- c6c8cca5816cc6c2: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- a9f29ee65a84ab89: ROLE_SHIFT prop:pass_yds Tommy DeVito
+- f799160eda399d81: ROLE_SHIFT prop:rush_att Omarion Hampton
+- ce4b6b6bea5ff71d: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- 55d7ec6cd7a5ee50: ROLE_SHIFT prop:rush_att Breece Hall
+- f1887f26e9e4e6a0: ROLE_SHIFT prop:rush_att Tyler Allgeier
+- ffa6942fb3a4b77a: ROLE_SHIFT prop:rec Josh Cameron
+- 7ca55517c0d8afd9: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- f2ee27d0e61e2b1f: ROLE_SHIFT prop:rec Rhamondre Stevenson
+- e50c5a72507ffdff: ROLE_SHIFT prop:rush_att Omarion Hampton
+- 6d29e564b10a38af: ROLE_SHIFT prop:rec Chris Olave
+- 09164b20b5aab17a: ROLE_SHIFT prop:rec_yds Brian Thomas Jr
+- ab9ff1b4ce5a47dc: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- 9a3b8b7fd0ffd9b5: ROLE_SHIFT prop:pass_yds Mac Jones
+- 3265ab340eea514c: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- 96fb5f922362ffac: ROLE_SHIFT prop:rec Chris Olave
+- 49b78be0a336bb47: ROLE_SHIFT prop:rec Josh Cameron
+- 333cf2bf27140671: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
+- a6a5ce6794e977f9: ROLE_SHIFT prop:pass_yds Anthony Richardson
+- e4c5f7fa2849dae6: ROLE_SHIFT prop:rec Tyler Warren
+- ca31bee82a44072e: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- fd1aa7c375817899: ROLE_SHIFT prop:rec_yds Simi Fehoko
+- a108d584b3c8fecd: ROLE_SHIFT prop:rec_yds Treylon Burks
+- 9258c288472d2751: ROLE_SHIFT prop:rec Austin Ekeler
+- ce6e2a3afcb4885e: ROLE_SHIFT prop:rec Chig Okonkwo
+- 5be59c1315b0c017: ROLE_SHIFT prop:rec Harrison Wallace III
+- 949eb91b06d64ad7: ROLE_SHIFT prop:rec Jacory Croskey-Merritt
+- 16df7e655dbec4c2: ROLE_SHIFT prop:rec Simi Fehoko
+- 98e77fd387e4d209: ROLE_SHIFT prop:rec Treylon Burks
+- af2b350c6c33f02d: ROLE_SHIFT prop:rec Tyler Allgeier
+- 6dfc0ec71a4a94b5: ROLE_SHIFT prop:rush_att Tyler Allgeier
+- afe83b9287a9bd49: ROLE_SHIFT prop:rush_yds Rachaad White
+- b785bc5afc223416: ROLE_SHIFT prop:rush_yds Tyler Allgeier
+- 9d708ee602a12799: ROLE_SHIFT prop:pass_att Tommy DeVito
+- b87c016d53f15129: ROLE_SHIFT prop:pass_cmp Tommy DeVito
+- 6b1b0fd3581c7bb8: ROLE_SHIFT prop:pass_yds Tommy DeVito
+- 6a72b561ee7ae567: ROLE_SHIFT prop:rec_yds Hunter Henry
+- 574514cce2bed067: ROLE_SHIFT prop:rec_yds Kimani Vidal
+- ee3fb765a2fcaf83: ROLE_SHIFT prop:rec_yds Quentin Johnston
+- 11693d1c185e85c8: ROLE_SHIFT prop:rec_yds Rhamondre Stevenson
+- 77b8365c0c52cd9e: ROLE_SHIFT prop:rec_yds Tre Harris
+- bae9b3ad383d7789: ROLE_SHIFT prop:rec Hunter Henry
+- 76afe9192917b7b6: ROLE_SHIFT prop:rec Kimani Vidal
+- 14d381caabb92a12: ROLE_SHIFT prop:rec Rhamondre Stevenson
+- 4853602e056dc088: ROLE_SHIFT prop:rec Tre Harris
+- 4dab3d9371bb404e: ROLE_SHIFT prop:rush_att Omarion Hampton
+- 255114994958e08b: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- 9199d5c03ff339dd: ROLE_SHIFT prop:rush_yds Kimani Vidal
+- f78e188feed5fbc7: ROLE_SHIFT prop:rush_yds Omarion Hampton
+- cdc6316347dd7ef5: ROLE_SHIFT prop:pass_att Mac Jones
+- e678d8ae93d517ce: ROLE_SHIFT prop:pass_cmp Mac Jones
+- cf9b85355d95ac98: ROLE_SHIFT prop:pass_yds Mac Jones
+- 3c1f6194b4f3757e: ROLE_SHIFT prop:rec_yds Cooper Kupp
+- 0c88784dd1890970: ROLE_SHIFT prop:rec_yds Deebo Samuel
+- a5161ca390da2333: ROLE_SHIFT prop:rec_yds Jadarian Price
+- a3e6a926e304e5e6: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- 4c49fe617e0c4a77: ROLE_SHIFT prop:rec_yds Zach Charbonnet
+- cd1953da5b146652: ROLE_SHIFT prop:rec AJ Barner
+- 73cbea9addb01ab0: ROLE_SHIFT prop:rec Cooper Kupp
+- 946416002381551c: ROLE_SHIFT prop:rec Deebo Samuel
+- 2e62175407e28734: ROLE_SHIFT prop:rec Jadarian Price
+- a691f1811b32b640: ROLE_SHIFT prop:rec Jaxon Smith-Njigba
+- 57f87b05c19d0a1f: ROLE_SHIFT prop:rec Keenan Allen
+- ff80a90efd9ad851: ROLE_SHIFT prop:rush_att Kaelon Black
+- 0175a55be70cb3d0: ROLE_SHIFT prop:rush_att Zach Charbonnet
+- 659e2a77ee8a0a51: ROLE_SHIFT prop:rush_yds Kaelon Black
+- 095561434bb68c14: ROLE_SHIFT prop:rush_yds Zach Charbonnet
+- bae352730f839d60: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- 19fc3e050ed6347c: ROLE_SHIFT prop:rush_att Omarion Hampton
+- 8db988657b935ab9: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
+- fb35c520d0439fb0: ROLE_SHIFT prop:pass_yds Mac Jones
+- 0be4c7169053da1b: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
+- efd57bf4939e35c0: ROLE_SHIFT prop:rush_att Zach Charbonnet
+- f3a1769b52efa405: ROLE_SHIFT prop:rec_yds Jack Bech
+- d318c1f435a3fb55: ROLE_SHIFT prop:rec_yds Jerry Jeudy
+- 811983cc6042e5c6: ROLE_SHIFT prop:rec_yds Tre Tucker
+- 9c7a317204a8b60e: ROLE_SHIFT prop:rec Jerry Jeudy
+- 80daa7c3094ba359: ROLE_SHIFT prop:rec Michael Mayer
+- 1859addfd943c4d6: ROLE_SHIFT prop:rec Quinshon Judkins
+- 7d71ba8cd8b00442: ROLE_SHIFT prop:rec Tre Tucker
+- 941c610cd20f0f7a: ROLE_SHIFT prop:rush_att Deshaun Watson
+- 16adc4a6b2c698e7: ROLE_SHIFT prop:rec Jerry Jeudy
+- 8264a447a6440b40: ROLE_SHIFT prop:rec Tre Tucker
 
-Total flagged: 420
+Total flagged: 870
