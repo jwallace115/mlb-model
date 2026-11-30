@@ -1,17 +1,12 @@
 {
- "started_utc": "2026-11-30T19:17:04.044386+00:00",
- "finished_utc": "2026-11-30T19:24:05.939601+00:00",
+ "started_utc": "2026-11-30T19:47:03.870417+00:00",
+ "finished_utc": "2026-11-30T19:47:04.291932+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-   "text": "injury_change: inj_Carolina Panthers"
-  }
- ],
- "games_read": 1,
- "frozen_file": "ai_opinions_20261130T191704Z.parquet",
- "spend_usd": 47.3965,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }

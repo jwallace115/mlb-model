@@ -40,23 +40,23 @@
   "freeze_file": null
  },
  {
-  "sport": "ncaaf",
+  "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-11-30T19:19:05.223014+00:00",
-  "finished_utc": "2026-11-30T19:19:05.223014+00:00",
+  "started_utc": "2026-11-30T19:47:04.228616+00:00",
+  "finished_utc": "2026-11-30T19:47:04.228616+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
   "freeze_file": null
  },
  {
-  "sport": "nfl",
+  "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-11-30T19:24:05.890698+00:00",
-  "finished_utc": "2026-11-30T19:24:05.890698+00:00",
-  "result": "COMPLETE",
+  "started_utc": "2026-11-30T19:49:04.284417+00:00",
+  "finished_utc": "2026-11-30T19:49:04.284417+00:00",
+  "result": "no_triggers",
   "step": "window_watch",
-  "message": "['injury_change: inj_Carolina Panthers']",
-  "freeze_file": "ai_opinions_20261130T191704Z.parquet"
+  "message": "",
+  "freeze_file": null
  }
 ]
