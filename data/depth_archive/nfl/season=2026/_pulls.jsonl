@@ -488,3 +488,6 @@
 {"utc": "20261129T1830Z", "feed": "espn_depth", "sha256": "af857bda5533da2e631c1bd31f097b2d7a42f91294cdc88b7dc0dceb7fa684d3", "status": "written"}
 {"utc": "20261130T0030Z", "feed": "espn_depth", "sha256": "3b66ebb2b42232937e8691a1b2763a1e490e79da48a05cdc15c7c817cc33b451", "status": "written"}
 {"utc": "20261130T0630Z", "feed": "espn_depth", "sha256": "b011c90797b9e89f375f37b18cc6f14211c144b0361631291c53b280037d4ea7", "status": "written"}
+{"utc": "20261130T0901Z", "feed": "nflverse_depth", "file": "depth_charts.parquet", "sha256": "b9012a7543b90970f45272617d30dd5212985394c7ecb8d2ff557fb2c1163fda", "max_dt": "2026-11-30T07:01:16+00:00", "rows": 2404, "status": "delta"}
+{"utc":"20261130T0900Z","feed":"nflverse_injuries","file":"injuries.parquet","sha256":"53501109cbf06e8e33ed41a99ddd6025c4c684428fe0f06ef6e65c9afa0a51ca","status":"written"}
+{"utc":"20261130T0900Z","feed":"nflverse_rosters","file":"rosters_weekly.parquet","sha256":"de0e0c23fae6f7352e5eac83e894367ccd258e8065f161369275332803cbca26","status":"written"}
