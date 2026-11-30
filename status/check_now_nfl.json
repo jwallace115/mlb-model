@@ -1,17 +1,12 @@
 {
- "started_utc": "2026-11-30T03:47:03.999359+00:00",
- "finished_utc": "2026-11-30T03:56:21.845025+00:00",
+ "started_utc": "2026-11-30T04:17:04.413448+00:00",
+ "finished_utc": "2026-11-30T04:17:04.834740+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-   "text": "ml_move: pinnacle novig 0.392\u21920.359"
-  }
- ],
- "games_read": 1,
- "frozen_file": "ai_opinions_20261130T034703Z.parquet",
- "spend_usd": 47.2899,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }
