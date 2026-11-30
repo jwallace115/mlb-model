@@ -22975,5 +22975,139 @@
     "2cdaecba7c0bff9b58a48a82e6ee17a7": "line_move: hardrockbet_fl totals Over 44.0\u219243.0; line_move: hardrockbet_fl totals Under 44.0\u219243.0"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261130T191704Z.parquet",
+  "sha256": "a85873e9aec668d1aa87cd5d4fbc368d0cb85bdf74490b92c52d61174d46082a",
+  "logged_utc": "2026-11-30T19:17:04.044386+00:00",
+  "rows": 77,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.961,
+  "revised_rows": 77,
+  "oldest_source_age_min": 1799.3,
+  "first_kickoff_utc": "2026-12-01T01:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261130T190008Z.parquet",
+   "inputs_digest": "{\"2cdaecba7c0bff9b58a48a82e6ee17a7\": \"d0386667562517db\"}",
+   "components": {
+    "2cdaecba7c0bff9b58a48a82e6ee17a7": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       160
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       -190
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Carolina Panthers",
+       3.5,
+       -110
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       -3.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       43.0,
+       -115
+      ],
+      [
+       "Under",
+       43.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       162
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       -182
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Carolina Panthers",
+       3.5,
+       -110
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       -3.5,
+       100
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.5,
+       -105
+      ],
+      [
+       "Under",
+       43.5,
+       -107
+      ]
+     ],
+     "props_ts": "2026-11-29T13:17:48.957790+00:00",
+     "inj_Tampa Bay Buccaneers": "5daaed76e7483375",
+     "inj_Carolina Panthers": "34bc956b2b46887c",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Anxiety, anger and the human side of a coach on th",
+      "Buccaneers will need more from Baker Mayfield and ",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Damn the record. Damn the chaos. Panthers coach Da",
+      "How Panthers rookie's big play became an all-timer",
+      "How active NFL players continue to redefine all-ti",
+      "NFL Week 12 arrivals: Aaron Donald leads arrivals ",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 latest intel, buzz questions, news, fa",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "Panthers OLB Patrick Jones II (ankle) out vs. Bucc",
+      "Panthers face decision on Jonathon Brooks' return",
+      "Panthers look to rebound against the Buccaneers",
+      "Panthers-Buccaneers betting: Give edge to Tampa Ba",
+      "Playoff hero Patrick Jeffers is now in the ESPN fa",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261130T1905Z.parquet"
+    }
+   },
+   "triggers": {
+    "2cdaecba7c0bff9b58a48a82e6ee17a7": "injury_change: inj_Carolina Panthers"
+   }
+  }
  }
 ]
