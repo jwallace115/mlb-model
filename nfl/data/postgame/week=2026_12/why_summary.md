@@ -1,48 +1,48 @@
 # WHY Summary — Week 12
 
-Generated: 2026-11-30T12:37:35.304753+00:00
+Generated: 2026-12-01T12:39:44.656113+00:00
 
 
 ## Graded rows
 
-- ai_nfl / moneyline / L: 2
+- ai_nfl / moneyline / L: 3
 - ai_nfl / moneyline / W: 4
 - ai_nfl / prop:int / L: 13
 - ai_nfl / prop:int / W: 20
-- ai_nfl / prop:pass_att / L: 81
-- ai_nfl / prop:pass_att / W: 50
+- ai_nfl / prop:pass_att / L: 82
+- ai_nfl / prop:pass_att / W: 54
 - ai_nfl / prop:pass_cmp / L: 31
-- ai_nfl / prop:pass_cmp / W: 18
+- ai_nfl / prop:pass_cmp / W: 19
 - ai_nfl / prop:pass_td / L: 6
-- ai_nfl / prop:pass_td / W: 7
-- ai_nfl / prop:pass_yds / L: 55
+- ai_nfl / prop:pass_td / W: 8
+- ai_nfl / prop:pass_yds / L: 58
 - ai_nfl / prop:pass_yds / V: 1
-- ai_nfl / prop:pass_yds / W: 47
+- ai_nfl / prop:pass_yds / W: 50
 - ai_nfl / prop:rec / L: 76
 - ai_nfl / prop:rec / V: 9
-- ai_nfl / prop:rec / W: 75
-- ai_nfl / prop:rec_yds / L: 50
+- ai_nfl / prop:rec / W: 76
+- ai_nfl / prop:rec_yds / L: 51
 - ai_nfl / prop:rec_yds / V: 8
-- ai_nfl / prop:rec_yds / W: 58
-- ai_nfl / prop:rush_att / L: 107
-- ai_nfl / prop:rush_att / W: 73
-- ai_nfl / prop:rush_yds / L: 30
-- ai_nfl / prop:rush_yds / W: 38
-- ai_nfl / spread / L: 25
+- ai_nfl / prop:rec_yds / W: 59
+- ai_nfl / prop:rush_att / L: 108
+- ai_nfl / prop:rush_att / W: 77
+- ai_nfl / prop:rush_yds / L: 32
+- ai_nfl / prop:rush_yds / W: 39
+- ai_nfl / spread / L: 26
 - ai_nfl / spread / P: 3
-- ai_nfl / spread / W: 22
-- ai_nfl / total / L: 31
-- ai_nfl / total / W: 51
+- ai_nfl / spread / W: 23
+- ai_nfl / total / L: 32
+- ai_nfl / total / W: 54
 
 ## why_code_auto (losses)
 
-- SCRIPT: 215
-- ROLE_SHIFT: 105
-- EFFICIENCY: 84
+- SCRIPT: 218
+- ROLE_SHIFT: 103
+- EFFICIENCY: 88
 - UNDEFINED: 27
-- TURNOVERS: 18
-- NOISE: 17
-- SHARE_OTHER: 10
+- TURNOVERS: 20
+- NOISE: 18
+- SHARE_OTHER: 13
 - GARBAGE: 5
 - OT: 4
 - NON_OFFENSIVE_TD: 2
@@ -50,25 +50,25 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 
 ## why_code_auto (wins)
 
-- SCRIPT: 139
-- ROLE_SHIFT: 95
-- EFFICIENCY: 89
-- TURNOVERS: 44
+- SCRIPT: 150
+- ROLE_SHIFT: 94
+- EFFICIENCY: 93
+- TURNOVERS: 48
 - UNDEFINED: 35
 - NOISE: 18
+- SHARE_OTHER: 6
 - GARBAGE: 6
-- SHARE_OTHER: 5
 - NON_OFFENSIVE_TD: 4
 - OT: 1
 
 ## Thesis verdicts
 
-- thesis_source=freeze: 972 rows
+- thesis_source=freeze: 1003 rows
 - thesis_source=nan: 0 rows
 
 ## Freeze-join accounting
 
-- Freeze-sourced thesis: 972
+- Freeze-sourced thesis: 1003
 - Tag-map thesis: 0
 - No thesis: 0
 
@@ -100,7 +100,7 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 ## FLAGGED FOR THE TUESDAY READ
 
 
-### Top 20 picks (660 rows)
+### Top 20 picks (687 rows)
 
 - fe131f7afaf62a4a: total None → W
 - a652c0b3f012e4a9: prop:pass_att Jordan Love → W
@@ -564,10 +564,14 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - 703752bec0612d1d: prop:pass_att Tyler Shough → W
 - 90d386816d28c031: prop:pass_cmp Tyler Shough → L
 - c9a97c5e12166fe8: total None → W
+- d0456e3ea99b00ea: prop:pass_att Bryce Young → W
+- 8acd18b170062bef: prop:rush_yds Bucky Irving → L
+- 5a4c7daceb8306eb: prop:rush_yds Chuba Hubbard → W
 - 12f2c4fdf8e7bf97: prop:pass_att Deshaun Watson → W
 - 271fe9f218d29791: prop:pass_att Fernando Mendoza → L
 - 12fecbd56dd70e31: prop:rush_att Quinshon Judkins → W
 - 0d264df6dca8a305: total None → L
+- e6dda1b02551d8d1: prop:pass_yds Bryce Young → W
 - 3f67e562bfe86a8b: prop:pass_att Geno Smith → W
 - 1fbd15ee28b17470: prop:pass_att C.J. Stroud → L
 - 1a3626262cb7b1c5: prop:pass_att Jacoby Brissett → L
@@ -590,6 +594,11 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - 5999391cd9b2ed12: prop:pass_cmp Tyler Shough → L
 - 538e0a7cedb94ee4: prop:rush_att Chase Brown → W
 - 7e8b562b35d0e89f: total None → L
+- 22cd6730b07e335f: prop:pass_att Bryce Young → W
+- 1797c18dd45179c5: prop:pass_yds Bryce Young → L
+- fec664ebd814eecc: prop:rec_yds Tetairoa McMillan → W
+- 45737ae480821a15: prop:rush_att Bucky Irving → W
+- d6dfdab93f2e910b: total None → L
 - 824fd0aa7936f121: prop:pass_att Josh Johnson → L
 - effe0fa5e0f6999a: prop:rec Trey McBride → L
 - 715b4dc83af5d915: prop:rush_att Jacory Croskey-Merritt → L
@@ -762,6 +771,24 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - 16adc4a6b2c698e7: prop:rec Jerry Jeudy → W
 - 8264a447a6440b40: prop:rec Tre Tucker → L
 - d404b04bd72a2b04: prop:rush_att Quinshon Judkins → L
+- 692d6447c99f2b16: moneyline None → L
+- 00dfad05dcbd29d9: prop:pass_att Bryce Young → W
+- 8fb7269534a5953f: prop:rec Kenny Gainwell → W
+- 809e797e5cc3786b: prop:pass_att Bryce Young → L
+- 0e4659b79d69ad02: prop:pass_yds Baker Mayfield → W
+- 911eb149ebe50d29: prop:rush_att Bucky Irving → W
+- 9b65cf9f59d023ca: spread None → W
+- 1733e2a357d4a5cd: prop:pass_yds Bryce Young → L
+- d849be08aa6a347a: prop:rush_yds Bucky Irving → L
+- 61c8a7b46eeba3f7: prop:pass_td Baker Mayfield → W
+- 17d8332993551018: prop:rush_att Bucky Irving → W
+- 5a13259fd7d4964f: prop:rush_att Chuba Hubbard → L
+- 69ab51e6cb201ad1: prop:pass_yds Bryce Young → L
+- 0d7b8cfd28d852ba: total None → W
+- 33f93971b1d7a14b: prop:pass_att Bryce Young → W
+- dc526317cd880724: prop:pass_yds Baker Mayfield → W
+- 6560f2d3da27e067: prop:rush_att Bucky Irving → W
+- 4649d79d129175d0: spread None → L
 
 ### 10 largest-|ln(A/L)| losses (10 rows)
 
@@ -776,7 +803,7 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - 45d0648aa65da535: prop:rec Elijah Higgins A=0.0 L=1.5 |ln|=5.011
 - 5b022f04374339fa: prop:rec Ja'Marr Chase A=1.0 L=7.5 |ln|=2.015
 
-### AVAILABILITY / ROLE_SHIFT (200 rows)
+### AVAILABILITY / ROLE_SHIFT (197 rows)
 
 - 17d326ddf301e648: ROLE_SHIFT prop:rec Konata Mumpfield
 - d31d17ed0972fde8: ROLE_SHIFT prop:rush_att Kaleb Johnson
@@ -878,7 +905,6 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - a4e21e37e341e6ae: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
 - 5599d92ecfc94192: ROLE_SHIFT prop:rush_att Zach Charbonnet
 - 3b738a3304f24301: ROLE_SHIFT prop:rec Jauan Jennings
-- ad06bf345b199aa1: ROLE_SHIFT prop:rush_att Jordan Mason
 - 5d52922bd4baad53: ROLE_SHIFT prop:rec Brian Thomas Jr
 - 66eb59e15c791174: ROLE_SHIFT prop:rec Josh Cameron
 - eb6eda87f14ebff6: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
@@ -899,7 +925,6 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - a9f29ee65a84ab89: ROLE_SHIFT prop:pass_yds Tommy DeVito
 - f799160eda399d81: ROLE_SHIFT prop:rush_att Omarion Hampton
 - ce4b6b6bea5ff71d: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
-- 55d7ec6cd7a5ee50: ROLE_SHIFT prop:rush_att Breece Hall
 - f1887f26e9e4e6a0: ROLE_SHIFT prop:rush_att Tyler Allgeier
 - ffa6942fb3a4b77a: ROLE_SHIFT prop:rec Josh Cameron
 - 7ca55517c0d8afd9: ROLE_SHIFT prop:rush_att Chris Rodriguez Jr.
@@ -958,9 +983,7 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - 2e62175407e28734: ROLE_SHIFT prop:rec Jadarian Price
 - a691f1811b32b640: ROLE_SHIFT prop:rec Jaxon Smith-Njigba
 - 57f87b05c19d0a1f: ROLE_SHIFT prop:rec Keenan Allen
-- ff80a90efd9ad851: ROLE_SHIFT prop:rush_att Kaelon Black
 - 0175a55be70cb3d0: ROLE_SHIFT prop:rush_att Zach Charbonnet
-- 659e2a77ee8a0a51: ROLE_SHIFT prop:rush_yds Kaelon Black
 - 095561434bb68c14: ROLE_SHIFT prop:rush_yds Zach Charbonnet
 - bae352730f839d60: ROLE_SHIFT prop:rec_yds Jaxon Smith-Njigba
 - 19fc3e050ed6347c: ROLE_SHIFT prop:rush_att Omarion Hampton
@@ -978,5 +1001,6 @@ Generated: 2026-11-30T12:37:35.304753+00:00
 - 941c610cd20f0f7a: ROLE_SHIFT prop:rush_att Deshaun Watson
 - 16adc4a6b2c698e7: ROLE_SHIFT prop:rec Jerry Jeudy
 - 8264a447a6440b40: ROLE_SHIFT prop:rec Tre Tucker
+- 5a13259fd7d4964f: ROLE_SHIFT prop:rush_att Chuba Hubbard
 
-Total flagged: 870
+Total flagged: 894
