@@ -23243,5 +23243,137 @@
     "2cdaecba7c0bff9b58a48a82e6ee17a7": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261201T003203Z.parquet",
+  "sha256": "989941c02d190aae1e57ffaf72df9c94bab03cf3d68e89d3ec5b8f59d5244e8a",
+  "logged_utc": "2026-12-01T00:32:03.405933+00:00",
+  "rows": 77,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.948,
+  "revised_rows": 77,
+  "oldest_source_age_min": 2114.2,
+  "first_kickoff_utc": "2026-12-01T01:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261201T003009Z.parquet",
+   "inputs_digest": "{\"2cdaecba7c0bff9b58a48a82e6ee17a7\": \"035c41953b36a8a7\"}",
+   "components": {
+    "2cdaecba7c0bff9b58a48a82e6ee17a7": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       165
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       -195
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Carolina Panthers",
+       3.5,
+       -115
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       -3.5,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       43.0,
+       -115
+      ],
+      [
+       "Under",
+       43.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       162
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       -181
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Carolina Panthers",
+       3.5,
+       -110
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       -3.5,
+       100
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.5,
+       -106
+      ],
+      [
+       "Under",
+       43.5,
+       -106
+      ]
+     ],
+     "props_ts": "2026-11-29T13:17:48.957790+00:00",
+     "inj_Tampa Bay Buccaneers": "36fae46b8f01cb85",
+     "inj_Carolina Panthers": "b4e5b3544175fcd2",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Anxiety, anger and the human side of a coach on th",
+      "Buccaneers will need more from Baker Mayfield and ",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Damn the record. Damn the chaos. Panthers coach Da",
+      "How Panthers rookie's big play became an all-timer",
+      "How active NFL players continue to redefine all-ti",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: CeeDee Lamb leads arrivals a",
+      "NFL Week 12 arrivals: Chris Jones leads arrivals a",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Jeffery Simmons leads arriva",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "Panthers OLB Patrick Jones II (ankle) out vs. Bucc",
+      "Panthers face decision on Jonathon Brooks' return",
+      "Panthers look to rebound against the Buccaneers",
+      "Panthers-Buccaneers betting: Give edge to Tampa Ba",
+      "Playoff hero Patrick Jeffers is now in the ESPN fa",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261201T0005Z.parquet"
+    }
+   },
+   "triggers": {
+    "2cdaecba7c0bff9b58a48a82e6ee17a7": "anchor_close"
+   }
+  }
  }
 ]
