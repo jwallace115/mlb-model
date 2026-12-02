@@ -1,0 +1,76 @@
+packet built 2026-12-02T15:02Z | snap snap_20261202T150012Z.parquet | props pull 2026-11-30T03:47 | kalshi snap_20261202T1435Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: anchor_morning
+######## Kansas City Chiefs @ Los Angeles Rams  kick 12-04T01:15Z
+  HR ML: Rams +115 / Chiefs -135 (no-vig home 0.447) | Pinnacle no-vig home 0.443
+  HR spread: Rams +2.5 -110 / Chiefs -2.5 -110 | Pinnacle Rams 2.5 (-105) | HR open 2.5 (20261201)
+  HR total: 42.5 O-115/U-105 | Pinnacle 42.5 O-115/U+101 | HR open 43.0
+  Kalshi ML [('Los Angeles R wins', 0.45, 498542), ('Kansas City wins', 0.55, 655322)] | spread [('Kansas City wins by over 2.5 points?', 0.51, 152369), ('Kansas City wins by over 3.5 points?', 0.41, 4277)] | total [('Full Game: over 42.5 points scored?', 0.52, 34870), ('Full Game: over 43.5 points scored?', 0.47, 376008)]
+  -- Kansas City Chiefs injuries (20261202T1230)
+     Acti RB Kenneth Walker III: Chiefs head coach Andy Reid confirmed that Walker (groin) is on track to play Thursday against the Rams after practicing fully Tuesday, Nate Taylor of
+     Ques DT Peter Woods: questionable
+     Ques WR Jalen Royals: Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports.
+     Ques DT Omarr Norman-Lott: questionable
+     Ques OT Jaylon Moore: Moore (ankle) was a limited participant at practice Monday.
+     Acti RB Emmett Johnson: With Kenneth Walker (groin) returning to a full practice Monday, Johnson likely will return to RB2 duties for Thursday night's game against the Rams.
+     Ques G  Joshua Ezeudu: questionable
+     Acti QB Garrett Nussmeier: 
+     Acti TE John FitzPatrick: FitzPatrick reverted to the Chiefs' practice squad Friday, per the NFL's transaction log.
+     Acti TE Noah Gray: Gray caught all three of his targets for 23 yards during the Chiefs' 13-10 loss to the Bills on Thursday.
+     Acti WR Cyrus Allen: Allen caught his lone target for 19 yards during the Chiefs' 13-10 loss to the Bills on Thursday.
+     Acti WR Josh Downs: Downs secured one of four targets for 13 yards in the Chiefs' 13-10 loss to the Bills on Thursday.
+     Acti WR Xavier Worthy: Worthy didn't corral any of his three targets during Thursday's 13-10 loss at Buffalo.
+     Acti WR Rashee Rice: Rice brought in two of five targets for 19 yards in the Chiefs' 13-10 loss to the Bills on Thursday.
+     Ques G  Trey Smith: Head coach Andy Reid said Smith sustained an ankle sprain during Thursday's 13-10 loss in Buffalo, Charles Goldman of AtoZSports.com reports.
+     Acti QB Patrick Mahomes: Mahomes completed 16 of 29 passes for 174 yards with no touchdowns or interceptions and rushed three times for two yards in the Chiefs' 13-10 loss to 
+     Acti TE Travis Kelce: Kelce brought in four of seven targets for 71 yards in the Chiefs' 13-10 loss to the Bills on Thursday.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T20:24 Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- Los Angeles Rams injuries (20261202T1230)
+     Ques TE Tyler Higbee: Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chief
+     Ques RB Kyren Williams: Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against
+     Ques S  Kam Curl: Curl (toe) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.
+     Ques DE Myles Garrett: Garrett (knee) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.
+     Out  C  Coleman Shelton: out
+     Acti QB Ty Simpson: 
+     Inju G  Bill Murray: The Rams placed Murray (Achilles) on injured reserve Saturday.
+     Acti TE Jack Stoll: The Rams signed Stoll off the 49ers' practice squad Saturday.
+     Acti WR Brennan Presley: The Rams signed Presley from the practice squad Saturday.
+     Inju TE Davis Allen: The Rams placed Allen (ankle) on injured reserve Saturday.
+     Inju WR Davante Adams: The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of
+     Acti TE Max Klare: Klare played 52 snaps (43 on offense, nine on special teams) but didn't show up in the box score otherwise during the Rams' 26-13 win over the Packers
+     Acti WR CJ Daniels: Daniels did not draw a target or log a touch Wednesday in a 26-13 win against the Packers.
+     Acti WR Tutu Atwell: Atwell didn't log a touch or target Wednesday in a 26-13 victory over Green Bay.
+     Acti WR Xavier Smith: Smith gained 11 yards on two carries and caught his only target for four yards in a 26-13 win against Green Bay on Wednesday. He added 15 yards on his
+     Acti RB Ronnie Rivers: Rivers returned four kickoffs for 102 yards and did not log a snap on offense in Wednesday's 26-13 victory over the Packers.
+     Acti TE Colby Parkinson: Parkinson caught both of his targets for minus-1 yard in a 26-13 victory over the Packers on Wednesday.
+     Acti WR Konata Mumpfield: Mumpfield brought in four of five targets for 69 yards in the Rams' 26-13 win over the Packers on Wednesday night.
+     Acti QB Matthew Stafford: Stafford completed 16 of 23 passes for 141 yards with no touchdowns and one interception and rushed once for no gain in the Rams' 26-13 win over the P
+     news 12-01T04:57 Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- props (pull 2026-11-30T03:47)
+     * Blake Corum: atd 0.5 (-115), recyd 15.5 (-115/-115), rec 2.5 (+120/-160), ruyd 73.5 (-115/-115)
+     * CJ Daniels: atd 0.5 (+500)
+     * Colby Parkinson: atd 0.5 (+300)
+     * Cyrus Allen: atd 0.5 (+700)
+     * Emmett Johnson: atd 0.5 (-115)
+     * Josh Downs: atd 0.5 (+275)
+     * Konata Mumpfield: atd 0.5 (+275)
+     * Kyren Williams: atd 0.5 (+125), recyd 18.5 (-115/-115), rec 3.5 (+100/-130), ruyd 39.5 (-115/-115)
+     * Matthew Stafford: atd 0.5 (+2000), patd 1.5 (+175/-250), payd 209.5 (-115/-115), ruyd 0.5 (+135/-180)
+     * Max Klare: atd 0.5 (+575)
+     * Noah Gray: atd 0.5 (+650)
+     * Patrick Mahomes: atd 0.5 (+575), patd 1.5 (+105/-135), payd 250.5 (-115/-115)
+     * Rashee Rice: atd 0.5 (+230)
+     * Travis Kelce: atd 0.5 (+210)
+     * Tutu Atwell: atd 0.5 (+575)
+     * Tyler Higbee: atd 0.5 (+300)
+     * Xavier Smith: atd 0.5 (+575)
+     * Xavier Worthy: atd 0.5 (+450)

@@ -291,5 +291,139 @@
     "06e52a676b516186989e3b181a37c8a7": "injury_change: inj_Los Angeles Rams"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261202T150203Z.parquet",
+  "sha256": "77941a18d02f54d3c0fa1eba4a6ba8c990bcbcde396bf14355956b478605b255",
+  "logged_utc": "2026-12-02T15:02:03.513513+00:00",
+  "rows": 36,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.917,
+  "revised_rows": 36,
+  "oldest_source_age_min": 3554.1,
+  "first_kickoff_utc": "2026-12-04T01:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261202T150012Z.parquet",
+   "inputs_digest": "{\"06e52a676b516186989e3b181a37c8a7\": \"4e7834a8255dab5c\"}",
+   "components": {
+    "06e52a676b516186989e3b181a37c8a7": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Kansas City Chiefs",
+       0,
+       -135
+      ],
+      [
+       "Los Angeles Rams",
+       0,
+       115
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Kansas City Chiefs",
+       -2.5,
+       -110
+      ],
+      [
+       "Los Angeles Rams",
+       2.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       42.5,
+       -115
+      ],
+      [
+       "Under",
+       42.5,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Kansas City Chiefs",
+       0,
+       -135
+      ],
+      [
+       "Los Angeles Rams",
+       0,
+       119
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Kansas City Chiefs",
+       -2.5,
+       -107
+      ],
+      [
+       "Los Angeles Rams",
+       2.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.5,
+       -115
+      ],
+      [
+       "Under",
+       42.5,
+       101
+      ]
+     ],
+     "props_ts": "2026-11-30T03:47:54.751597+00:00",
+     "inj_Los Angeles Rams": "85e0117e455edd7b",
+     "inj_Kansas City Chiefs": "e05c5a1e782e672d",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Andy Reid: Chiefs benching struggling Harrison But",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How active NFL players continue to redefine all-ti",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "NFL expected to review catch rules again after rec",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Rams TE Davis Allen to IR; Tyler Higbee has chest ",
+      "Rashee Rice, Chiefs believe he caught pivotal 3rd-",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "Which team is the biggest threat to the Bills in t",
+      "Why the Chiefs and Bills can give thanks to 2017 t"
+     ],
+     "kalshi_snap": "snap_20261202T1435Z.parquet"
+    }
+   },
+   "triggers": {
+    "06e52a676b516186989e3b181a37c8a7": "anchor_morning"
+   }
+  }
  }
 ]
