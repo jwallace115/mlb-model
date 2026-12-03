@@ -1,29 +1,9 @@
 [
  {
   "sport": "nfl",
-  "window": "mid",
-  "started_utc": "2026-11-26T22:07:59.233834+00:00",
-  "finished_utc": "2026-11-26T22:07:59.233834+00:00",
-  "result": "STOP",
-  "step": "reader_v3",
-  "message": "exit -9",
-  "freeze_file": null
- },
- {
-  "sport": "nfl",
   "window": "late",
   "started_utc": "2026-11-28T22:22:26.607850+00:00",
   "finished_utc": "2026-11-28T22:22:26.607850+00:00",
-  "result": "STOP",
-  "step": "reader_v3",
-  "message": "exit -9",
-  "freeze_file": null
- },
- {
-  "sport": "nfl",
-  "window": "prekick",
-  "started_utc": "2026-11-30T22:26:15.077828+00:00",
-  "finished_utc": "2026-11-30T22:26:15.077828+00:00",
   "result": "STOP",
   "step": "reader_v3",
   "message": "exit -9",
@@ -40,10 +20,20 @@
   "freeze_file": null
  },
  {
+  "sport": "nfl",
+  "window": "mid",
+  "started_utc": "2026-12-03T22:08:35.045876+00:00",
+  "finished_utc": "2026-12-03T22:08:35.045876+00:00",
+  "result": "STOP",
+  "step": "reader_v3",
+  "message": "exit -9",
+  "freeze_file": null
+ },
+ {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-03T21:49:05.446635+00:00",
-  "finished_utc": "2026-12-03T21:49:05.446635+00:00",
+  "started_utc": "2026-12-03T22:19:05.722410+00:00",
+  "finished_utc": "2026-12-03T22:19:05.722410+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
@@ -52,11 +42,21 @@
  {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-03T21:49:13.236285+00:00",
-  "finished_utc": "2026-12-03T21:49:13.236285+00:00",
-  "result": "no_triggers",
+  "started_utc": "2026-12-03T22:26:08.608136+00:00",
+  "finished_utc": "2026-12-03T22:26:08.608136+00:00",
+  "result": "COMPLETE",
   "step": "window_watch",
-  "message": "",
+  "message": "['anchor_prekick']",
+  "freeze_file": "ai_opinions_20261203T221704Z.parquet"
+ },
+ {
+  "sport": "nfl",
+  "window": "prekick",
+  "started_utc": "2026-12-03T22:30:27.080128+00:00",
+  "finished_utc": "2026-12-03T22:30:27.080128+00:00",
+  "result": "STOP",
+  "step": "reader_v3",
+  "message": "exit -9",
   "freeze_file": null
  }
 ]
