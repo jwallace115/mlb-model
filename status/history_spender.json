@@ -1,114 +1,17 @@
 {
  "latest": {
-  "run_utc": "2026-12-02T06:10:02Z",
-  "finished_utc": "2026-12-02T06:10:06Z",
+  "run_utc": "2026-12-03T06:10:03Z",
+  "finished_utc": "2026-12-03T06:10:08Z",
   "key_fp": "ac6e89a0",
-  "remaining_start": 15214,
-  "remaining_end": 15214,
-  "reserve": 290000,
+  "remaining_start": 11626,
+  "remaining_end": 11626,
+  "reserve": 282000,
   "spent": 0,
   "calls": 0,
-  "stop_reason": "reserve reached (remaining 15214 <= reserve 290000)",
+  "stop_reason": "reserve reached (remaining 11626 <= reserve 282000)",
   "jobs": {}
  },
  "runs": [
-  {
-   "run_utc": "2026-10-03T06:10:03Z",
-   "finished_utc": "2026-10-03T06:15:48Z",
-   "key_fp": "ac6e89a0",
-   "remaining_start": 287295,
-   "remaining_end": 281895,
-   "reserve": 282000,
-   "spent": 5400,
-   "calls": 180,
-   "stop_reason": "reserve reached (remaining 281985 <= reserve 282000)",
-   "jobs": {
-    "nfl_props": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 1709,
-     "unsupported": 0,
-     "other": 453
-    },
-    "nfl_derivs": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 1709,
-     "unsupported": 0,
-     "other": 453
-    },
-    "nfl_lines_hourly": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 15168,
-     "unsupported": 0,
-     "other": 0
-    },
-    "ncaaf_derivs": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 5273,
-     "unsupported": 0,
-     "other": 157
-    },
-    "ncaaf_lines_hourly": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 13728,
-     "unsupported": 0,
-     "other": 0
-    },
-    "nhl_props": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 8379,
-     "unsupported": 0,
-     "other": 33
-    },
-    "nhl_derivs": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 8379,
-     "unsupported": 0,
-     "other": 33
-    },
-    "nhl_lines_hourly": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 24408,
-     "unsupported": 0,
-     "other": 0
-    },
-    "mlb_props": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 8590,
-     "unsupported": 4,
-     "other": 1230
-    },
-    "mlb_derivs": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 8590,
-     "unsupported": 4,
-     "other": 1230
-    },
-    "mlb_lines_hourly": {
-     "ok": 0,
-     "empty": 0,
-     "skip": 16625,
-     "unsupported": 0,
-     "other": 0
-    },
-    "nhl_inplay": {
-     "ok": 180,
-     "empty": 0,
-     "skip": 6348,
-     "unsupported": 0,
-     "other": 0
-    }
-   }
-  },
   {
    "run_utc": "2026-10-04T06:10:02Z",
    "finished_utc": "2026-10-04T06:15:50Z",
@@ -5672,6 +5575,18 @@
    "spent": 0,
    "calls": 0,
    "stop_reason": "reserve reached (remaining 15214 <= reserve 290000)",
+   "jobs": {}
+  },
+  {
+   "run_utc": "2026-12-03T06:10:03Z",
+   "finished_utc": "2026-12-03T06:10:08Z",
+   "key_fp": "ac6e89a0",
+   "remaining_start": 11626,
+   "remaining_end": 11626,
+   "reserve": 282000,
+   "spent": 0,
+   "calls": 0,
+   "stop_reason": "reserve reached (remaining 11626 <= reserve 282000)",
    "jobs": {}
   }
  ]
