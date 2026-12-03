@@ -1,12 +1,21 @@
 {
- "started_utc": "2026-12-03T20:49:03.840203+00:00",
- "finished_utc": "2026-12-03T20:49:04.257342+00:00",
+ "started_utc": "2026-12-03T21:19:04.384524+00:00",
+ "finished_utc": "2026-12-03T21:23:41.467094+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "30ee5ae0bc59c273c7af14e8d87d3e05",
+   "text": "line_move: pinnacle spreads New Mexico Lobos -7.0\u2192-9.5; line_move: pinnacle spreads North Dakota State Bison 7.0\u21929.5; ml_move: pinnacle novig 0.705\u21920.749"
+  },
+  {
+   "game": "10779f897a0eba5e7c3d5805ba179cdf",
+   "text": "anchor_morning"
+  }
+ ],
+ "games_read": 2,
+ "frozen_file": "ai_opinions_20261203T211904Z.parquet",
+ "spend_usd": 0.3343,
+ "result": "COMPLETE"
 }
