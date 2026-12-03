@@ -942,5 +942,81 @@
     "10779f897a0eba5e7c3d5805ba179cdf": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261203T230403Z.parquet",
+  "sha256": "a9c605b3af24a59ce1a0285d22a5707a0c0711b5f5a5553bf98ba460919aac87",
+  "logged_utc": "2026-12-03T23:04:03.597948+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 2,
+  "oldest_source_age_min": 4.0,
+  "first_kickoff_utc": "2026-12-04T23:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261203T230006Z.parquet",
+   "inputs_digest": "{\"b1917ee07022b77bfd3b3d8be9123f28\": \"2cdd0ee4888d0510\"}",
+   "components": {
+    "b1917ee07022b77bfd3b3d8be9123f28": {
+     "pinnacle_h2h": [
+      [
+       "Jacksonville State Gamecocks",
+       0,
+       388
+      ],
+      [
+       "Liberty Flames",
+       0,
+       -499
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville State Gamecocks",
+       11.5,
+       -108
+      ],
+      [
+       "Liberty Flames",
+       -11.5,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.0,
+       -105
+      ],
+      [
+       "Under",
+       51.0,
+       -112
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "Liberty Flames vs. Missouri State Bears: Full High",
+      "No. 21 Liberty beats Missouri State 52-29 to clinc",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261203T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "b1917ee07022b77bfd3b3d8be9123f28": "line_move: pinnacle spreads Liberty Flames -13.5\u2192-11.5; line_move: pinnacle spreads Jacksonville State Gamecocks 13.5\u219211.5"
+   }
+  }
  }
 ]
