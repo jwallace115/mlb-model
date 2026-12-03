@@ -1,0 +1,44 @@
+[
+  {
+    "game_id": "8710b631f69438db26a552b01d05929e",
+    "game_date": "2026-12-03",
+    "sport": "NBA",
+    "home_team": "Miami Heat",
+    "away_team": "Washington Wizards",
+    "commence_time": "2026-12-04T00:40:00Z",
+    "snapshot_type": "preclosing",
+    "total_line": 230.5,
+    "over_price": -113,
+    "under_price": 100,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-03T22:00:07.888986+00:00"
+  },
+  {
+    "game_id": "3501807d08043d51846c1b0560635af4",
+    "game_date": "2026-12-03",
+    "sport": "NBA",
+    "home_team": "Chicago Bulls",
+    "away_team": "Cleveland Cavaliers",
+    "commence_time": "2026-12-04T01:10:00Z",
+    "snapshot_type": "preclosing",
+    "total_line": 236.0,
+    "over_price": -103,
+    "under_price": -113,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-03T22:00:07.888986+00:00"
+  },
+  {
+    "game_id": "c2d0bca6e7481862bbe33b6af92850ed",
+    "game_date": "2026-12-03",
+    "sport": "NBA",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "Utah Jazz",
+    "commence_time": "2026-12-04T03:10:00Z",
+    "snapshot_type": "preclosing",
+    "total_line": 225.5,
+    "over_price": -109,
+    "under_price": -103,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-03T22:00:07.888986+00:00"
+  }
+]

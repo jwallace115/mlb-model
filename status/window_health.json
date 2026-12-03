@@ -40,23 +40,23 @@
   "freeze_file": null
  },
  {
-  "sport": "nfl",
+  "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-03T21:17:04.540566+00:00",
-  "finished_utc": "2026-12-03T21:17:04.540566+00:00",
+  "started_utc": "2026-12-03T21:49:05.446635+00:00",
+  "finished_utc": "2026-12-03T21:49:05.446635+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
   "freeze_file": null
  },
  {
-  "sport": "ncaaf",
+  "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-03T21:23:41.434393+00:00",
-  "finished_utc": "2026-12-03T21:23:41.434393+00:00",
-  "result": "COMPLETE",
+  "started_utc": "2026-12-03T21:49:13.236285+00:00",
+  "finished_utc": "2026-12-03T21:49:13.236285+00:00",
+  "result": "no_triggers",
   "step": "window_watch",
-  "message": "['line_move: pinnacle spreads New Mexico Lobos -7.0\u2192-9.5; line_move: pinnacle spreads North Dakota State Bison 7.0\u21929.5; ml_move: pinnacle novig 0.705\u21920.749', 'anchor_morning']",
-  "freeze_file": "ai_opinions_20261203T211904Z.parquet"
+  "message": "",
+  "freeze_file": null
  }
 ]
