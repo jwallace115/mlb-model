@@ -1,6 +1,6 @@
 # WHY Summary — Week 3
 
-Generated: 2026-12-02T12:17:26.696172+00:00
+Generated: 2026-12-03T12:09:57.360309+00:00
 
 
 ## Graded rows
