@@ -629,5 +629,147 @@
     "30ee5ae0bc59c273c7af14e8d87d3e05": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261203T181904Z.parquet",
+  "sha256": "5584172db953fed128b19e0779a866c450764523a4ec10903a8eee9d657f8f35",
+  "logged_utc": "2026-12-03T18:19:04.010640+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-12-05T17:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261203T180009Z.parquet",
+   "inputs_digest": "{\"b068208fbe9e48086225135cd7490938\": \"88009c3535926a49\", \"7343d0c535f8836e761813fdfa88c9f1\": \"864717c2d80a3f78\"}",
+   "components": {
+    "b068208fbe9e48086225135cd7490938": {
+     "pinnacle_h2h": [
+      [
+       "Buffalo Bulls",
+       0,
+       255
+      ],
+      [
+       "Toledo Rockets",
+       0,
+       -306
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Buffalo Bulls",
+       7.5,
+       -111
+      ],
+      [
+       "Toledo Rockets",
+       -7.5,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.0,
+       -101
+      ],
+      [
+       "Under",
+       50.0,
+       -115
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Burch has 130 yards rushing and a TD, Buffalo beat",
+      "Griffith kicks 22-yard FG as time expires, Toledo ",
+      "Toledo Rockets vs. Ohio Bobcats: Full Highlights",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261203T1807Z.parquet"
+    },
+    "7343d0c535f8836e761813fdfa88c9f1": {
+     "pinnacle_h2h": [
+      [
+       "Miami Hurricanes",
+       0,
+       -155
+      ],
+      [
+       "Wake Forest Demon Deacons",
+       0,
+       137
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Miami Hurricanes",
+       -3.0,
+       -109
+      ],
+      [
+       "Wake Forest Demon Deacons",
+       3.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       57.5,
+       -103
+      ],
+      [
+       "Under",
+       57.5,
+       -114
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Betting lines for conference championships: Utes, ",
+      "Boston College Eagles vs. Miami Hurricanes: Full H",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Darian Mensah throws for 431 yards and 5 TDs, No. ",
+      "Duke Blue Devils vs. Wake Forest Demon Deacons: Fu",
+      "Eli Potts' TD return of an onside kick sparks No. ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Wake Forest Demon Deacons vs. Duke Blue Devils Gam",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261203T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "b068208fbe9e48086225135cd7490938": "anchor_morning",
+    "7343d0c535f8836e761813fdfa88c9f1": "anchor_morning"
+   }
+  }
  }
 ]
