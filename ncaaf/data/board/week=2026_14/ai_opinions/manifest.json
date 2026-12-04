@@ -2084,5 +2084,95 @@
     "12e7bc89aa0d4e8b7670d859e27b4aa2": "line_move: pinnacle spreads North Texas Mean Green 5.5\u21924.5; line_move: pinnacle spreads UTSA Roadrunners -5.5\u2192-4.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261204T183403Z.parquet",
+  "sha256": "e7b8e4e0262c299646f542d2cb20b2fc5522d7793da1a03367dd7bdac67aa4f0",
+  "logged_utc": "2026-12-04T18:34:03.427945+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-12-05T01:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T183007Z.parquet",
+   "inputs_digest": "{\"f88bd531ffad85e814601239984360c9\": \"f4b532c225a8dfa1\"}",
+   "components": {
+    "f88bd531ffad85e814601239984360c9": {
+     "pinnacle_h2h": [
+      [
+       "Texas Tech Red Raiders",
+       0,
+       109
+      ],
+      [
+       "Utah Utes",
+       0,
+       -120
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas Tech Red Raiders",
+       1.5,
+       -105
+      ],
+      [
+       "Utah Utes",
+       -1.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       61.5,
+       -114
+      ],
+      [
+       "Under",
+       61.5,
+       -102
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Dampier throws for 5 TDs, 393 yards as No. 2 Utah ",
+      "Devon Dampier shines with 5 TDs as Utah continues ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Quarterback Brendan Sorsby accepts invitation to S",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261204T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "f88bd531ffad85e814601239984360c9": "line_move: pinnacle spreads Utah Utes -2.5\u2192-1.5; line_move: pinnacle spreads Texas Tech Red Raiders 2.5\u21921.5"
+   }
+  }
  }
 ]
