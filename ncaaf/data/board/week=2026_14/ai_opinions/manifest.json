@@ -1304,5 +1304,653 @@
     "948338a4774b4264af4f2c4b4d603099": "line_move: pinnacle totals Over 52.5\u219251.5; line_move: pinnacle totals Under 52.5\u219251.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261204T150404Z.parquet",
+  "sha256": "6483ef789571ddcf6bfc4572fa9021a9e1779e145c0d380891f89257323fedbc",
+  "logged_utc": "2026-12-04T15:04:04.612635+00:00",
+  "rows": 30,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 10,
+  "no_view_share": 0.7,
+  "revised_rows": 23,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-12-04T23:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T150012Z.parquet",
+   "inputs_digest": "{\"b1917ee07022b77bfd3b3d8be9123f28\": \"465be26772061099\", \"948338a4774b4264af4f2c4b4d603099\": \"4adaceb1935c4f48\", \"a91ec7ebf1a48ebc073c185bcc4feff5\": \"a2fb7e7a5e2c4b46\", \"f88bd531ffad85e814601239984360c9\": \"8f1e3a0c93a8abee\", \"30ee5ae0bc59c273c7af14e8d87d3e05\": \"d1ee8f9707c08720\", \"b068208fbe9e48086225135cd7490938\": \"b26a968959684b58\", \"7343d0c535f8836e761813fdfa88c9f1\": \"50074472e6791fc2\", \"10779f897a0eba5e7c3d5805ba179cdf\": \"69be622fbdbb5852\", \"95fd102b4a525d900e4ef4991a705bba\": \"40836f24275faf15\", \"12e7bc89aa0d4e8b7670d859e27b4aa2\": \"6c1fae2dd981eb53\"}",
+   "components": {
+    "b1917ee07022b77bfd3b3d8be9123f28": {
+     "pinnacle_h2h": [
+      [
+       "Jacksonville State Gamecocks",
+       0,
+       383
+      ],
+      [
+       "Liberty Flames",
+       0,
+       -470
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville State Gamecocks",
+       10.5,
+       -102
+      ],
+      [
+       "Liberty Flames",
+       -10.5,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.0,
+       -108
+      ],
+      [
+       "Under",
+       51.0,
+       -108
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "Liberty Flames vs. Missouri State Bears: Full High",
+      "No. 21 Liberty beats Missouri State 52-29 to clinc",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "948338a4774b4264af4f2c4b4d603099": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Southern Eagles",
+       0,
+       -164
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       0,
+       147
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Southern Eagles",
+       -3.0,
+       -114
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       3.0,
+       102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.5,
+       -107
+      ],
+      [
+       "Under",
+       50.5,
+       -109
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Georgia Southern's 12 sacks, Weston Bryan's 3 tota",
+      "Louisiana Tech Bulldogs vs. Georgia Southern Eagle",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "a91ec7ebf1a48ebc073c185bcc4feff5": {
+     "pinnacle_h2h": [
+      [
+       "Boise State Broncos",
+       0,
+       -730
+      ],
+      [
+       "San Diego State Aztecs",
+       0,
+       556
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Boise State Broncos",
+       -17.5,
+       -102
+      ],
+      [
+       "San Diego State Aztecs",
+       17.5,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       57.5,
+       -109
+      ],
+      [
+       "Under",
+       57.5,
+       -107
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Allstate Playoff Predictor",
+      "Backup QB Julian Dugger guides Washington State pa",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "No. 22 Boise State beats Colorado State 49-28 to k",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "San Diego State Aztecs vs. Washington State Cougar",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "f88bd531ffad85e814601239984360c9": {
+     "pinnacle_h2h": [
+      [
+       "Texas Tech Red Raiders",
+       0,
+       118
+      ],
+      [
+       "Utah Utes",
+       0,
+       -131
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas Tech Red Raiders",
+       2.5,
+       -107
+      ],
+      [
+       "Utah Utes",
+       -2.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       61.5,
+       -103
+      ],
+      [
+       "Under",
+       61.5,
+       -113
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Dampier throws for 5 TDs, 393 yards as No. 2 Utah ",
+      "Devon Dampier shines with 5 TDs as Utah continues ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Quarterback Brendan Sorsby accepts invitation to S",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "30ee5ae0bc59c273c7af14e8d87d3e05": {
+     "pinnacle_h2h": [
+      [
+       "New Mexico Lobos",
+       0,
+       -344
+      ],
+      [
+       "North Dakota State Bison",
+       0,
+       292
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "New Mexico Lobos",
+       -9.5,
+       -113
+      ],
+      [
+       "North Dakota State Bison",
+       9.5,
+       101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.0,
+       -114
+      ],
+      [
+       "Under",
+       39.0,
+       -103
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "New Mexico's Jason Eck reaches deal to become TCU ",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "QB Preston Brown makes first start and leads North",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Sources: New Mexico's Jason Eck finalizes deal to ",
+      "TCU eyes New Mexico's Jason Eck for next coach, so",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "b068208fbe9e48086225135cd7490938": {
+     "pinnacle_h2h": [
+      [
+       "Buffalo Bulls",
+       0,
+       257
+      ],
+      [
+       "Toledo Rockets",
+       0,
+       -308
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Buffalo Bulls",
+       7.5,
+       -109
+      ],
+      [
+       "Toledo Rockets",
+       -7.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.0,
+       -101
+      ],
+      [
+       "Under",
+       50.0,
+       -115
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Burch has 130 yards rushing and a TD, Buffalo beat",
+      "Griffith kicks 22-yard FG as time expires, Toledo ",
+      "Toledo Rockets vs. Ohio Bobcats: Full Highlights",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "7343d0c535f8836e761813fdfa88c9f1": {
+     "pinnacle_h2h": [
+      [
+       "Miami Hurricanes",
+       0,
+       -155
+      ],
+      [
+       "Wake Forest Demon Deacons",
+       0,
+       137
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Miami Hurricanes",
+       -3.0,
+       -109
+      ],
+      [
+       "Wake Forest Demon Deacons",
+       3.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       57.5,
+       -104
+      ],
+      [
+       "Under",
+       57.5,
+       -112
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Betting lines for conference championships: Utes, ",
+      "Boston College Eagles vs. Miami Hurricanes: Full H",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Darian Mensah throws for 431 yards and 5 TDs, No. ",
+      "Duke Blue Devils vs. Wake Forest Demon Deacons: Fu",
+      "Eli Potts' TD return of an onside kick sparks No. ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Wake Forest Demon Deacons vs. Duke Blue Devils Gam",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "10779f897a0eba5e7c3d5805ba179cdf": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Bulldogs",
+       0,
+       -327
+      ],
+      [
+       "Texas Longhorns",
+       0,
+       271
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Bulldogs",
+       -8.0,
+       -108
+      ],
+      [
+       "Texas Longhorns",
+       8.0,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.0,
+       -105
+      ],
+      [
+       "Under",
+       44.0,
+       -111
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Analyzing how Texas and Georgia create confusion o",
+      "Arch Manning and No. 5 Texas grind past Texas A&M ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Cubelic, Harper discuss what's naughty or nice for",
+      "First reactions to latest College Football Playoff",
+      "Georgia RB Nate Frazier to try to practice on inju",
+      "Georgia Tech Yellow Jackets vs. Georgia Bulldogs: ",
+      "Georgia's Smart breaks down how Sarkisian's offens",
+      "Georgia, Notre Dame, Texas favorites to win CFP ch",
+      "Glenn Schumann leaning on others to make FSU-Georg",
+      "Gunner Stockton on No. 1 Georgia's statement win v",
+      "How will conference championship weekend impact th",
+      "Looking ahead to the SEC Championship by looking b",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "SEC Championship X-factors for No. 1 Georgia and N",
+      "SEC College Football Playoff contender updated pro",
+      "SEC Nation crew previews the final SEC Championshi",
+      "Steve Sarkisian praises Texas' resilience, looks t",
+      "Stockton accounts for 5 TDs as No. 1 Georgia bulli",
+      "Texas 'not perfect' but finds way again at Texas A",
+      "Texas Longhorns vs. Texas A&M Aggies: Full Highlig",
+      "Texas wins fourth straight rivalry matchup with Te",
+      "Texas' defensive dominance starts in the trenches",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Where is 'College GameDay'? 2026 schedule, locatio",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "95fd102b4a525d900e4ef4991a705bba": {
+     "pinnacle_h2h": [
+      [
+       "Indiana Hoosiers",
+       0,
+       -674
+      ],
+      [
+       "UCLA Bruins",
+       0,
+       497
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Indiana Hoosiers",
+       -14.0,
+       -102
+      ],
+      [
+       "UCLA Bruins",
+       14.0,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       38.0,
+       -106
+      ],
+      [
+       "Under",
+       38.0,
+       -110
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Becker helps No. 12 Indiana beat rival Purdue 41-1",
+      "Betting lines for conference championships: Utes, ",
+      "Breaking down notable USC-UCLA football matchups t",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cignetti, Chesney appreciative of 'second chance' ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Finebaum: Indiana has 'somehow risen from the grav",
+      "How will conference championship weekend impact th",
+      "Indiana routs Purdue, clinches Big Ten title game ",
+      "Indiana routs Purdue, then clinches Big Ten title ",
+      "Lincoln Riley believes USC among top 12 teams afte",
+      "No. 15 USC beats No. 10 UCLA 45-10 in a rivalry ro",
+      "No. 15 USC beats No. 10 UCLA 45-10; Bruins get the",
+      "Oregon sees Big Ten title, CFP hopes dashed with 2",
+      "Pete Thamel: UCLA giving Bob Chesney 'high-end Big",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Sources: UCLA QB Ty Dieffenbach likely available v",
+      "UCLA QB Ty Dieffenbach starts vs. USC following sc",
+      "UCLA extends Bob Chesney after successful debut se",
+      "UCLA flops in blowout loss to rival USC, backs int",
+      "UCLA flops in blowout loss to rival USC, putting p",
+      "USC Trojans vs. UCLA Bruins: Full Highlights",
+      "USC Trojans vs. UCLA Bruins: Game Highlights",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    },
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": {
+     "pinnacle_h2h": [
+      [
+       "North Texas Mean Green",
+       0,
+       188
+      ],
+      [
+       "UTSA Roadrunners",
+       0,
+       -217
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "North Texas Mean Green",
+       5.5,
+       -110
+      ],
+      [
+       "UTSA Roadrunners",
+       -5.5,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       57.0,
+       -109
+      ],
+      [
+       "Under",
+       57.0,
+       -107
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "North Texas rides emergency QB James Tyre to win, ",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full ",
+      "Tyre leads North Texas to 23-8 win over UAB for sp",
+      "UAB Blazers vs. North Texas Mean Green: Full Highl",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261204T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "b1917ee07022b77bfd3b3d8be9123f28": "anchor_morning",
+    "948338a4774b4264af4f2c4b4d603099": "anchor_morning",
+    "a91ec7ebf1a48ebc073c185bcc4feff5": "anchor_morning",
+    "f88bd531ffad85e814601239984360c9": "anchor_morning",
+    "30ee5ae0bc59c273c7af14e8d87d3e05": "anchor_morning",
+    "b068208fbe9e48086225135cd7490938": "anchor_morning",
+    "7343d0c535f8836e761813fdfa88c9f1": "anchor_morning",
+    "10779f897a0eba5e7c3d5805ba179cdf": "anchor_morning",
+    "95fd102b4a525d900e4ef4991a705bba": "anchor_morning",
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": "anchor_morning"
+   }
+  }
  }
 ]
