@@ -1181,5 +1181,128 @@
     "12e7bc89aa0d4e8b7670d859e27b4aa2": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261204T141904Z.parquet",
+  "sha256": "ecf9432468dafa958fb43b2185c0d1c2195b25965d84d2d64cc521799e27e5fd",
+  "logged_utc": "2026-12-04T14:19:04.407593+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 5,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-12-04T23:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T140012Z.parquet",
+   "inputs_digest": "{\"b1917ee07022b77bfd3b3d8be9123f28\": \"4a1ed4d6484bd77d\", \"948338a4774b4264af4f2c4b4d603099\": \"663e6ecb30930199\"}",
+   "components": {
+    "b1917ee07022b77bfd3b3d8be9123f28": {
+     "pinnacle_h2h": [
+      [
+       "Jacksonville State Gamecocks",
+       0,
+       380
+      ],
+      [
+       "Liberty Flames",
+       0,
+       -465
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville State Gamecocks",
+       10.5,
+       -104
+      ],
+      [
+       "Liberty Flames",
+       -10.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.0,
+       -109
+      ],
+      [
+       "Under",
+       51.0,
+       -107
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "Liberty Flames vs. Missouri State Bears: Full High",
+      "No. 21 Liberty beats Missouri State 52-29 to clinc",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261204T1407Z.parquet"
+    },
+    "948338a4774b4264af4f2c4b4d603099": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Southern Eagles",
+       0,
+       -164
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       0,
+       147
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Southern Eagles",
+       -3.0,
+       -114
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       3.0,
+       101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -109
+      ],
+      [
+       "Under",
+       51.5,
+       -107
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Georgia Southern's 12 sacks, Weston Bryan's 3 tota",
+      "Louisiana Tech Bulldogs vs. Georgia Southern Eagle",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261204T1407Z.parquet"
+    }
+   },
+   "triggers": {
+    "b1917ee07022b77bfd3b3d8be9123f28": "line_move: pinnacle spreads Jacksonville State Gamecocks 11.5\u219210.5; line_move: pinnacle spreads Liberty Flames -11.5\u2192-10.5",
+    "948338a4774b4264af4f2c4b4d603099": "line_move: pinnacle totals Over 52.5\u219251.5; line_move: pinnacle totals Under 52.5\u219251.5"
+   }
+  }
  }
 ]
