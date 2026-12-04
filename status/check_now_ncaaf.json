@@ -1,21 +1,12 @@
 {
- "started_utc": "2026-12-04T14:19:04.407593+00:00",
- "finished_utc": "2026-12-04T14:23:36.749387+00:00",
+ "started_utc": "2026-12-04T14:49:03.747906+00:00",
+ "finished_utc": "2026-12-04T14:49:04.174209+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "b1917ee07022b77bfd3b3d8be9123f28",
-   "text": "line_move: pinnacle spreads Jacksonville State Gamecocks 11.5\u219210.5; line_move: pinnacle spreads Liberty Flames -11.5\u2192-10.5"
-  },
-  {
-   "game": "948338a4774b4264af4f2c4b4d603099",
-   "text": "line_move: pinnacle totals Over 52.5\u219251.5; line_move: pinnacle totals Under 52.5\u219251.5"
-  }
- ],
- "games_read": 2,
- "frozen_file": "ai_opinions_20261204T141904Z.parquet",
- "spend_usd": 0.4528,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }

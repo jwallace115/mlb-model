@@ -42,8 +42,8 @@
  {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-04T14:17:04.255761+00:00",
-  "finished_utc": "2026-12-04T14:17:04.255761+00:00",
+  "started_utc": "2026-12-04T14:47:03.675872+00:00",
+  "finished_utc": "2026-12-04T14:47:03.675872+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
@@ -52,11 +52,11 @@
  {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-04T14:23:36.724269+00:00",
-  "finished_utc": "2026-12-04T14:23:36.724269+00:00",
-  "result": "COMPLETE",
+  "started_utc": "2026-12-04T14:49:04.105238+00:00",
+  "finished_utc": "2026-12-04T14:49:04.105238+00:00",
+  "result": "no_triggers",
   "step": "window_watch",
-  "message": "['line_move: pinnacle spreads Jacksonville State Gamecocks 11.5\u219210.5; line_move: pinnacle spreads Liberty Flames -11.5\u2192-10.5', 'line_move: pinnacle totals Over 52.5\u219251.5; line_move: pinnacle totals Un",
-  "freeze_file": "ai_opinions_20261204T141904Z.parquet"
+  "message": "",
+  "freeze_file": null
  }
 ]
