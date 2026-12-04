@@ -2331,5 +2331,77 @@
     "b1917ee07022b77bfd3b3d8be9123f28": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261204T210403Z.parquet",
+  "sha256": "dc580d1012d6aef98352b13d446bcd423e07b46fa09b32803db801659765e43e",
+  "logged_utc": "2026-12-04T21:04:03.746939+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-12-05T00:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T210010Z.parquet",
+   "inputs_digest": "{\"948338a4774b4264af4f2c4b4d603099\": \"c88b2f1226cd5d77\"}",
+   "components": {
+    "948338a4774b4264af4f2c4b4d603099": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Southern Eagles",
+       0,
+       -169
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       0,
+       152
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Southern Eagles",
+       -3.5,
+       100
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       3.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.5,
+       -107
+      ],
+      [
+       "Under",
+       50.5,
+       -109
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Georgia Southern's 12 sacks, Weston Bryan's 3 tota",
+      "Louisiana Tech Bulldogs vs. Georgia Southern Eagle",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261204T2037Z.parquet"
+    }
+   },
+   "triggers": {
+    "948338a4774b4264af4f2c4b4d603099": "anchor_prekick"
+   }
+  }
  }
 ]
