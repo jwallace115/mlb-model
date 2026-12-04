@@ -1,0 +1,30 @@
+[
+  {
+    "game_id": "9a5909940102f54ed4492ad19236373b",
+    "game_date": "2026-12-04",
+    "sport": "NBA",
+    "home_team": "Atlanta Hawks",
+    "away_team": "Philadelphia 76ers",
+    "commence_time": "2026-12-05T00:10:00Z",
+    "snapshot_type": "afternoon",
+    "total_line": 227.5,
+    "over_price": -103,
+    "under_price": -109,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-04T18:00:06.520562+00:00"
+  },
+  {
+    "game_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+    "game_date": "2026-12-04",
+    "sport": "NBA",
+    "home_team": "Dallas Mavericks",
+    "away_team": "San Antonio Spurs",
+    "commence_time": "2026-12-05T02:40:00Z",
+    "snapshot_type": "afternoon",
+    "total_line": 224.0,
+    "over_price": -110,
+    "under_price": -103,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-04T18:00:06.520562+00:00"
+  }
+]

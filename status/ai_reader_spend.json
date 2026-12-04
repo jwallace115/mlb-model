@@ -1,14 +1,14 @@
 {
  "month": "2026-12",
- "calls": 36,
- "input_tokens": 74465,
- "output_tokens": 22719,
- "usd_estimate": 0.5642,
+ "calls": 38,
+ "input_tokens": 77046,
+ "output_tokens": 24207,
+ "usd_estimate": 0.5942,
  "model": "claude-sonnet-5-5",
  "daily": {
   "2026-12-01": 0.0299,
   "2026-12-02": 0.0956,
   "2026-12-03": 0.2511,
-  "2026-12-04": 0.1876
+  "2026-12-04": 0.2176
  }
 }
