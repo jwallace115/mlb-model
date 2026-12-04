@@ -1,0 +1,58 @@
+[
+  {
+    "game_id": "218a62ec819ad6431dd5dc200d9159ff",
+    "game_date": "2026-12-05",
+    "sport": "NHL",
+    "home_team": "New York Islanders",
+    "away_team": "San Jose Sharks",
+    "commence_time": "2026-12-05T00:10:00Z",
+    "snapshot_type": "open",
+    "total_line": 6.5,
+    "over_price": -116,
+    "under_price": 103,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-04T06:05:02.504912+00:00"
+  },
+  {
+    "game_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
+    "game_date": "2026-12-05",
+    "sport": "NHL",
+    "home_team": "St Louis Blues",
+    "away_team": "Chicago Blackhawks",
+    "commence_time": "2026-12-05T01:10:00Z",
+    "snapshot_type": "open",
+    "total_line": 6.0,
+    "over_price": -115,
+    "under_price": 103,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-04T06:05:02.504912+00:00"
+  },
+  {
+    "game_id": "5752b61ba32837f68f50dbf83aee464f",
+    "game_date": "2026-12-05",
+    "sport": "NHL",
+    "home_team": "Vancouver Canucks",
+    "away_team": "Buffalo Sabres",
+    "commence_time": "2026-12-05T02:10:00Z",
+    "snapshot_type": "open",
+    "total_line": 6.5,
+    "over_price": -116,
+    "under_price": 103,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-04T06:05:02.504912+00:00"
+  },
+  {
+    "game_id": "e3f669dd03b3990212177a5202480869",
+    "game_date": "2026-12-05",
+    "sport": "NHL",
+    "home_team": "Anaheim Ducks",
+    "away_team": "Seattle Kraken",
+    "commence_time": "2026-12-05T03:10:00Z",
+    "snapshot_type": "open",
+    "total_line": 6.5,
+    "over_price": -120,
+    "under_price": 105,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-04T06:05:02.504912+00:00"
+  }
+]
