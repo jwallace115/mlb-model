@@ -2174,5 +2174,86 @@
     "f88bd531ffad85e814601239984360c9": "line_move: pinnacle spreads Utah Utes -2.5\u2192-1.5; line_move: pinnacle spreads Texas Tech Red Raiders 2.5\u21921.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261204T193403Z.parquet",
+  "sha256": "5836c75d530b40fe11ef8c32504d2677dc03540d9d30a96032c55119713c3ff0",
+  "logged_utc": "2026-12-04T19:34:03.986472+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 4.0,
+  "first_kickoff_utc": "2026-12-05T02:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T193006Z.parquet",
+   "inputs_digest": "{\"30ee5ae0bc59c273c7af14e8d87d3e05\": \"b34a8c2b33f36c6f\"}",
+   "components": {
+    "30ee5ae0bc59c273c7af14e8d87d3e05": {
+     "pinnacle_h2h": [
+      [
+       "New Mexico Lobos",
+       0,
+       -340
+      ],
+      [
+       "North Dakota State Bison",
+       0,
+       289
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "New Mexico Lobos",
+       -9.5,
+       -109
+      ],
+      [
+       "North Dakota State Bison",
+       9.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       38.0,
+       -105
+      ],
+      [
+       "Under",
+       38.0,
+       -111
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "New Mexico's Jason Eck reaches deal to become TCU ",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "QB Preston Brown makes first start and leads North",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Sources: New Mexico's Jason Eck finalizes deal to ",
+      "TCU eyes New Mexico's Jason Eck for next coach, so",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261204T1907Z.parquet"
+    }
+   },
+   "triggers": {
+    "30ee5ae0bc59c273c7af14e8d87d3e05": "line_move: pinnacle totals Under 39.0\u219238.0; line_move: pinnacle totals Over 39.0\u219238.0"
+   }
+  }
  }
 ]
