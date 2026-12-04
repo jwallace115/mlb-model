@@ -2628,5 +2628,158 @@
     "b1917ee07022b77bfd3b3d8be9123f28": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261204T230403Z.parquet",
+  "sha256": "6454e054727af5e3efcc8dd2ed34650f68658d0b2f6b8cfe9804cf2c9de623c8",
+  "logged_utc": "2026-12-04T23:04:03.194633+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-12-05T02:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T230006Z.parquet",
+   "inputs_digest": "{\"30ee5ae0bc59c273c7af14e8d87d3e05\": \"ed176e422e0958bf\"}",
+   "components": {
+    "30ee5ae0bc59c273c7af14e8d87d3e05": {
+     "pinnacle_h2h": [
+      [
+       "New Mexico Lobos",
+       0,
+       -353
+      ],
+      [
+       "North Dakota State Bison",
+       0,
+       299
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "New Mexico Lobos",
+       -9.5,
+       -115
+      ],
+      [
+       "North Dakota State Bison",
+       9.5,
+       102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       38.0,
+       -106
+      ],
+      [
+       "Under",
+       38.0,
+       -110
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "New Mexico's Jason Eck reaches deal to become TCU ",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "QB Preston Brown makes first start and leads North",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Sources: New Mexico's Jason Eck finalizes deal to ",
+      "TCU eyes New Mexico's Jason Eck for next coach, so",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261204T2237Z.parquet"
+    }
+   },
+   "triggers": {
+    "30ee5ae0bc59c273c7af14e8d87d3e05": "anchor_prekick"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261204T231903Z.parquet",
+  "sha256": "6016b5a77b36eebdfa09777994f0f23925a341a702b5c7038aa7b022264e7bb2",
+  "logged_utc": "2026-12-04T23:19:03.544706+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-12-05T00:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261204T230006Z.parquet",
+   "inputs_digest": "{\"948338a4774b4264af4f2c4b4d603099\": \"44dedb1499b783e5\"}",
+   "components": {
+    "948338a4774b4264af4f2c4b4d603099": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Southern Eagles",
+       0,
+       -169
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       0,
+       151
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Southern Eagles",
+       -3.5,
+       101
+      ],
+      [
+       "Louisiana Tech Bulldogs",
+       3.5,
+       -113
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.5,
+       -108
+      ],
+      [
+       "Under",
+       50.5,
+       -108
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Georgia Southern's 12 sacks, Weston Bryan's 3 tota",
+      "Louisiana Tech Bulldogs vs. Georgia Southern Eagle",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261204T2307Z.parquet"
+    }
+   },
+   "triggers": {
+    "948338a4774b4264af4f2c4b4d603099": "anchor_close"
+   }
+  }
  }
 ]
