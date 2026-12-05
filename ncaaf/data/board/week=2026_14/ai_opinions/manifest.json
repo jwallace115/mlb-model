@@ -2781,5 +2781,154 @@
     "948338a4774b4264af4f2c4b4d603099": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261205T001903Z.parquet",
+  "sha256": "5f9a5d53e68b6c36b81d080f5dfcb8c2fba46f2136dd8512045da2c3756bd56c",
+  "logged_utc": "2026-12-05T00:19:03.939619+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.833,
+  "revised_rows": 5,
+  "oldest_source_age_min": 18.8,
+  "first_kickoff_utc": "2026-12-05T01:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261205T000013Z.parquet",
+   "inputs_digest": "{\"a91ec7ebf1a48ebc073c185bcc4feff5\": \"0308c13e981ca99d\", \"f88bd531ffad85e814601239984360c9\": \"edee2d0faeabbf59\"}",
+   "components": {
+    "a91ec7ebf1a48ebc073c185bcc4feff5": {
+     "pinnacle_h2h": [
+      [
+       "Boise State Broncos",
+       0,
+       -715
+      ],
+      [
+       "San Diego State Aztecs",
+       0,
+       547
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Boise State Broncos",
+       -16.5,
+       -108
+      ],
+      [
+       "San Diego State Aztecs",
+       16.5,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.0,
+       -118
+      ],
+      [
+       "Under",
+       55.0,
+       101
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Allstate Playoff Predictor",
+      "Backup QB Julian Dugger guides Washington State pa",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "No. 22 Boise State beats Colorado State 49-28 to k",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "San Diego State Aztecs vs. Washington State Cougar",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261205T0007Z.parquet"
+    },
+    "f88bd531ffad85e814601239984360c9": {
+     "pinnacle_h2h": [
+      [
+       "Texas Tech Red Raiders",
+       0,
+       -102
+      ],
+      [
+       "Utah Utes",
+       0,
+       -108
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas Tech Red Raiders",
+       1.0,
+       -109
+      ],
+      [
+       "Utah Utes",
+       -1.0,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       62.5,
+       -115
+      ],
+      [
+       "Under",
+       62.5,
+       -102
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Dampier throws for 5 TDs, 393 yards as No. 2 Utah ",
+      "Devon Dampier shines with 5 TDs as Utah continues ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Quarterback Brendan Sorsby accepts invitation to S",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261205T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "a91ec7ebf1a48ebc073c185bcc4feff5": "anchor_close",
+    "f88bd531ffad85e814601239984360c9": "anchor_close"
+   }
+  }
  }
 ]
