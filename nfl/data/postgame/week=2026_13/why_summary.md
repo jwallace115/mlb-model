@@ -1,6 +1,6 @@
 # WHY Summary — Week 13
 
-Generated: 2026-12-04T12:36:56.268789+00:00
+Generated: 2026-12-05T12:15:39.658107+00:00
 
 
 ## Graded rows
@@ -20,7 +20,7 @@ Generated: 2026-12-04T12:36:56.268789+00:00
 
 - SCRIPT: 7
 - TURNOVERS: 2
-- ROLE_SHIFT: 2
+- SHARE_OTHER: 2
 - NOISE: 1
 - EFFICIENCY: 1
 
@@ -29,7 +29,8 @@ Generated: 2026-12-04T12:36:56.268789+00:00
 - SCRIPT: 6
 - TURNOVERS: 4
 - EFFICIENCY: 3
-- ROLE_SHIFT: 2
+- ROLE_SHIFT: 1
+- SHARE_OTHER: 1
 
 ## Thesis verdicts
 
@@ -82,11 +83,8 @@ Generated: 2026-12-04T12:36:56.268789+00:00
 - eb71b0f289fe68c7: prop:pass_yds Patrick Mahomes A=315.0 L=250.5 |ln|=0.229
 - ef708e878d4132bb: prop:pass_yds Patrick Mahomes A=315.0 L=250.5 |ln|=0.229
 
-### AVAILABILITY / ROLE_SHIFT (4 rows)
+### AVAILABILITY / ROLE_SHIFT (1 rows)
 
 - ceaa59f7305de03c: ROLE_SHIFT prop:rec Kyren Williams
-- c91e746f14640525: ROLE_SHIFT prop:rush_yds Blake Corum
-- 53db1a62befc2ee9: ROLE_SHIFT prop:rush_yds Kyren Williams
-- d6e032632a7e029b: ROLE_SHIFT prop:rush_yds Blake Corum
 
-Total flagged: 33
+Total flagged: 30
