@@ -3895,5 +3895,86 @@
     "10779f897a0eba5e7c3d5805ba179cdf": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261205T211903Z.parquet",
+  "sha256": "116c68efd52b1571f39697284032f1f0a0a3ef072cd58090bf2509ae2de6f87f",
+  "logged_utc": "2026-12-05T21:19:03.033506+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-12-06T01:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261205T210010Z.parquet",
+   "inputs_digest": "{\"12e7bc89aa0d4e8b7670d859e27b4aa2\": \"75861236bd788061\"}",
+   "components": {
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": {
+     "pinnacle_h2h": [
+      [
+       "North Texas Mean Green",
+       0,
+       171
+      ],
+      [
+       "UTSA Roadrunners",
+       0,
+       -192
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "North Texas Mean Green",
+       4.5,
+       -107
+      ],
+      [
+       "UTSA Roadrunners",
+       -4.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       58.0,
+       -105
+      ],
+      [
+       "Under",
+       58.0,
+       -112
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "North Texas rides emergency QB James Tyre to win, ",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full ",
+      "Tyre leads North Texas to 23-8 win over UAB for sp",
+      "UAB Blazers vs. North Texas Mean Green: Full Highl",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261205T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": "line_move: pinnacle totals Under 57.0\u219258.0; line_move: pinnacle totals Over 57.0\u219258.0"
+   }
+  }
  }
 ]
