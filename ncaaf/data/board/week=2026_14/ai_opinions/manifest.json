@@ -3665,5 +3665,120 @@
     "7343d0c535f8836e761813fdfa88c9f1": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261205T180403Z.parquet",
+  "sha256": "ed4f28c8ff1712a81639f3aaf92f0d70d1d44bda491e3d21b2979955b0d2aad5",
+  "logged_utc": "2026-12-05T18:04:03.865955+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-12-05T21:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261205T180009Z.parquet",
+   "inputs_digest": "{\"10779f897a0eba5e7c3d5805ba179cdf\": \"0d2c7aff73442fee\"}",
+   "components": {
+    "10779f897a0eba5e7c3d5805ba179cdf": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Bulldogs",
+       0,
+       -322
+      ],
+      [
+       "Texas Longhorns",
+       0,
+       275
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Bulldogs",
+       -8.0,
+       -106
+      ],
+      [
+       "Texas Longhorns",
+       8.0,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.5,
+       -106
+      ],
+      [
+       "Under",
+       43.5,
+       -110
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Analyzing how Texas and Georgia create confusion o",
+      "Arch Manning and No. 5 Texas grind past Texas A&M ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Cubelic, Harper discuss what's naughty or nice for",
+      "First reactions to latest College Football Playoff",
+      "Georgia RB Nate Frazier to try to practice on inju",
+      "Georgia Tech Yellow Jackets vs. Georgia Bulldogs: ",
+      "Georgia's Smart breaks down how Sarkisian's offens",
+      "Georgia, Notre Dame, Texas favorites to win CFP ch",
+      "Glenn Schumann leaning on others to make FSU-Georg",
+      "Gunner Stockton on No. 1 Georgia's statement win v",
+      "How will conference championship weekend impact th",
+      "Looking ahead to the SEC Championship by looking b",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "SEC Championship X-factors for No. 1 Georgia and N",
+      "SEC College Football Playoff contender updated pro",
+      "SEC Nation crew previews the final SEC Championshi",
+      "Steve Sarkisian praises Texas' resilience, looks t",
+      "Stockton accounts for 5 TDs as No. 1 Georgia bulli",
+      "Texas 'not perfect' but finds way again at Texas A",
+      "Texas Longhorns vs. Texas A&M Aggies: Full Highlig",
+      "Texas wins fourth straight rivalry matchup with Te",
+      "Texas' defensive dominance starts in the trenches",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Where is 'College GameDay'? 2026 schedule, locatio",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261205T1737Z.parquet"
+    }
+   },
+   "triggers": {
+    "10779f897a0eba5e7c3d5805ba179cdf": "anchor_prekick"
+   }
+  }
  }
 ]
