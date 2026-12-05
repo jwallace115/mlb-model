@@ -4084,5 +4084,148 @@
     "26bf8e165d2d273ed0772a355f07ab16": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261205T191703Z.parquet",
+  "sha256": "fddffa33a754f89c81cf46985170d13ef1176fbbd8fa96842d9af004ffb1db19",
+  "logged_utc": "2026-12-05T19:17:03.880068+00:00",
+  "rows": 8,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.875,
+  "revised_rows": 8,
+  "oldest_source_age_min": 7468.8,
+  "first_kickoff_utc": "2026-12-06T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261205T190006Z.parquet",
+   "inputs_digest": "{\"ae3429e95ee704c7fd001cade20072d0\": \"ee95efc4780bc176\"}",
+   "components": {
+    "ae3429e95ee704c7fd001cade20072d0": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Tennessee Titans",
+       0,
+       175
+      ],
+      [
+       "Washington Commanders",
+       0,
+       -210
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Tennessee Titans",
+       4.0,
+       -110
+      ],
+      [
+       "Washington Commanders",
+       -4.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       42.5,
+       -115
+      ],
+      [
+       "Under",
+       42.5,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Tennessee Titans",
+       0,
+       180
+      ],
+      [
+       "Washington Commanders",
+       0,
+       -208
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Tennessee Titans",
+       3.5,
+       -104
+      ],
+      [
+       "Washington Commanders",
+       -3.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.5,
+       -105
+      ],
+      [
+       "Under",
+       42.5,
+       -109
+      ]
+     ],
+     "props_ts": "2026-11-30T14:48:14.168309+00:00",
+     "inj_Tennessee Titans": "8f4a1492b722720d",
+     "inj_Washington Commanders": "fe1f4300a4b4c7d8",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Anxiety, anger and the human side of a coach on th",
+      "Brandon Aiyuk impressing at practice",
+      "Chris Rodriguez scores 3 TDs, and Jaguars beat Tit",
+      "Commanders rely on their defense in win over the C",
+      "Commanders rookie WR Antonio Williams to have surg",
+      "Commanders shake off slow start, force 6 turnovers",
+      "Commanders trying to get Brandon Aiyuk ready",
+      "Commanders' Antonio Williams set for MRI on right ",
+      "Cor'Dale Flott out for Sunday's matchup vs. Jaguar",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How active NFL players continue to redefine all-ti",
+      "Improved defense lies at heart of Commanders' surg",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Sources: Commanders eye Week 14 game vs. Texans fo",
+      "Tennessee Titans vs. Jacksonville Jaguars: Game Hi",
+      "Titans give up 37 points in loss",
+      "Titans' Cam Ward on record 24th loss in 1st two se",
+      "Washington Commanders vs Arizona Cardinals: Game H",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261205T1905Z.parquet"
+    }
+   },
+   "triggers": {
+    "ae3429e95ee704c7fd001cade20072d0": "line_move: pinnacle totals Over 43.5\u219242.5; line_move: pinnacle totals Under 43.5\u219242.5"
+   }
+  }
  }
 ]
