@@ -1,12 +1,17 @@
 {
- "started_utc": "2026-12-05T00:17:03.398220+00:00",
- "finished_utc": "2026-12-05T00:17:03.842241+00:00",
+ "started_utc": "2026-12-05T00:47:04.072220+00:00",
+ "finished_utc": "2026-12-05T00:55:33.754575+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "b447fab53534af892f98a74eae26c1c6",
+   "text": "line_move: hardrockbet_fl totals Over 42.0\u219241.0; line_move: hardrockbet_fl totals Under 42.0\u219241.0; line_move: pinnacle totals Over 42.0\u219241.0; line_move: pinnacle totals Under 42.0\u219241.0"
+  }
+ ],
+ "games_read": 1,
+ "frozen_file": "ai_opinions_20261205T004704Z.parquet",
+ "spend_usd": 0.9814,
+ "result": "COMPLETE"
 }
