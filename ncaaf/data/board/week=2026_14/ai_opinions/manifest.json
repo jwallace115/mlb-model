@@ -2930,5 +2930,86 @@
     "f88bd531ffad85e814601239984360c9": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261205T011903Z.parquet",
+  "sha256": "478087b6ab2787e85194bca49589e49497c83736c9077f2414c1e2eb395e48e6",
+  "logged_utc": "2026-12-05T01:19:03.219219+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 2,
+  "oldest_source_age_min": 18.9,
+  "first_kickoff_utc": "2026-12-05T02:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261205T010006Z.parquet",
+   "inputs_digest": "{\"30ee5ae0bc59c273c7af14e8d87d3e05\": \"26b07722f87fb4d2\"}",
+   "components": {
+    "30ee5ae0bc59c273c7af14e8d87d3e05": {
+     "pinnacle_h2h": [
+      [
+       "New Mexico Lobos",
+       0,
+       -339
+      ],
+      [
+       "North Dakota State Bison",
+       0,
+       288
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "New Mexico Lobos",
+       -9.5,
+       -105
+      ],
+      [
+       "North Dakota State Bison",
+       9.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       37.0,
+       -115
+      ],
+      [
+       "Under",
+       37.0,
+       -102
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "New Mexico's Jason Eck reaches deal to become TCU ",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "QB Preston Brown makes first start and leads North",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Sources: New Mexico's Jason Eck finalizes deal to ",
+      "TCU eyes New Mexico's Jason Eck for next coach, so",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261205T0107Z.parquet"
+    }
+   },
+   "triggers": {
+    "30ee5ae0bc59c273c7af14e8d87d3e05": "anchor_close"
+   }
+  }
  }
 ]
