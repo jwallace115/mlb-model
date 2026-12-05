@@ -4227,5 +4227,26 @@
     "ae3429e95ee704c7fd001cade20072d0": "line_move: pinnacle totals Over 43.5\u219242.5; line_move: pinnacle totals Under 43.5\u219242.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261205T221040Z.parquet",
+  "sha256": "0323c063fe73f99ac4a80847dc7b5bb48d91e9b9aa8e9a855ea942ea6fa51cd9",
+  "logged_utc": "2026-12-05T22:10:40.558658+00:00",
+  "rows": 62,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "reader_v3b",
+  "pilot": false,
+  "window": "late",
+  "games": 13,
+  "no_view_share": 0.435,
+  "revised_rows": 0,
+  "oldest_source_age_min": 7911.1,
+  "first_kickoff_utc": "2026-12-06T18:00:00Z",
+  "reader_sha256": "a413d38af2157fcb8a04c1d71cbc17a791cdadaa375e6ec3da56b1e616ba6bfd",
+  "inputs": {
+   "props": "data_2026_12.parquet",
+   "lines": "snap_20261205T220009Z.parquet"
+  }
  }
 ]
