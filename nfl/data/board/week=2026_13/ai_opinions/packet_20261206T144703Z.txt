@@ -1,0 +1,102 @@
+packet built 2026-12-06T14:47Z | snap snap_20261206T143006Z.parquet | props pull 2026-11-30T13:33 | kalshi snap_20261206T1435Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: line_move: hardrockbet_fl totals Under 43.5→44.5; line_move: hardrockbet_fl totals Over 43.5→44.5; line_move: pinnacle totals Under 43.5→44.5; line_move: pinnacle totals Over 43.5→44.5
+######## Green Bay Packers @ New Orleans Saints  kick 12-06T18:00Z
+  HR ML: Saints +230 / Packers -275 (no-vig home 0.292) | Pinnacle no-vig home 0.289
+  HR spread: Saints +6 -105 / Packers -6 -115 | Pinnacle Saints 6.0 (-107) | HR open 7.0 (20261201)
+  HR total: 44.5 O-110/U-110 | Pinnacle 44.5 O-118/U+105 | HR open 44.5
+  Kalshi ML [('New Orleans wins', 0.28, 155433), ('Green Bay wins', 0.72, 254069)] | spread [('Green Bay wins by over 6.5 points?', 0.47, 370757), ('Green Bay wins by over 5.5 points?', 0.53, 89402)] | total [('Full Game: over 44.5 points scored?', 0.52, 16350), ('Full Game: over 45.5 points scored?', 0.48, 12306)]
+  -- Green Bay Packers injuries (20261202T1230)
+     Ques RB Josh Jacobs: questionable
+     Ques LB Zaire Franklin: questionable
+     Ques WR Christian Watson: Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but already has passed some of the testing since exiting We
+     Acti WR Skyy Moore: Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday in a loss to the Rams.
+     Acti WR Bo Melton: Melton finished Wednesday's Thanksgiving Eve loss to the Rams with one rush for three yards and two catches (on three targets) for 20 yards. He also r
+     Acti WR Savion Williams: Williams carried twice for 18 yards and caught one of three targets for three yards against the Rams in a Thanksgiving Eve loss Wednesday.
+     Acti RB Chris Brooks: Brooks rushed once for four yards and caught four of five targets for 22 yards in Wednesday's Thanksgiving Eve loss to the Rams.
+     Acti RB MarShawn Lloyd: Lloyd rushed once for 10 yards and caught his only target for six yards in Wednesday's Week 12 loss to the Rams.
+     Acti RB Kaleb Johnson: Johnson rushed eight times for 13 yards and brought in one of two targets for 19 yards in the Packers' 26-13 loss to the Rams on Wednesday night.
+     Acti QB Jordan Love: Love completed 17 of 29 passes for 198 yards with one touchdown and two interceptions and rushed once for seven yards in the Packers' 26-13 loss to th
+     Acti WR Matthew Golden: Golden secured one of five targets for 39 yards in the Packers' 26-13 loss to the Rams on Wednesday night.
+     Acti TE Tucker Kraft: Kraft brought in three of five targets for 24 yards in the Packers' 26-13 loss to the Rams on Wednesday night. He also lost a fumble.
+     Ques DE Barryn Sorrell: Sorrell (thumb) is questionable to return to Wednesday night's game against the Rams.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T04:57 Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:21 What's missing from Packers' formula for sustained winning?
+  -- New Orleans Saints injuries (20261202T1230)
+     Acti WR Bryce Lance: Lance didn't log a target or touch Sunday in a loss to Cincinnati.
+     Out  QB Tyler Shough: Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Ada
+     Acti QB Spencer Rattler: Rattler is in line to serve as the Saints' starting quarterback in Sunday's game against the Packers with Tyler Shough (shoulder) considered out indef
+     Ques OT Asim Richards: questionable
+     Ques TE Juwan Johnson: questionable
+     Ques OT Taliese Fuaga: questionable
+     Acti TE Noah Fant: Fant caught one of four targets for nine yards during the Saints' 19-9 loss to the Bengals on Sunday.
+     Acti WR Devaughn Vele: Vele caught three of eight targets for 27 yards and a touchdown during the Saints' 19-9 loss to the Bengals on Sunday.
+     Acti RB Audric Estime: Estime carried six times for 21 yards and didn't draw a target while playing 29 of 71 snaps on offense in Sunday's 19-9 loss to the Bengals.
+     Acti RB Alvin Kamara: Kamara caught one pass for 13 yards on two targets in Sunday's 19-9 loss to the Bengals.
+     Acti WR Jordyn Tyson: Tyson caught three of seven targets for 38 yards in Sunday's 19-9 loss to the Bengals.
+     Acti RB Travis Etienne Jr.: Etienne carried the ball 15 times for 47 yards and caught all five of his targets for 22 yards in Sunday's 19-9 loss to the Bengals.
+     Acti WR Chris Olave: Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Bengals.
+     Ques CB Quincy Riley: Riley (back) has been ruled out for the remainder of Sunday's game against the Bengals, Matthew Paras of The New Orleans Times-Picayune reports.
+     Acti RB CJ Donaldson: Donaldson (coach's decision) is inactive for Sunday's game against the Bengals.
+     Acti QB Zach Wilson: Wilson (coach's decision) is inactive but will operate as the Saints' emergency third quarterback against the Bengals on Sunday.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T23:54 Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder
+     news 12-01T23:54 With Tyler Shough out, pressure mounts for coach Kellen Moore, Saints
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull 2026-11-30T13:33)
+     * Chris Olave: atd 0.5 (+160)
+     * Jordyn Tyson: atd 0.5 (+300)
+     * Travis Etienne Jr.: atd 0.5 (+160)
+
+  WHAT CHANGED: line_move: pinnacle spreads New England Patriots 10.0→8.5; line_move: pinnacle spreads Buffalo Bills -10.0→-8.5; line_move: pinnacle totals Under 43.5→44.5; line_move: pinnacle totals Over 43.5→44.5
+######## Buffalo Bills @ New England Patriots  kick 12-06T21:25Z
+  HR ML: Patriots +350 / Bills -500 (no-vig home 0.211) | Pinnacle no-vig home 0.225
+  HR spread: Patriots +9 -110 / Bills -9 -110 | Pinnacle Patriots 8.5 (-110) | HR open 10.0 (20261201)
+  HR total: 44.5 O-110/U-110 | Pinnacle 44.5 O-109/U-103 | HR open 43.0
+  Kalshi ML [('New England wins', 0.21, 339830), ('Buffalo wins', 0.8, 206148)] | spread [('Buffalo wins by over 9.5 points?', 0.47, 103383), ('Buffalo wins by over 7.5 points?', 0.53, 211717)] | total [('Full Game: over 44.5 points scored?', 0.49, 210712), ('Full Game: over 45.5 points scored?', 0.46, 1835)]
+  -- Buffalo Bills injuries (20261202T1230)
+     Ques CB Christian Benford: questionable
+     Acti WR Skyler Bell: 
+     Acti TE Keleki Latu: Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas Cit
+     Acti WR Tyrell Shavers: Shavers logged one tackle on special teams during the Bills' 13-10 win over the Chiefs on Thursday.
+     Acti RB Ray Davis: Davis turned four carries into six yards, failed to haul in his lone target and returned three kickoffs for 71 yards during Buffalo's 13-10 win over K
+     Acti RB Ty Johnson: Johnson grabbed both of his targets for 12 yards during the Bills' 13-10 win over the Chiefs on Thursday.
+     Acti WR Keon Coleman: Coleman didn't catch his only target in Thursday's 13-10 win over the Chiefs.
+     Acti TE Dawson Knox: Knox didn't catch his only target in Thursday's 13-10 win over the Chiefs.
+     Acti WR Khalil Shakir: Shakir brought in three of six targets for 33 yards in the Bills' 13-10 in over the Chiefs on Thursday.
+     Acti WR DJ Moore: Moore hauled in two of six targets for 15 yards in the Bills' 13-10 win over the Chiefs on Thursday.
+     Acti TE Dalton Kincaid: Kincaid brought in both targets for 13 yards in the Bills' 13-10 loss to the Chiefs on Thursday.
+     Acti QB Josh Allen: Allen completed 10 of 21 passes for 81 yards with no touchdowns and two interceptions and added seven carries for 43 yards in the Bills' 13-10 win ove
+     Acti RB James Cook III: Cook rushed 32 times for 117 yards and a touchdown and brought in his only target for eight yards in the Bills' 13-10 win over the Chiefs on Thursday.
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T20:24 Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+  -- New England Patriots injuries (20261202T1230)
+     Ques OL Walter Rouse: questionable
+     Ques CB Carlton Davis III: questionable
+     Acti WR Efton Chism III: Chism wasn't targeted in Sunday's 35-10 win over the Chargers.
+     Acti WR Kyle Williams: Williams failed to reel in his only target during Sunday's 35-10 win over the Chargers.
+     Acti RB Lan Larison: Larison rushed two times for four yards in Sunday's 35-10 win over the Chargers.
+     Acti WR DeMario Douglas: Douglas caught two of three passes for 18 yards during the Patriots' 35-10 win over the Chargers on Sunday.
+     Acti RB Corey Kiner: Kiner turned seven carries into 28 yards and returned two kickoffs for 53 yards during the Patriots' 35-10 win over the Chargers on Sunday.
+     Out  QB Drake Maye: out
+     Acti TE Eli Raridon: Raridon caught all three of his targets for 69 yards in Sunday's 35-10 win over the Chargers.
+     Acti QB Tommy DeVito: DeVito completed 17 of 22 passes for 188 yards, two touchdowns and one interception in Sunday's 35-10 win over the Chargers. He added two rushing atte
+     Acti TE Hunter Henry: Henry caught all five of his targets for 38 yards in Sunday's 35-10 win over the Chargers.
+     Acti RB Rhamondre Stevenson: Stevenson rushed 18 times for 109 yards and three touchdowns while catching all four of his targets for 31 yards and a touchdown in Sunday's 35-10 win
+     Ques WR Mack Hollins: Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers.
+     Inju WR A.J. Brown: The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports.
+     Inju WR Romeo Doubs: Doubs (shoulder), who remains on injured reserve, has been ruled out for Sunday's game against the Chargers.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)

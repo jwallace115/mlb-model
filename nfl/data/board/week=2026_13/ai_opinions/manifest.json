@@ -5124,5 +5124,254 @@
     "0236f9aa68d65ea03bd1ca025b749c20": "line_move: hardrockbet_fl totals Under 43.5\u219242.5; line_move: hardrockbet_fl totals Over 43.5\u219242.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T144703Z.parquet",
+  "sha256": "939f72a9711ee1b348638dfdc7ee324c4c91eab259b3c6dfa12dbc8e52726628",
+  "logged_utc": "2026-12-06T14:47:03.809378+00:00",
+  "rows": 9,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.778,
+  "revised_rows": 6,
+  "oldest_source_age_min": 8713.9,
+  "first_kickoff_utc": "2026-12-06T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261206T143006Z.parquet",
+   "inputs_digest": "{\"1ccb61b811b7aae4270df22a67e6459f\": \"20913977bcdbd436\", \"4116dbff75ab7957b69c2152f204b74d\": \"13ceb681f24b33cd\"}",
+   "components": {
+    "1ccb61b811b7aae4270df22a67e6459f": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Green Bay Packers",
+       0,
+       -275
+      ],
+      [
+       "New Orleans Saints",
+       0,
+       230
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Green Bay Packers",
+       -6.0,
+       -115
+      ],
+      [
+       "New Orleans Saints",
+       6.0,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       44.5,
+       -110
+      ],
+      [
+       "Under",
+       44.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Green Bay Packers",
+       0,
+       -272
+      ],
+      [
+       "New Orleans Saints",
+       0,
+       237
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Green Bay Packers",
+       -6.0,
+       -103
+      ],
+      [
+       "New Orleans Saints",
+       6.0,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -118
+      ],
+      [
+       "Under",
+       44.5,
+       105
+      ]
+     ],
+     "props_ts": "2026-11-30T13:33:07.405062+00:00",
+     "inj_New Orleans Saints": "90caf1e24a80dab5",
+     "inj_Green Bay Packers": "df28212f6229b396",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How active NFL players continue to redefine all-ti",
+      "Joe Burrow and Boye Mafe help the Bengals knock of",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New Orleans Saints vs. Cincinnati Bengals: Full Hi",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Saints QB Tyler Shough 'sore' but feeling OK after",
+      "Saints rule TE Juwan Johnson out vs. Bengals; TE N",
+      "Sources: Saints QB Tyler Shough out indefinitely d",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "What's missing from Packers' formula for sustained",
+      "Why Jordyn Tyson needs a big game for Saints",
+      "With Tyler Shough out, pressure mounts for coach K"
+     ],
+     "kalshi_snap": "snap_20261206T1435Z.parquet"
+    },
+    "4116dbff75ab7957b69c2152f204b74d": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Buffalo Bills",
+       0,
+       -500
+      ],
+      [
+       "New England Patriots",
+       0,
+       350
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Buffalo Bills",
+       -9.0,
+       -110
+      ],
+      [
+       "New England Patriots",
+       9.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       44.5,
+       -110
+      ],
+      [
+       "Under",
+       44.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Buffalo Bills",
+       0,
+       -399
+      ],
+      [
+       "New England Patriots",
+       0,
+       332
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Buffalo Bills",
+       -8.5,
+       -101
+      ],
+      [
+       "New England Patriots",
+       8.5,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -109
+      ],
+      [
+       "Under",
+       44.5,
+       -103
+      ]
+     ],
+     "props_ts": "2026-11-30T14:48:14.168309+00:00",
+     "inj_New England Patriots": "7eb66d57c62174d9",
+     "inj_Buffalo Bills": "a198cb45fbf2cc06",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Bills beat Chiefs with clutch Thanksgiving FG",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "How active NFL players continue to redefine all-ti",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New England Patriots vs. Los Angeles Chargers: Gam",
+      "Patriots OC Josh McDaniels has done it before: Can",
+      "Patriots star WR A.J. Brown placed on IR in latest",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Ranking the top 10 individual offensive performanc",
+      "Rhamondre Stevenson (4 TDs) helps Patriots end ski",
+      "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shi",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "Three top storylines from Patriots' win over Charg",
+      "Why has Josh Allen been struggling lately?",
+      "Why the Chiefs and Bills can give thanks to 2017 t"
+     ],
+     "kalshi_snap": "snap_20261206T1435Z.parquet"
+    }
+   },
+   "triggers": {
+    "1ccb61b811b7aae4270df22a67e6459f": "line_move: hardrockbet_fl totals Under 43.5\u219244.5; line_move: hardrockbet_fl totals Over 43.5\u219244.5; line_move: pinnacle totals Under 43.5\u219244.5; line_move: pinnacle totals Over 43.5\u219244.5",
+    "4116dbff75ab7957b69c2152f204b74d": "line_move: pinnacle spreads New England Patriots 10.0\u21928.5; line_move: pinnacle spreads Buffalo Bills -10.0\u2192-8.5; line_move: pinnacle totals Under 43.5\u219244.5; line_move: pinnacle totals Over 43.5\u219244.5"
+   }
+  }
  }
 ]

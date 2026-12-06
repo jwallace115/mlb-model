@@ -1,12 +1,21 @@
 {
- "started_utc": "2026-12-06T14:17:03.969419+00:00",
- "finished_utc": "2026-12-06T14:17:04.371113+00:00",
+ "started_utc": "2026-12-06T14:47:03.809378+00:00",
+ "finished_utc": "2026-12-06T14:56:43.460882+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "1ccb61b811b7aae4270df22a67e6459f",
+   "text": "line_move: hardrockbet_fl totals Under 43.5\u219244.5; line_move: hardrockbet_fl totals Over 43.5\u219244.5; line_move: pinnacle totals Under 43.5\u219244.5; line_move: pinnacle totals Over 43.5\u219244.5"
+  },
+  {
+   "game": "4116dbff75ab7957b69c2152f204b74d",
+   "text": "line_move: pinnacle spreads New England Patriots 10.0\u21928.5; line_move: pinnacle spreads Buffalo Bills -10.0\u2192-8.5; line_move: pinnacle totals Under 43.5\u219244.5; line_move: pinnacle totals Over 43.5\u219244.5"
+  }
+ ],
+ "games_read": 2,
+ "frozen_file": "ai_opinions_20261206T144703Z.parquet",
+ "spend_usd": 1.634,
+ "result": "COMPLETE"
 }
