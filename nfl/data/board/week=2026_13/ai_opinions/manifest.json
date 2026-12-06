@@ -8111,5 +8111,272 @@
     "9a55467e1cd6310ae2af20d8154612e1": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T183204Z.parquet",
+  "sha256": "bbbf21f9370556761df3454f9fab5e9405d3ccee808ceb6816d34f3f5919780f",
+  "logged_utc": "2026-12-06T18:32:04.072180+00:00",
+  "rows": 6,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 6,
+  "oldest_source_age_min": 1.9,
+  "first_kickoff_utc": "2026-12-06T21:25:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261206T183007Z.parquet",
+   "inputs_digest": "{\"4116dbff75ab7957b69c2152f204b74d\": \"5f968d6c2a9df28f\", \"c186c605febd6370b292469c9151cfb3\": \"1e8e4830734a5e7b\"}",
+   "components": {
+    "4116dbff75ab7957b69c2152f204b74d": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Buffalo Bills",
+       0,
+       -500
+      ],
+      [
+       "New England Patriots",
+       0,
+       375
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Buffalo Bills",
+       -8.5,
+       -110
+      ],
+      [
+       "New England Patriots",
+       8.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       44.5,
+       -110
+      ],
+      [
+       "Under",
+       44.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Buffalo Bills",
+       0,
+       -428
+      ],
+      [
+       "New England Patriots",
+       0,
+       354
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Buffalo Bills",
+       -8.5,
+       102
+      ],
+      [
+       "New England Patriots",
+       8.5,
+       -113
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -106
+      ],
+      [
+       "Under",
+       44.5,
+       -106
+      ]
+     ],
+     "props_ts": "2026-11-30T14:48:14.168309+00:00",
+     "inj_New England Patriots": "7eb66d57c62174d9",
+     "inj_Buffalo Bills": "a198cb45fbf2cc06",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Bills beat Chiefs with clutch Thanksgiving FG",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "How active NFL players continue to redefine all-ti",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New England Patriots vs. Los Angeles Chargers: Gam",
+      "Patriots OC Josh McDaniels has done it before: Can",
+      "Patriots star WR A.J. Brown placed on IR in latest",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Ranking the top 10 individual offensive performanc",
+      "Rhamondre Stevenson (4 TDs) helps Patriots end ski",
+      "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shi",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "Three top storylines from Patriots' win over Charg",
+      "Why has Josh Allen been struggling lately?",
+      "Why the Chiefs and Bills can give thanks to 2017 t"
+     ],
+     "kalshi_snap": "snap_20261206T1805Z.parquet"
+    },
+    "c186c605febd6370b292469c9151cfb3": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       260
+      ],
+      [
+       "Minnesota Vikings",
+       0,
+       -350
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Carolina Panthers",
+       7.0,
+       -110
+      ],
+      [
+       "Minnesota Vikings",
+       -7.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       44.5,
+       -110
+      ],
+      [
+       "Under",
+       44.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Carolina Panthers",
+       0,
+       254
+      ],
+      [
+       "Minnesota Vikings",
+       0,
+       -295
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Carolina Panthers",
+       7.0,
+       -113
+      ],
+      [
+       "Minnesota Vikings",
+       -7.0,
+       103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.5,
+       -107
+      ],
+      [
+       "Under",
+       44.5,
+       -105
+      ]
+     ],
+     "inj_Minnesota Vikings": "b9fe32be17389e6b",
+     "inj_Carolina Panthers": "4b38416ea76e9b6f",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "A sweet reunion: Falcons gift Kirk Cousins his fav",
+      "Atlanta Falcons vs. Minnesota Vikings: Game Highli",
+      "Bryce Young brags on Chuba Hubbard after wild perf",
+      "Buccaneers lose again, but Mayfield's struggles 'n",
+      "Can Vikes' offense carry the defense?",
+      "Chuba Hubbard continues career year as Panthers be",
+      "Chuba Hubbard runs for 198 yards and 3 touchdowns,",
+      "Chuba Hubbard rushes for 3 scores as Panthers take",
+      "Chuba Hubbard rushes for three scores as Panthers ",
+      "Chuba Hubbard steals the show in MNF as he continu",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Damn the record. Damn the chaos. Panthers coach Da",
+      "Early bets for Week 13: Vikings stay in NFC North ",
+      "Falcons' equipment staff gift Kirk Cousins pound c",
+      "Falcons' equipment staff gifts Kirk Cousins pound ",
+      "Fantasy football buzz: How Shough injury affects O",
+      "Fantasy football buzz: Hubbard, Coker shine as Car",
+      "How active NFL players continue to redefine all-ti",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "Kyler Murray moves to QB2",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "Panthers OLB Patrick Jones II (ankle) out vs. Bucc",
+      "Panthers extend their NFC South lead to three game",
+      "Panthers look to rebound against the Buccaneers",
+      "Panthers planning to activate RB Jonathon Brooks (",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Panthers, Chuba Hubbard run over Bucs in NFC South",
+      "Panthers-Buccaneers betting: Give edge to Tampa Ba",
+      "Playoff hero Patrick Jeffers is now in the ESPN fa",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Vikings rattle Penix with 3 late turnovers in 28-1",
+      "Vikings waive WR Jauan Jennings, claim WR Cody Whi",
+      "Vikings' Kirk Cousins: Didn't play well enough vs.",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261206T1805Z.parquet"
+    }
+   },
+   "triggers": {
+    "4116dbff75ab7957b69c2152f204b74d": "anchor_prekick",
+    "c186c605febd6370b292469c9151cfb3": "anchor_prekick"
+   }
+  }
  }
 ]
