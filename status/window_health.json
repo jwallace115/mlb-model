@@ -32,8 +32,8 @@
  {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-06T14:49:03.749219+00:00",
-  "finished_utc": "2026-12-06T14:49:03.749219+00:00",
+  "started_utc": "2026-12-06T15:19:07.248063+00:00",
+  "finished_utc": "2026-12-06T15:19:07.248063+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
@@ -42,21 +42,21 @@
  {
   "sport": "nfl",
   "window": "prekick",
-  "started_utc": "2026-12-06T14:55:22.589334+00:00",
-  "finished_utc": "2026-12-06T14:55:22.589334+00:00",
-  "result": "STOP",
-  "step": "reader_v3",
-  "message": "exit -9",
+  "started_utc": "2026-12-06T15:22:31.695565+00:00",
+  "finished_utc": "2026-12-06T15:22:31.695565+00:00",
+  "result": "COMPLETE",
+  "step": "done",
+  "message": "",
   "freeze_file": null
  },
  {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-06T14:56:43.041607+00:00",
-  "finished_utc": "2026-12-06T14:56:43.041607+00:00",
-  "result": "COMPLETE",
+  "started_utc": "2026-12-06T15:23:23.298976+00:00",
+  "finished_utc": "2026-12-06T15:23:23.298976+00:00",
+  "result": "no_triggers",
   "step": "window_watch",
-  "message": "['line_move: hardrockbet_fl totals Under 43.5\u219244.5; line_move: hardrockbet_fl totals Over 43.5\u219244.5; line_move: pinnacle totals Under 43.5\u219244.5; line_move: pinnacle totals Over 43.5\u219244.5', 'line_move:",
-  "freeze_file": "ai_opinions_20261206T144703Z.parquet"
+  "message": "",
+  "freeze_file": null
  }
 ]
