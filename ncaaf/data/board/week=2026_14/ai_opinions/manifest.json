@@ -4139,5 +4139,168 @@
     "12e7bc89aa0d4e8b7670d859e27b4aa2": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T001903Z.parquet",
+  "sha256": "453900278c05b5ea176537ce215fb20a8d6078e6aebeeb1e77dc78e59712c5cf",
+  "logged_utc": "2026-12-06T00:19:03.051192+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.5,
+  "revised_rows": 5,
+  "oldest_source_age_min": 18.7,
+  "first_kickoff_utc": "2026-12-06T01:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261206T000020Z.parquet",
+   "inputs_digest": "{\"95fd102b4a525d900e4ef4991a705bba\": \"b36b133dd6fbc5a8\", \"12e7bc89aa0d4e8b7670d859e27b4aa2\": \"663ad69790e6e8d7\"}",
+   "components": {
+    "95fd102b4a525d900e4ef4991a705bba": {
+     "pinnacle_h2h": [
+      [
+       "Indiana Hoosiers",
+       0,
+       -601
+      ],
+      [
+       "UCLA Bruins",
+       0,
+       473
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Indiana Hoosiers",
+       -14.0,
+       -105
+      ],
+      [
+       "UCLA Bruins",
+       14.0,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.0,
+       -108
+      ],
+      [
+       "Under",
+       41.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Becker helps No. 12 Indiana beat rival Purdue 41-1",
+      "Betting lines for conference championships: Utes, ",
+      "Breaking down notable USC-UCLA football matchups t",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cignetti, Chesney appreciative of 'second chance' ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Finebaum: Indiana has 'somehow risen from the grav",
+      "How will conference championship weekend impact th",
+      "Indiana routs Purdue, clinches Big Ten title game ",
+      "Indiana routs Purdue, then clinches Big Ten title ",
+      "Lincoln Riley believes USC among top 12 teams afte",
+      "No. 15 USC beats No. 10 UCLA 45-10 in a rivalry ro",
+      "No. 15 USC beats No. 10 UCLA 45-10; Bruins get the",
+      "Oregon sees Big Ten title, CFP hopes dashed with 2",
+      "Pete Thamel: UCLA giving Bob Chesney 'high-end Big",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Sources: UCLA QB Ty Dieffenbach likely available v",
+      "UCLA QB Ty Dieffenbach starts vs. USC following sc",
+      "UCLA extends Bob Chesney after successful debut se",
+      "UCLA flops in blowout loss to rival USC, backs int",
+      "UCLA flops in blowout loss to rival USC, putting p",
+      "USC Trojans vs. UCLA Bruins: Full Highlights",
+      "USC Trojans vs. UCLA Bruins: Game Highlights",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261206T0007Z.parquet"
+    },
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": {
+     "pinnacle_h2h": [
+      [
+       "North Texas Mean Green",
+       0,
+       163
+      ],
+      [
+       "UTSA Roadrunners",
+       0,
+       -182
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "North Texas Mean Green",
+       4.5,
+       -116
+      ],
+      [
+       "UTSA Roadrunners",
+       -4.5,
+       103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       58.0,
+       -113
+      ],
+      [
+       "Under",
+       58.0,
+       -103
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "North Texas rides emergency QB James Tyre to win, ",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full ",
+      "Tyre leads North Texas to 23-8 win over UAB for sp",
+      "UAB Blazers vs. North Texas Mean Green: Full Highl",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261206T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "95fd102b4a525d900e4ef4991a705bba": "anchor_close",
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": "anchor_close"
+   }
+  }
  }
 ]
