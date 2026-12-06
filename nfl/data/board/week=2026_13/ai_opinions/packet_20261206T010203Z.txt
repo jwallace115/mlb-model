@@ -1,0 +1,54 @@
+packet built 2026-12-06T01:02Z | snap snap_20261206T010006Z.parquet | props pull none | kalshi snap_20261206T0035Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: ml_move: pinnacle novig 0.282→0.250
+######## San Francisco 49ers @ New York Giants  kick 12-06T18:00Z
+  HR ML: Giants +275 / 49ers -375 (no-vig home 0.252) | Pinnacle no-vig home 0.25
+  HR spread: Giants +7 -105 / 49ers -7 -115 | Pinnacle Giants 7.5 (-107) | HR open 5.0 (20261201)
+  HR total: 47 O-110/U-110 | Pinnacle 46.5 O-118/U+103 | HR open 46.0
+  Kalshi ML [('San Francisco wins', 0.76, 771279), ('New York G wins', 0.23, 1164634)] | spread [('San Francisco wins by over 7.5 points?', 0.48, 137182), ('San Francisco wins by over 6.5 points?', 0.56, 1467986)] | total [('Full Game: over 46.5 points scored?', 0.52, 327565), ('Full Game: over 47.5 points scored?', 0.47, 1852)]
+  -- San Francisco 49ers injuries (20261202T1230)
+     Acti WR Jacob Cowing: Cowing didn't register a touch or target Sunday in a 20-17 victory versus Seattle. He called for a fair catch on all three of his punt-return chances.
+     Acti WR Demarcus Robinson: Robinson played 20 snaps (17 on offense, three on special teams) but did not show up in the box score otherwise during the 49ers' 20-17 win over the S
+     Acti RB Jordan James: James didn't play any offensive snaps in Sunday's 20-17 win over the Seahawks.
+     Acti RB Kaelon Black: Black rushed three times for six yards during Sunday's 20-17 win over the Seahawks.
+     Acti WR Keenan Allen: Allen caught both of his targets for 13 yards in Sunday's 20-17 win over the Seahawks.
+     Doub G  Dominick Puni: Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.
+     Ques WR Jordan Watkins: 49ers coach Kyle Shanahan said Monday that Watkins (groin) has a "good chance" to practice Wednesday, Nick Wagoner of ESPN.com reports.
+     Ques QB Brock Purdy: Head coach Kyle Shanahan said Purdy (ankle) "had a good weekend" with his rehab, and the team will see how he's feeling Wednesday before determining i
+     Ques WR Deebo Samuel Sr.: Coach Kyle Shanahan noted Monday that Samuel, who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN
+     Acti QB Mac Jones: Jones completed 18 of 35 passes for 225 yards with two touchdowns and one interception while rushing six times for 18 yards in the 49ers' 20-17 win ov
+     Acti TE George Kittle: Kittle secured two of eight targets for 55 yards and a touchdown in the 49ers' 20-17 win over the Seahawks on Sunday.
+     Acti WR Mike Evans: Evans secured two of eight targets for 39 yards in the 49ers' 20-17 win over the Seahawks on Sunday.
+     Acti RB Christian McCaffrey: McCaffrey rushed 13 times for 55 yards and brought in five of six targets for 26 yards and a touchdown in the 49ers' 20-17 win over the Seahawks on Su
+     Ques CB Renardo Green: Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- New York Giants injuries (20261202T1230)
+     Acti QB Jake Haener: The Giants signed Haener to the active roster, Dan Salomone of the Giants' official site reports.
+     Ques CB Dru Phillips: questionable
+     Ques S  Elijah Campbell: questionable
+     Ques DT Shelby Harris: questionable
+     Acti TE Thomas Fidone II: Fidone caught one of his two targets for eight yards and logged two assisted tackles in the Giants' 34-30 win over the Colts on Sunday.
+     Acti WR Darnell Mooney: Mooney caught his sole target for a loss of two yards and logged one carry for four yards in the Giants' 34-30 win over the Colts on Sunday.
+     Ques OT Francis Mauigoa: Mauigoa (shoulder) said Monday that he was "fine" after missing the last three snaps of Sunday's game at Indianapolis, Dan Duggan of The Athletic repo
+     Inju RB Tyrone Tracy Jr.: Giants head coach John Harbaugh said Monday that Tracy (hamstring) is a "possibility" to be designated for return from injured reserve this week, Patr
+     Acti RB Devin Singletary: Singletary carried eight times for 29 yards and failed to haul in his lone target in Sunday's 34-30 win over the Colts.
+     Acti WR Xavier Gipson: Gipson carried once for a 49-yard touchdown and scored on a 67-yard punt return during Sunday's 34-30 win over the Colts. He also returned another pun
+     Ques RB Cam Skattebo: Skattebo said he tweaked his right calf during Sunday's 34-30 win at Indianapolis, Ryan Dunleavy of the New York Post reports.
+     Acti TE Isaiah Likely: Likely caught one of two targets for 30 yards in Sunday's 34-30 win over the Colts.
+     Acti QB J.J. McCarthy: McCarthy completed 13 of 22 passes for 268 yards, one touchdown and one interception in Sunday's 34-30 win over the Colts. He also rushed three times 
+     Acti WR Malachi Fields: Fields caught four of eight targets for 140 yards and a touchdown in Sunday's 34-30 win over the Colts.
+     Acti WR Malik Nabers: Nabers caught four of six targets for 77 yards in Sunday's 34-30 win over the Colts.
+     Ques S  Tyler Nubin: Nubin (head) is being evaluated for a concussion, Dan Salomone of the Giants' official site reports.
+     Ques CB Colton Hood: Hood (ankle) is questionable to return to Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.
+     Acti TE Theo Johnson: Johnson (coach's decision) is a healthy inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T21:52 Giants waive safety Jason Pinnock after he was healthy scratch Sunday
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
