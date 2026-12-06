@@ -1,17 +1,12 @@
 {
- "started_utc": "2026-12-06T05:47:03.753768+00:00",
- "finished_utc": "2026-12-06T05:54:41.141603+00:00",
+ "started_utc": "2026-12-06T06:17:03.538434+00:00",
+ "finished_utc": "2026-12-06T06:17:03.964192+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "a5495c3360b3bb13da76ba23a675c9ef",
-   "text": "line_move: pinnacle totals Under 46.5\u219247.5; line_move: pinnacle totals Over 46.5\u219247.5"
-  }
- ],
- "games_read": 1,
- "frozen_file": "ai_opinions_20261206T054703Z.parquet",
- "spend_usd": 1.5714,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }
