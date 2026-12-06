@@ -4555,5 +4555,277 @@
     "0db4646c964ecdff19957373fe707546": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T033204Z.parquet",
+  "sha256": "f6340fcebad593d6ab2875caa91822dc226164820873dab2185ca99890891b73",
+  "logged_utc": "2026-12-06T03:32:04.058099+00:00",
+  "rows": 18,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.889,
+  "revised_rows": 16,
+  "oldest_source_age_min": 8112.3,
+  "first_kickoff_utc": "2026-12-06T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261206T033006Z.parquet",
+   "inputs_digest": "{\"b447fab53534af892f98a74eae26c1c6\": \"214789b785653aa1\", \"ae3429e95ee704c7fd001cade20072d0\": \"b1dbe068de8c1e33\"}",
+   "components": {
+    "b447fab53534af892f98a74eae26c1c6": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Cincinnati Bengals",
+       0,
+       -375
+      ],
+      [
+       "Cleveland Browns",
+       0,
+       275
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Cincinnati Bengals",
+       -7.5,
+       -105
+      ],
+      [
+       "Cleveland Browns",
+       7.5,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       40.0,
+       -115
+      ],
+      [
+       "Under",
+       40.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Cincinnati Bengals",
+       0,
+       -356
+      ],
+      [
+       "Cleveland Browns",
+       0,
+       291
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Cincinnati Bengals",
+       -7.5,
+       102
+      ],
+      [
+       "Cleveland Browns",
+       7.5,
+       -115
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.0,
+       105
+      ],
+      [
+       "Under",
+       41.0,
+       -120
+      ]
+     ],
+     "props_ts": "2026-11-30T12:19:45.454066+00:00",
+     "inj_Cleveland Browns": "be27cc6c64cb87a5",
+     "inj_Cincinnati Bengals": "91cb583dab23c2e6",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "A must-listen: KC Concepcion's powerful message on",
+      "Bengals WR Tee Higgins dealing with 'sore' hamstri",
+      "Bengals WR Tee Higgins inactive against Saints due",
+      "Bengals activate Andrei Iosivas from IR",
+      "Bengals activate WR Andrei Iosivas from IR after m",
+      "Bengals' Joe Burrow (ankle) in line to face Browns",
+      "Bengals' Joe Burrow downplays potential ankle inju",
+      "Betting Raiders-Browns: Tips, analysis and top pro",
+      "Breaking down the state of the Bengals run game",
+      "Browns QB Deshaun Watson has tibial fracture, liga",
+      "Can Shedeur Sanders dissuade Browns from adding an",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Deshaun Watson suffers 'significant' knee injury i",
+      "Deshaun Watson suffers 'significant' leg injury in",
+      "How Joe Burrow's mechanics have evolved",
+      "How active NFL players continue to redefine all-ti",
+      "Ja'Marr Chase: I've never seen anybody work harder",
+      "Joe Burrow and Boye Mafe help the Bengals knock of",
+      "Mendoza gets 1st win as NFL quarterback as Raiders",
+      "Mendoza gets first win as the Raiders beat the Bro",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New Orleans Saints vs. Cincinnati Bengals: Full Hi",
+      "Sources: Deshaun Watson expected to miss rest of s",
+      "Stephen A. doubts Shedeur Sanders can carry the Br",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Tee Higgins questionable vs. Saints with hamstring",
+      "Todd Monken defends Browns' decision to start Desh",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "What's next for the Browns after Watson's injury?",
+      "What's next for the Browns?",
+      "Which team is the biggest threat to the Bills in t",
+      "Why Bengals' 2025 first-rounder Stewart can't crac",
+      "Why Rex Ryan isn't ruling out the Browns after Des"
+     ],
+     "kalshi_snap": "snap_20261206T0305Z.parquet"
+    },
+    "ae3429e95ee704c7fd001cade20072d0": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Tennessee Titans",
+       0,
+       180
+      ],
+      [
+       "Washington Commanders",
+       0,
+       -210
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Tennessee Titans",
+       4.0,
+       -110
+      ],
+      [
+       "Washington Commanders",
+       -4.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       42.0,
+       -115
+      ],
+      [
+       "Under",
+       42.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Tennessee Titans",
+       0,
+       180
+      ],
+      [
+       "Washington Commanders",
+       0,
+       -208
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Tennessee Titans",
+       3.5,
+       -104
+      ],
+      [
+       "Washington Commanders",
+       -3.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.5,
+       -112
+      ],
+      [
+       "Under",
+       41.5,
+       -103
+      ]
+     ],
+     "props_ts": "2026-11-30T14:48:14.168309+00:00",
+     "inj_Tennessee Titans": "8f4a1492b722720d",
+     "inj_Washington Commanders": "fe1f4300a4b4c7d8",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Anxiety, anger and the human side of a coach on th",
+      "Brandon Aiyuk impressing at practice",
+      "Chris Rodriguez scores 3 TDs, and Jaguars beat Tit",
+      "Commanders rely on their defense in win over the C",
+      "Commanders rookie WR Antonio Williams to have surg",
+      "Commanders shake off slow start, force 6 turnovers",
+      "Commanders trying to get Brandon Aiyuk ready",
+      "Commanders' Antonio Williams set for MRI on right ",
+      "Cor'Dale Flott out for Sunday's matchup vs. Jaguar",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How active NFL players continue to redefine all-ti",
+      "Improved defense lies at heart of Commanders' surg",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Sources: Commanders eye Week 14 game vs. Texans fo",
+      "Tennessee Titans vs. Jacksonville Jaguars: Game Hi",
+      "Titans give up 37 points in loss",
+      "Titans' Cam Ward on record 24th loss in 1st two se",
+      "Washington Commanders vs Arizona Cardinals: Game H",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261206T0305Z.parquet"
+    }
+   },
+   "triggers": {
+    "b447fab53534af892f98a74eae26c1c6": "line_move: hardrockbet_fl totals Under 41.0\u219240.0; line_move: hardrockbet_fl totals Over 41.0\u219240.0",
+    "ae3429e95ee704c7fd001cade20072d0": "line_move: pinnacle totals Under 42.5\u219241.5; line_move: pinnacle totals Over 42.5\u219241.5"
+   }
+  }
  }
 ]

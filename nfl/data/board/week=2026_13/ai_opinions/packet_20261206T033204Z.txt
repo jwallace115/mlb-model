@@ -1,0 +1,117 @@
+packet built 2026-12-06T03:32Z | snap snap_20261206T033006Z.parquet | props pull 2026-11-30T14:48 | kalshi snap_20261206T0305Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: line_move: hardrockbet_fl totals Under 41.0→40.0; line_move: hardrockbet_fl totals Over 41.0→40.0
+######## Cincinnati Bengals @ Cleveland Browns  kick 12-06T18:00Z
+  HR ML: Browns +275 / Bengals -375 (no-vig home 0.252) | Pinnacle no-vig home 0.247
+  HR spread: Browns +7.5 -115 / Bengals -7.5 -105 | Pinnacle Browns 7.5 (-115) | HR open 7.5 (20261201)
+  HR total: 40 O-115/U-105 | Pinnacle 41.0 O+105/U-120 | HR open 42.0
+  Kalshi ML [('Cleveland wins', 0.24, 267864), ('Cincinnati wins', 0.76, 152299)] | spread [('Cincinnati wins by over 7.5 points?', 0.47, 87477), ('Cincinnati wins by over 6.5 points?', 0.56, 333893)] | total [('Full Game: over 39.5 points scored?', 0.52, 304323), ('Full Game: over 42.5 points scored?', 0.42, 703655)]
+  -- Cincinnati Bengals injuries (20261202T1230)
+     Ques G  Dalton Risner: questionable
+     Acti TE Drew Sample: Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.
+     Acti TE Jack Endries: Endries caught all three of his targets for 45 yards during Cincinnati's win over the Saints on Sunday.
+     Acti WR Dohnte Meyers: Meyers caught his lone target for 13 yards, returned one punt for 17 yards and returned two kickoffs for 47 yards during Cincinnati's 19-9 win over Ne
+     Acti WR Colbie Young: Young brought in his lone target for a one-yard touchdown pass during the Bengals' 19-9 win over the Saints on Sunday.
+     Ques QB Joe Burrow: Coach Zac Taylor said Monday that Burrow (ankle) will probably be "pretty sore" following Sunday's 19-9 win over the Saints, and when asked if there's
+     Ques WR Tee Higgins: Coach Zac Taylor noted Monday that Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports.
+     Acti TE Mike Gesicki: Gesicki caught one pass for 11 yards on two targets in Sunday's 19-9 win over the Saints.
+     Acti WR Andrei Iosivas: Iosivas caught two of three targets for 51 yards in Sunday's 19-9 win over the Saints.
+     Acti RB Samaje Perine: Perine carried the ball 14 times for 64 yards in Sunday's 19-9 win over the Saints.
+     Acti RB Chase Brown: Brown carried the ball 12 times for 27 yards and caught one of two targets for three yards in Sunday's 19-9 win over the Saints.
+     Acti WR Ja'Marr Chase: Chase caught just one of five targets for 15 yards in Sunday's 19-9 win over the Saints.
+     Inju CB Jalen Davis: Davis (hamstring) has been downgraded to out for Sundays game against the Saints, Paul Dehner Jr. of The Athletic reports.
+     Acti TE Cam Grandy: 
+     Inju LB Oren Burks: The Bengals placed Burks (groin) on injured reserve Saturday.
+     Acti QB Joe Flacco: Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running bac
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T02:12 Breaking down the state of the Bengals run game
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- Cleveland Browns injuries (20261202T1230)
+     Inju QB Deshaun Watson: The Browns placed Watson (knee) on injured reserve Tuesday.
+     Acti WR Dillon Bell: The Browns signed Bell off the Vikings' practice squad Tuesday.
+     Ques DE Derek Barnett: questionable
+     Ques WR Denzel Boston: questionable
+     Acti WR Tylan Wallace: Wallace caught three of his six targets for 42 yards in the Browns' 16-13 loss to the Raiders on Sunday.
+     Acti RB Raheim Sanders: Sanders didn't record any offensive stats during Cleveland's loss to the Raiders on Sunday.
+     Acti RB Dylan Sampson: Sampson rushed three times for 11 yards while catching three of five targets for 20 yards during Sunday night's 16-13 loss to the Raiders.
+     Acti QB Dillon Gabriel: Following Deshaun Watson's season-ending knee injury in Sunday night's loss to the Raiders, Gabriel will be elevated to QB2 duties behind Shedeur Sand
+     Acti QB Shedeur Sanders: Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending
+     Acti QB Taylen Green: 
+     Ques WR Malachi Corley: Corley sustained a thigh injury in Sunday's 16-13 loss to the Raiders.
+     Acti WR KC Concepcion: Concepcion caught five of eight targets for 62 yards in Sunday's 16-13 loss to the Raiders.
+     Acti WR Jerry Jeudy: Jeudy caught five of eight targets for 70 yards and a touchdown in Sunday's 16-13 loss to the Raiders.
+     Acti TE Harold Fannin Jr.: Fannin caught six of seven targets for 52 yards and rushed once for minus-3 yards in Sunday's 16-13 loss to the Raiders.
+     Acti RB Quinshon Judkins: Judkins rushed 12 times for 42 yards and caught both of his targets for 24 yards in Sunday's 16-13 loss to the Raiders.
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T18:23 What's next for the Browns after Watson's injury?
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull 2026-11-30T12:19)
+     * Chase Brown: atd 0.5 (+100)
+     * Harold Fannin Jr.: atd 0.5 (+230)
+     * Ja'Marr Chase: atd 0.5 (-135)
+     * KC Concepcion: atd 0.5 (+240)
+     * Mike Gesicki: atd 0.5 (+220)
+     * Quinshon Judkins: atd 0.5 (+145)
+     * Samaje Perine: atd 0.5 (+145)
+
+  WHAT CHANGED: line_move: pinnacle totals Under 42.5→41.5; line_move: pinnacle totals Over 42.5→41.5
+######## Washington Commanders @ Tennessee Titans  kick 12-06T18:00Z
+  HR ML: Titans +180 / Commanders -210 (no-vig home 0.345) | Pinnacle no-vig home 0.346
+  HR spread: Titans +4 -110 / Commanders -4 -110 | Pinnacle Titans 3.5 (-104) | HR open 5.5 (20261201)
+  HR total: 42 O-115/U-110 | Pinnacle 41.5 O-112/U-103 | HR open 49.0
+  Kalshi ML [('Washington wins', 0.66, 112648), ('Tennessee wins', 0.34, 36148)] | spread [('Washington wins by over 4.5 points?', 0.46, 64734), ('Washington wins by over 3.5 points?', 0.51, 30211)] | total [('Full Game: over 42.5 points scored?', 0.49, 30422), ('Full Game: over 39.5 points scored?', 0.59, 4598)]
+  -- Washington Commanders injuries (20261202T1230)
+     Acti TE Ben Sinnott: Sinnott did not record a touch or a target Sunday in a 27-17 victory against Arizona.
+     Acti WR Van Jefferson: Jefferson played 27 snaps (23 on offense, four on special teams) but did not show up in the box score otherwise during the Commanders' 27-17 win over 
+     Ques WR Treylon Burks: Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideo
+     Ques CB Amik Robertson: questionable
+     Inju WR Dyami Brown: Brown (calf) could return before the end of the 2026 season, Tashan Reed of The Washington Post reported Monday.
+     Ques WR Luke McCaffrey: Head coach Dan Quinn said Monday that McCaffrey will undergo tests on his neck after he sustained a stinger injury during the Commanders' 27-17 win ov
+     Doub WR Antonio Williams: Williams is expected to undergo surgery on his meniscus in the coming days, and the Commanders are hopeful that he'll be able to return after missing 
+     Acti RB Robert Henry Jr.: 
+     Acti RB Austin Ekeler: Ekeler turned six carries into 30 yards and secured two of four targets for nine yards during Sunday's 27-17 victory in Arizona.
+     Acti TE Chig Okonkwo: Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the Cardinals.
+     Acti RB Rachaad White: White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.
+     Acti WR Stefon Diggs: Diggs gathered in all seven targets for 66 yards during Sunday's 27-17 victory at Arizona.
+     Acti RB Jacory Croskey-Merritt: Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win 
+     Ques LB Ale Kaho: Head coach Dan Quinn stated Kaho suffered a hamstring injury late in Sunday's 27-17 win over Arizona, Ben Standig reports.
+     Acti QB Jayden Daniels: Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Ar
+     Acti QB Athan Kaliakmanis: Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.
+     Acti TE John Bates: Bates didn't garner a target during Monday night's 22-20 win over the Bengals.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T21:45 Commanders trying to get Brandon Aiyuk ready
+     news 12-02T11:18 Improved defense lies at heart of Commanders' surge
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- Tennessee Titans injuries (20261202T1230)
+     Ques S  Terrell Burgess: questionable
+     Ques CB Cor'Dale Flott: questionable
+     Acti TE Daniel Bellinger: Bellinger caught one of two targets for minus-1 yard during Sunday's 37-20 loss to Jacksonville.
+     Acti WR Calvin Ridley: Ridley caught his only target for nine yards during Sunday's 37-20 loss to the Jaguars.
+     Acti WR Xavier Restrepo: Restrepo caught one pass for seven yards on two targets in Sunday's 37-20 loss to the Jaguars.
+     Acti WR Elic Ayomanor: Ayomanor caught two of four targets for 28 yards and a touchdown in Sunday's 37-20 loss to the Jaguars.
+     Acti WR Chimere Dike: Dike finished with six receptions for 27 yards on eight targets and carried once for two yards in Sunday's 37-20 loss to the Jaguars. He also returned
+     Acti RB Nicholas Singleton: Singleton carried once for three yards while playing three of the Titans' 70 snaps on offense in Sunday's 37-20 loss to the Jaguars.
+     Acti TE Gunnar Helm: Helm caught three of four targets for 25 yards in Sunday's 37-20 loss to the Jaguars.
+     Acti QB Cam Ward: Ward completed 27 of 36 passes for 253 yards with one touchdown and no interceptions and added seven carries for 43 yards and another score in the Tit
+     Acti RB Tony Pollard: Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday.
+     Acti WR Carnell Tate: Tate brought in eight of nine targets for 141 yards in the Titans' 37-20 loss to the Jaguars on Sunday.
+     Ques G  Chandler Zavala: Zavala (hamstring) has been ruled out for the remainder of Sunday's game against the Jaguars.
+     Ques CB Alontae Taylor: Taylor (neck) has been ruled out for the rest of Sunday's game against the Jaguars.
+     Inju G  Fernando Carmona: Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- props (pull 2026-11-30T14:48)
+     * Carnell Tate: atd 0.5 (+145)
+     * Jacory Croskey-Merritt: atd 0.5 (-140)
+     * Jayden Daniels: atd 0.5 (+175)
+     * Stefon Diggs: atd 0.5 (+115)
+     * Tony Pollard: atd 0.5 (-145)
