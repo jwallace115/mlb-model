@@ -4979,5 +4979,150 @@
     "a5495c3360b3bb13da76ba23a675c9ef": "line_move: pinnacle totals Under 46.5\u219247.5; line_move: pinnacle totals Over 46.5\u219247.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T133204Z.parquet",
+  "sha256": "f688a10e8dea7e575eda619e397300b183d369fceffd99b7a460c158ec5da6c3",
+  "logged_utc": "2026-12-06T13:32:04.185515+00:00",
+  "rows": 6,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.833,
+  "revised_rows": 5,
+  "oldest_source_age_min": 8832.5,
+  "first_kickoff_utc": "2026-12-06T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261206T130005Z.parquet",
+   "inputs_digest": "{\"0236f9aa68d65ea03bd1ca025b749c20\": \"844c415207117672\"}",
+   "components": {
+    "0236f9aa68d65ea03bd1ca025b749c20": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Chicago Bears",
+       0,
+       -170
+      ],
+      [
+       "Jacksonville Jaguars",
+       0,
+       145
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Chicago Bears",
+       -3.0,
+       -120
+      ],
+      [
+       "Jacksonville Jaguars",
+       3.0,
+       100
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       42.5,
+       -110
+      ],
+      [
+       "Under",
+       42.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Chicago Bears",
+       0,
+       -165
+      ],
+      [
+       "Jacksonville Jaguars",
+       0,
+       148
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Chicago Bears",
+       -3.0,
+       -107
+      ],
+      [
+       "Jacksonville Jaguars",
+       3.0,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.0,
+       103
+      ],
+      [
+       "Under",
+       43.0,
+       -116
+      ]
+     ],
+     "props_ts": "2026-11-30T10:19:35.368231+00:00",
+     "inj_Chicago Bears": "670d982ff882f7ad",
+     "inj_Jacksonville Jaguars": "f0d9b7cbda8de6d8",
+     "news": [
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Bears claw their way back",
+      "Chris Rodriguez scores 3 TDs, and Jaguars beat Tit",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Five unsung heroes of the Bears' 6-game win streak",
+      "How active NFL players continue to redefine all-ti",
+      "Jaguars LT Walker Little, CB Jarrian Jones to miss",
+      "Jaguars WR Parker Washington (shoulder) is 'week-t",
+      "Jaguars lose three more key players in win over Ti",
+      "Jaguars' Parker Washington, Bhayshul Tuten both ou",
+      "Josh Hines-Allen had his most impactful game of th",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "NFL expected to review catch rules again after rec",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Singled out in NFL officiating video, Bears' Simmo",
+      "Sources: Bears TE Colston Loveland (knee) week-to-",
+      "Sources: Bears' Colston Loveland awaiting second o",
+      "Sources: Jaguars fear starting LT Walker Little wi",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Tennessee Titans vs. Jacksonville Jaguars: Game Hi",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "Tracking Jaguars CB/WR Travis Hunter's 2026 season",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "What will Jaguars do with Parker Washington out we",
+      "Why Josh Cameron should expect more playing time t"
+     ],
+     "kalshi_snap": "snap_20261206T0535Z.parquet"
+    }
+   },
+   "triggers": {
+    "0236f9aa68d65ea03bd1ca025b749c20": "line_move: hardrockbet_fl totals Under 43.5\u219242.5; line_move: hardrockbet_fl totals Over 43.5\u219242.5"
+   }
+  }
  }
 ]
