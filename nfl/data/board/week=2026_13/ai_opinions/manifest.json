@@ -7852,5 +7852,264 @@
     "ae3429e95ee704c7fd001cade20072d0": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T181704Z.parquet",
+  "sha256": "a1438c916d4e7911dc7560d76c981e53a9c96841ab1df0b718eb6dedf34043c6",
+  "logged_utc": "2026-12-06T18:17:04.211603+00:00",
+  "rows": 7,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.857,
+  "revised_rows": 7,
+  "oldest_source_age_min": 8848.8,
+  "first_kickoff_utc": "2026-12-06T21:05:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261206T180010Z.parquet",
+   "inputs_digest": "{\"f4897f48a5351881280f7598bd826408\": \"f33977ebe9832035\", \"9a55467e1cd6310ae2af20d8154612e1\": \"9669b4f3566139e5\"}",
+   "components": {
+    "f4897f48a5351881280f7598bd826408": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Arizona Cardinals",
+       0,
+       180
+      ],
+      [
+       "Philadelphia Eagles",
+       0,
+       -220
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Arizona Cardinals",
+       4.0,
+       -110
+      ],
+      [
+       "Philadelphia Eagles",
+       -4.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       38.0,
+       -110
+      ],
+      [
+       "Under",
+       38.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Arizona Cardinals",
+       0,
+       182
+      ],
+      [
+       "Philadelphia Eagles",
+       0,
+       -206
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona Cardinals",
+       4.0,
+       -105
+      ],
+      [
+       "Philadelphia Eagles",
+       -4.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       38.0,
+       -114
+      ],
+      [
+       "Under",
+       38.0,
+       102
+      ]
+     ],
+     "props_ts": "2026-11-30T14:48:14.168309+00:00",
+     "inj_Arizona Cardinals": "cd9cf4df65b0cd80",
+     "inj_Philadelphia Eagles": "e6311099f7628b38",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Cardinals QB situation 'week-to-week' after Johnso",
+      "Cardinals to start Kedon Slovis at QB if Carson Be",
+      "Cardinals to start QB Josh Johnson again with Cars",
+      "Commanders shake off slow start, force 6 turnovers",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
+      "How active NFL players continue to redefine all-ti",
+      "Inside the Cardinals' nine months of quarterback d",
+      "Joe Milton III and the Eagles took a huge win over",
+      "Josh Johnson to start for the Cardinals",
+      "Mike LaFleur: If Beck can't go, Slovis will start ",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "Washington Commanders vs Arizona Cardinals: Game H",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Who will start at QB for the Cardinals next week?",
+      "Why the Eagles' defense has a good fantasy matchup"
+     ],
+     "kalshi_snap": "snap_20261206T1805Z.parquet"
+    },
+    "9a55467e1cd6310ae2af20d8154612e1": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Denver Broncos",
+       0,
+       -2000
+      ],
+      [
+       "Miami Dolphins",
+       0,
+       1000
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Denver Broncos",
+       -17.0,
+       -110
+      ],
+      [
+       "Miami Dolphins",
+       17.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       36.5,
+       -115
+      ],
+      [
+       "Under",
+       36.5,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Denver Broncos",
+       0,
+       -1356
+      ],
+      [
+       "Miami Dolphins",
+       0,
+       913
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Denver Broncos",
+       -17.5,
+       106
+      ],
+      [
+       "Miami Dolphins",
+       17.5,
+       -117
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       37.0,
+       -105
+      ],
+      [
+       "Under",
+       37.0,
+       -107
+      ]
+     ],
+     "props_ts": "2026-11-30T12:19:45.454066+00:00",
+     "inj_Denver Broncos": "d23327930717314f",
+     "inj_Miami Dolphins": "8fb47567b894a309",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "Best friends Pat Surtain II, Jaylen Waddle ecstati",
+      "Bo Nix, after one of his worst games for Broncos, ",
+      "Broncos defense looks to tighten on third down, al",
+      "Broncos defensive line coach Jamar Cain dies at 46",
+      "Broncos' road struggles raise playoff concerns",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Denver Broncos vs. Pittsburgh Steelers: Game Highl",
+      "Dolphins 3rd-year WR Malik Washington suffered tor",
+      "Dolphins aim to slow down Jets DE David Bailey",
+      "Dolphins struggles continue after loss against the",
+      "How active NFL players continue to redefine all-ti",
+      "Inspired Steelers move on from Rodgers' exit with ",
+      "Jacob Rodriguez reaches 100 tackles in historic ro",
+      "Jets get first win at Miami since 2014, top reelin",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "New York Jets vs. Miami Dolphins: Game Highlights",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Steelers rally after tumultuous week to grab key B",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261206T1805Z.parquet"
+    }
+   },
+   "triggers": {
+    "f4897f48a5351881280f7598bd826408": "anchor_prekick",
+    "9a55467e1cd6310ae2af20d8154612e1": "anchor_prekick"
+   }
+  }
  }
 ]
