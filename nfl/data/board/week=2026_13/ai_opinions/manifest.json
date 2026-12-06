@@ -4827,5 +4827,157 @@
     "ae3429e95ee704c7fd001cade20072d0": "line_move: pinnacle totals Under 42.5\u219241.5; line_move: pinnacle totals Over 42.5\u219241.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261206T054703Z.parquet",
+  "sha256": "d48963ccba9b1c1a80f26cd724b8faa01e5749b2a62acc9ab7c21b107aa0810a",
+  "logged_utc": "2026-12-06T05:47:03.753768+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 17.0,
+  "first_kickoff_utc": "2026-12-06T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261206T053004Z.parquet",
+   "inputs_digest": "{\"a5495c3360b3bb13da76ba23a675c9ef\": \"2d96241e7cd5846d\"}",
+   "components": {
+    "a5495c3360b3bb13da76ba23a675c9ef": {
+     "hardrockbet_fl_h2h": [
+      [
+       "New York Giants",
+       0,
+       275
+      ],
+      [
+       "San Francisco 49ers",
+       0,
+       -375
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "New York Giants",
+       7.0,
+       -105
+      ],
+      [
+       "San Francisco 49ers",
+       -7.0,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       47.0,
+       -110
+      ],
+      [
+       "Under",
+       47.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "New York Giants",
+       0,
+       280
+      ],
+      [
+       "San Francisco 49ers",
+       0,
+       -339
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "New York Giants",
+       7.5,
+       -111
+      ],
+      [
+       "San Francisco 49ers",
+       -7.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.5,
+       -105
+      ],
+      [
+       "Under",
+       47.5,
+       -109
+      ]
+     ],
+     "props_ts": "2026-11-29T23:48:05.240517+00:00",
+     "inj_New York Giants": "22a250cba93b4114",
+     "inj_San Francisco 49ers": "40397acadafc02ea",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "49ers erase 14-point deficit for thrilling win ove",
+      "49ers optimistic QB Purdy will return to practice ",
+      "49ers rule QB Brock Purdy (ankle) out; Mac Jones t",
+      "Anthony Richardson Sr. makes most of starting nod,",
+      "Behind San Fran's massive sack display vs. Seattle",
+      "Betting buzz: New York the Giant favorite in a new",
+      "Cam Skattebo remains Giants' 'best back'",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Do the Giants have a chance to win the NFC East?",
+      "Fed up with 'unnecessary talk,' Juszczyk, 49ers co",
+      "Giants favored heading into Colts matchup",
+      "Giants still finding ways to win",
+      "Giants waive safety Jason Pinnock after he was hea",
+      "How active NFL players continue to redefine all-ti",
+      "How the 49ers' pass rush found its rhythm for nine",
+      "How the 49ers' pass rush founds its rhythm for nin",
+      "Kyle Juszczyk discusses events that led up to post",
+      "Mac Jones rallies the 49ers from 14 points down to",
+      "Mac Jones to make first 49ers start since last sea",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "New York Giants vs. Indianapolis Colts: Game Highl",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Sources: Giants waiving safety Jason Pinnock after",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "The 49ers get another tough test with backup QB Ma",
+      "The 49ers want to keep Mike Evans healthy",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Xavier Gipson's 67-yard punt return for TD helps G",
+      "Xavier Gipson's up-and-down NFL journey hits high "
+     ],
+     "kalshi_snap": "snap_20261206T0535Z.parquet"
+    }
+   },
+   "triggers": {
+    "a5495c3360b3bb13da76ba23a675c9ef": "line_move: pinnacle totals Under 46.5\u219247.5; line_move: pinnacle totals Over 46.5\u219247.5"
+   }
+  }
  }
 ]
