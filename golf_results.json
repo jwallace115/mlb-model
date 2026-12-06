@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:01:32.913837",
+  "generated_at": "2026-12-06T11:01:33.827210",
   "sport": "golf",
   "season_stats": {
     "make_cut": {
@@ -247,28 +247,10 @@
   "g14_signals": [],
   "g14_win_watchlist": [
     {
-      "player_name": "Young, Cameron",
-      "dg_win_prob": 7.0,
-      "adj_win_prob": 7.7,
-      "win_edge": 5.0
-    },
-    {
-      "player_name": "Burns, Sam",
-      "dg_win_prob": 5.2,
-      "adj_win_prob": 5.9,
-      "win_edge": 2.3
-    },
-    {
       "player_name": "Gotterup, Chris",
       "dg_win_prob": 5.2,
       "adj_win_prob": 5.7,
-      "win_edge": 5.5
-    },
-    {
-      "player_name": "Thomas, Justin",
-      "dg_win_prob": 5.0,
-      "adj_win_prob": 4.8,
-      "win_edge": 4.8
+      "win_edge": 5.7
     },
     {
       "player_name": "Kim, Tom",
@@ -280,7 +262,13 @@
       "player_name": "Gerard, Ryan",
       "dg_win_prob": 4.3,
       "adj_win_prob": 4.0,
-      "win_edge": 3.6
+      "win_edge": 4.0
+    },
+    {
+      "player_name": "Bridgeman, Jacob",
+      "dg_win_prob": 3.5,
+      "adj_win_prob": 2.9,
+      "win_edge": 2.8
     },
     {
       "player_name": "MacIntyre, Robert",
@@ -289,16 +277,22 @@
       "win_edge": 4.1
     },
     {
+      "player_name": "Matsuyama, Hideki",
+      "dg_win_prob": 3.3,
+      "adj_win_prob": 3.0,
+      "win_edge": 3.0
+    },
+    {
       "player_name": "Brennan, Michael",
       "dg_win_prob": 3.0,
       "adj_win_prob": 3.7,
-      "win_edge": 3.2
+      "win_edge": 3.6
     },
     {
       "player_name": "Bradley, Keegan",
       "dg_win_prob": 2.0,
       "adj_win_prob": 2.6,
-      "win_edge": 2.4
+      "win_edge": 2.6
     }
   ],
   "g14_field_type": "STRONG",
