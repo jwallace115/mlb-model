@@ -1,0 +1,54 @@
+packet built 2026-12-07T22:17Z | snap snap_20261207T220009Z.parquet | props pull none | kalshi snap_20261207T2205Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: anchor_prekick
+######## Dallas Cowboys @ Seattle Seahawks  kick 12-08T01:15Z
+  HR ML: Seahawks -275 / Cowboys +220 (no-vig home 0.701) | Pinnacle no-vig home 0.706
+  HR spread: Seahawks -6 -110 / Cowboys +6 -110 | Pinnacle Seahawks -6.5 (-102) | HR open -6.5 (20261201)
+  HR total: 51.5 O-110/U-110 | Pinnacle 51.5 O-102/U-110 | HR open 51.5
+  Kalshi ML [('Seattle wins', 0.69, 969757), ('Dallas wins', 0.3, 4457556)] | spread [('Seattle wins by over 6.5 points?', 0.48, 934697), ('Seattle wins by over 5.5 points?', 0.53, 75602)] | total [('Full Game: over 51.5 points scored?', 0.48, 346537), ('Full Game: over 52.5 points scored?', 0.46, 19974)]
+  -- Dallas Cowboys injuries (20261202T1230)
+     Ques S  P.J. Locke: questionable
+     Ques WR Jonathan Mingo: questionable
+     Ques G  Tyler Booker: questionable
+     Doub G  T.J. Bass: Bass (knee) could require surgery, Todd Archer of ESPN.com reports.
+     Inju LB Malachi Lawrence: The Cowboys designated Lawrence (ankle) for return from injured reserve Monday.
+     Ques TE Jake Ferguson: Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough, Calvin Watkins of The Dallas Morning News rep
+     Acti TE Luke Schoonmaker: Schoonmaker wasn't targeted in Thursday's loss to the Eagles.
+     Acti WR Camden Brown: Brown caught his lone target for 19 yards in Thursday's loss to the Eagles.
+     Acti WR KaVontae Turpin: Turpin caught a 31-yard touchdown on three targets in Thursday's loss to the Eagles.
+     Acti WR Ryan Flournoy: Flournoy wasn't targeted in Thursday's 39-38 loss to the Eagles.
+     Acti RB Jashaun Corbin: Corbin reverted to the Cowboys' practice squad Friday, per the NFL's transaction log.
+     Ques DT Quinnen Williams: Head coach Brian Schottenheimer said Friday that Williams has been diagnosed with a back strain and back spasms following Thursday's 39-38 loss to the
+     Acti TE Brevyn Spann-Ford: Spann-Ford caught his lone target for 15 yards during Dallas' loss to the Eagles on Thursday.
+     Acti WR George Pickens: Pickens caught five of nine targets for 67 yards in Thursday's 39-38 loss to the Eagles.
+     Acti WR CeeDee Lamb: Lamb caught seven of 11 targets for 134 yards in Thursday's 39-38 loss to the Eagles.
+     Acti RB Javonte Williams: Williams carried the ball 29 times for 101 yards and two touchdowns while catching all three of his targets for 22 yards and a third TD in Thursday's 
+     Acti QB Dak Prescott: Prescott completed 19 of 28 passes for 291 yards and two touchdowns with one interception in Thursday's 39-38 loss to the Eagles. He added 19 yards an
+     news 12-01T18:09 Seahawks decide to stick with QB Darnold next week vs. Cowboys
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T23:37 Cowboys waive pass rusher Von Miller, NFL's active sacks leader
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- Seattle Seahawks injuries (20261202T1230)
+     Acti WR Tory Horton: Horton played five offensive snaps and didn't show up in the box score otherwise during the Seahawks' 20-17 loss to the 49ers on Sunday.
+     Acti QB Jalen Milroe: Milroe will be QB No. 2 behind Sam Darnold with Drew Lock (elbow) being placed on injured reserve Tuesday, John Boyle of the Seahawks' official site r
+     Inju QB Drew Lock: The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports.
+     Ques DT Jarran Reed: questionable
+     Ques OT Abraham Lucas: questionable
+     Acti WR Cooper Kupp: Kupp caught four of five targets for 38 yards and one touchdown during Sunday's 20-17 loss at San Francisco.
+     Ques G  Quenton Nelson: Nelson (knee) could potentially play in Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.
+     Acti QB Sam Darnold: Head coach Mike Macdonald said Monday that Darnold remains the Seahawks' starting quarterback, Curtis Crabtree of Fox 13 Seattle reports.
+     Acti WR Rashid Shaheed: Shaheed failed to catch his lone target in Sunday's 20-17 loss to the 49ers. He added 96 yards on four kick returns and 45 yards on four punt returns 
+     Acti TE AJ Barner: Barner caught four of six targets for 16 yards in Sunday's 20-17 loss to the 49ers.
+     Acti RB Jadarian Price: Price rushed eight times for 27 yards and brought in his only target for seven yards in the Seahawks' 20-17 loss to the 49ers on Sunday.
+     Acti RB Zach Charbonnet: Charbonnet rushed 15 times for 58 yards and brought in all three targets for 12 yards in the Seahawks' 20-17 loss to the 49ers on Sunday.
+     Acti WR Jaxon Smith-Njigba: Smith-Njigba brought in seven of eight targets for 138 yards and a touchdown and threw incomplete on his one pass attempt in the Seahawks' 20-17 loss 
+     Ques LS Chris Stoll: Stoll (stinger) is questionable to return to Sunday's game against the 49ers.
+     Acti RB Emanuel Wilson: Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+     news 12-01T23:51 Seahawks put QB Drew Lock on IR due to lingering elbow injury
+     news 12-02T06:59 Chuba Hubbard steals the show in MNF as he continues phenomenal run for Carolina Panthers
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
