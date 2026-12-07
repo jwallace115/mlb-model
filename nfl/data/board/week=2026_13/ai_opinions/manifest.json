@@ -9078,5 +9078,158 @@
     "26bf8e165d2d273ed0772a355f07ab16": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261207T004703Z.parquet",
+  "sha256": "b92a9b189cd0c9bedef66690b3197c62a1b40693b75cb5f640bc0ff1d2ccb419",
+  "logged_utc": "2026-12-07T00:47:03.828767+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 17.0,
+  "first_kickoff_utc": "2026-12-07T01:20:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261207T003006Z.parquet",
+   "inputs_digest": "{\"26bf8e165d2d273ed0772a355f07ab16\": \"c7e8027aa51c5439\"}",
+   "components": {
+    "26bf8e165d2d273ed0772a355f07ab16": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Houston Texans",
+       0,
+       -130
+      ],
+      [
+       "Pittsburgh Steelers",
+       0,
+       110
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Houston Texans",
+       -2.5,
+       -110
+      ],
+      [
+       "Pittsburgh Steelers",
+       2.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       36.0,
+       -115
+      ],
+      [
+       "Under",
+       36.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Houston Texans",
+       0,
+       -122
+      ],
+      [
+       "Pittsburgh Steelers",
+       0,
+       111
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Houston Texans",
+       -2.5,
+       105
+      ],
+      [
+       "Pittsburgh Steelers",
+       2.5,
+       -116
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       36.5,
+       -102
+      ],
+      [
+       "Under",
+       36.5,
+       -110
+      ]
+     ],
+     "props_ts": "2026-11-30T14:48:14.168309+00:00",
+     "inj_Pittsburgh Steelers": "f5bde9486bf8354b",
+     "inj_Houston Texans": "a65cb1c3599fdf18",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "Aaron Rodgers has no suitors; sources detail QB's ",
+      "Are the Texans' playoff hopes still alive?",
+      "Baltimore Ravens vs. Houston Texans: Game Highligh",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Denver Broncos vs. Pittsburgh Steelers: Game Highl",
+      "Does Aaron Rodgers deserve credit for calling out ",
+      "Does Mike McCarthy still have players' backing in ",
+      "How active NFL players continue to redefine all-ti",
+      "How the Aaron Rodgers-Mike McCarthy reunion implod",
+      "Inspired Steelers move on from Rodgers' exit with ",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "Ka'imi Fairbairn drills 57-yard OT winner as the T",
+      "Mike McCarthy has no concern that he has 'lost the",
+      "Mike McCarthy says he's not worried about losing S",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Rex Ryan questions any team that would sign Aaron ",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Sources: Texans' Fisher inactive due to assault ac",
+      "Steelers DT Derrick Harmon headed back to IR with ",
+      "Steelers rally after tumultuous week to grab key B",
+      "Steelers' confidence in QB Mason Rudolph born from",
+      "Steelers, fueled by jabs over Aaron Rodgers drama,",
+      "T.J. Watt breaks down tumultuous week with Steeler",
+      "Texans 'optimistic' DE Anderson will play vs. Stee",
+      "Texans All-Pro DE Will Anderson ruled out after be",
+      "Texans OT Blake Fisher inactive due to assault acc",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Week-by-week tracker of Aaron Rodgers' final seaso",
+      "Why Stephen A.'s takeaway for Steelers is misery a"
+     ],
+     "kalshi_snap": "snap_20261207T0035Z.parquet"
+    }
+   },
+   "triggers": {
+    "26bf8e165d2d273ed0772a355f07ab16": "anchor_close"
+   }
+  }
  }
 ]
