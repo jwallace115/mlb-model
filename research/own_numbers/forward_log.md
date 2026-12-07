@@ -91,3 +91,13 @@ Games: 16  |  Confident: 6
 | TEN@JAX | away | +8.2 | -14.0 | -115.0 | -5.8 |
 | WAS@ARI | home | +1.4 | 7.0 | -110.0 | +8.4 |
 
+
+## Week 14 (2026) -- PRIMARY
+Run: 2026-12-07T17:18:26Z  |  Manifest SHA: da59272230201888...
+Games: 15  |  Confident: 2
+
+| Game | Side | Our # | HR Quote | HR Price | Gap |
+|------|------|--------|----------|----------|-----|
+| TEN@DET | away | +4.7 | -10.0 | -115.0 | -5.3 |
+| CHI@MIA | home | -7.9 | 17.5 | -115.0 | +9.6 |
+
