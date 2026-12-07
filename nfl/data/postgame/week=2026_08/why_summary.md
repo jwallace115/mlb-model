@@ -1,6 +1,6 @@
 # WHY Summary — Week 8
 
-Generated: 2026-12-06T12:40:15.663110+00:00
+Generated: 2026-12-07T12:36:32.440290+00:00
 
 
 ## Graded rows

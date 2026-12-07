@@ -1,6 +1,6 @@
 # WHY Summary — Week 6
 
-Generated: 2026-12-06T12:40:15.168364+00:00
+Generated: 2026-12-07T12:36:32.001742+00:00
 
 
 ## Graded rows
