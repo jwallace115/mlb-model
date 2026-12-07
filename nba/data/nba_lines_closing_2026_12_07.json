@@ -1,0 +1,72 @@
+[
+  {
+    "game_id": "c7bd9abc529347daa96b4268f0fa8c77",
+    "game_date": "2026-12-07",
+    "sport": "NBA",
+    "home_team": "Denver Nuggets",
+    "away_team": "Sacramento Kings",
+    "commence_time": "2026-12-07T02:11:00Z",
+    "snapshot_type": "closing",
+    "total_line": 216.5,
+    "over_price": -110,
+    "under_price": -114,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-07T03:00:06.185976+00:00"
+  },
+  {
+    "game_id": "940d19d7badf9ce2d7ed05d9a8554024",
+    "game_date": "2026-12-07",
+    "sport": "NBA",
+    "home_team": "Indiana Pacers",
+    "away_team": "Miami Heat",
+    "commence_time": "2026-12-08T00:10:00Z",
+    "snapshot_type": "closing",
+    "total_line": 236.5,
+    "over_price": -103,
+    "under_price": -111,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-07T03:00:06.185976+00:00"
+  },
+  {
+    "game_id": "59ebce97464775b69a51777d9647b2e8",
+    "game_date": "2026-12-07",
+    "sport": "NBA",
+    "home_team": "Toronto Raptors",
+    "away_team": "Charlotte Hornets",
+    "commence_time": "2026-12-08T00:40:00Z",
+    "snapshot_type": "closing",
+    "total_line": 210.0,
+    "over_price": -109,
+    "under_price": -105,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-07T03:00:06.185976+00:00"
+  },
+  {
+    "game_id": "47d21aa0e127c074ea66dd811163731b",
+    "game_date": "2026-12-07",
+    "sport": "NBA",
+    "home_team": "Chicago Bulls",
+    "away_team": "Brooklyn Nets",
+    "commence_time": "2026-12-08T01:10:00Z",
+    "snapshot_type": "closing",
+    "total_line": 232.0,
+    "over_price": -101,
+    "under_price": -114,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-07T03:00:06.185976+00:00"
+  },
+  {
+    "game_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+    "game_date": "2026-12-07",
+    "sport": "NBA",
+    "home_team": "New Orleans Pelicans",
+    "away_team": "Golden State Warriors",
+    "commence_time": "2026-12-08T01:10:00Z",
+    "snapshot_type": "closing",
+    "total_line": 229.0,
+    "over_price": -106,
+    "under_price": -108,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-07T03:00:06.185976+00:00"
+  }
+]
