@@ -1,0 +1,107 @@
+{
+  "game_id": "2026_13_GB_NO",
+  "week": 13,
+  "home": "NO",
+  "away": "GB",
+  "final_score": {
+    "home": 20,
+    "away": 33
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 183,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 33
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 183,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 33
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 69,
+      "dropbacks": 28,
+      "rush_attempts": 41,
+      "pass_rate": 0.4057971014492754,
+      "run_rate": 0.5942028985507246,
+      "pass_oe": -17.285425436328833
+    },
+    "away": {
+      "plays": 59,
+      "dropbacks": 33,
+      "rush_attempts": 26,
+      "pass_rate": 0.559322033898305,
+      "run_rate": 0.44067796610169496,
+      "pass_oe": 6.756651756974558
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 1,
+      "fumbles_lost": 2,
+      "total": 3
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 6,
+      "touchdowns": 2
+    }
+  },
+  "injuries": [
+    {
+      "player": "T.Smack",
+      "team": "NO",
+      "quarter": 1,
+      "play_id": 40,
+      "desc": "28-T.Smack kicks 58 yards from GB 35 to NO 7. 19-B.Brown to NO 34 for 27 yards (33-E.Williams). NO-19-B.Brown was injured during the play."
+    },
+    {
+      "player": "C.Watson",
+      "team": "GB",
+      "quarter": 1,
+      "play_id": 301,
+      "desc": "(11:31) (Shotgun) 10-J.Love pass short left to 9-C.Watson to GB 48 for 6 yards (7-J.Sanker). GB-75-S.Rhyan was injured during the play."
+    },
+    {
+      "player": "D.Vele",
+      "team": "NO",
+      "quarter": 2,
+      "play_id": 1655,
+      "desc": "(3:15) (Shotgun) 2-S.Rattler pass short left to 14-D.Vele pushed ob at GB 20 for 13 yards (2-B.Cisse; 7-J.Bullard). NO-43-C.Donaldson was injured during the play."
+    },
+    {
+      "player": "C.Watson",
+      "team": "GB",
+      "quarter": 3,
+      "play_id": 2901,
+      "desc": "(2:43) 10-J.Love pass incomplete short left to 9-C.Watson. GB-65-A.Banks was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
