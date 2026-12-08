@@ -9696,5 +9696,160 @@
     "0db4646c964ecdff19957373fe707546": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261208T003203Z.parquet",
+  "sha256": "1e1ef75d12def841076f162dd4f89c8b430f8e6c712858e2e3c033d3588460b2",
+  "logged_utc": "2026-12-08T00:32:03.628304+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 2,
+  "oldest_source_age_min": 1.9,
+  "first_kickoff_utc": "2026-12-08T01:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261208T003007Z.parquet",
+   "inputs_digest": "{\"0db4646c964ecdff19957373fe707546\": \"f7c6233d88a654d9\"}",
+   "components": {
+    "0db4646c964ecdff19957373fe707546": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Dallas Cowboys",
+       0,
+       210
+      ],
+      [
+       "Seattle Seahawks",
+       0,
+       -260
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Dallas Cowboys",
+       6.0,
+       -110
+      ],
+      [
+       "Seattle Seahawks",
+       -6.0,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       51.0,
+       -110
+      ],
+      [
+       "Under",
+       51.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Dallas Cowboys",
+       0,
+       232
+      ],
+      [
+       "Seattle Seahawks",
+       0,
+       -267
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Dallas Cowboys",
+       6.0,
+       -103
+      ],
+      [
+       "Seattle Seahawks",
+       -6.0,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       102
+      ],
+      [
+       "Under",
+       51.5,
+       -115
+      ]
+     ],
+     "inj_Seattle Seahawks": "18acf087de6a4c77",
+     "inj_Dallas Cowboys": "d7ec5548e79b4039",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "49ers erase 14-point deficit for thrilling win ove",
+      "Anxiety, anger and the human side of a coach on th",
+      "Brian Schottenheimer says Jerry Jones shares 'in o",
+      "Chuba Hubbard steals the show in MNF as he continu",
+      "Could the Seahawks really bench Sam Darnold?",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Cowboys waive pass rusher Von Miller, NFL's active",
+      "Cowboys' struggles continue despite Dak playing we",
+      "Dak Prescott's red-hot November goes to waste for ",
+      "Early bets for Week 13: Vikings stay in NFC North ",
+      "Fed up with 'unnecessary talk,' Juszczyk, 49ers co",
+      "Hawkins: The season is over for the Dallas Cowboys",
+      "How active NFL players continue to redefine all-ti",
+      "Is it time to move on from Sam Darnold?",
+      "Jaxon Smith-Njigba's pace to break NFL receiving r",
+      "Kyle Juszczyk discusses events that led up to post",
+      "Mac Jones rallies the 49ers from 14 points down to",
+      "Macdonald noncommittal on Sam Darnold remaining Se",
+      "Michael Irvin's Cowboys' loyalty has him seeking h",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Players or coaches: Who's to blame for Cowboys' D?",
+      "Sam Darnold 'ready to roll' vs. 49ers as Seahawks ",
+      "Sam Darnold returns to lineup",
+      "Seahawks decide to stick with QB Darnold next week",
+      "Seahawks put QB Drew Lock on IR due to lingering e",
+      "Seahawks' Macdonald not ready to make call on QB b",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Stephen A. and Orlovsky get heated during Sam Darn",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "The 49ers get another tough test with backup QB Ma",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Why Stephen A. has no faith in Brian Schottenheime"
+     ],
+     "kalshi_snap": "snap_20261208T0005Z.parquet"
+    }
+   },
+   "triggers": {
+    "0db4646c964ecdff19957373fe707546": "anchor_close"
+   }
+  }
  }
 ]
