@@ -1,12 +1,12 @@
 # WHY Summary — Week 13
 
-Generated: 2026-12-07T12:36:33.274153+00:00
+Generated: 2026-12-08T12:33:47.043826+00:00
 
 
 ## Graded rows
 
-- ai_nfl / moneyline / L: 17
-- ai_nfl / moneyline / W: 18
+- ai_nfl / moneyline / L: 18
+- ai_nfl / moneyline / W: 19
 - ai_nfl / prop:pass_td / W: 2
 - ai_nfl / prop:pass_yds / L: 7
 - ai_nfl / prop:pass_yds / W: 6
@@ -14,15 +14,15 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 - ai_nfl / prop:rec_yds / W: 2
 - ai_nfl / prop:rush_yds / L: 3
 - ai_nfl / prop:rush_yds / W: 1
-- ai_nfl / spread / L: 35
+- ai_nfl / spread / L: 37
 - ai_nfl / spread / W: 28
-- ai_nfl / total / L: 32
-- ai_nfl / total / W: 36
+- ai_nfl / total / L: 33
+- ai_nfl / total / W: 40
 
 ## why_code_auto (losses)
 
-- TURNOVERS: 31
-- NOISE: 27
+- TURNOVERS: 34
+- NOISE: 28
 - GARBAGE: 19
 - SCRIPT: 9
 - NON_OFFENSIVE_TD: 5
@@ -31,8 +31,8 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 
 ## why_code_auto (wins)
 
-- NOISE: 46
-- TURNOVERS: 23
+- NOISE: 47
+- TURNOVERS: 27
 - GARBAGE: 8
 - SCRIPT: 6
 - NON_OFFENSIVE_TD: 5
@@ -42,11 +42,11 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 
 ## Thesis verdicts
 
-- thesis_source=freeze: 189 rows
+- thesis_source=freeze: 198 rows
 
 ## Freeze-join accounting
 
-- Freeze-sourced thesis: 189
+- Freeze-sourced thesis: 198
 - Tag-map thesis: 0
 - No thesis: 0
 
@@ -56,11 +56,12 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 ## FLAGGED FOR THE TUESDAY READ
 
 
-### Top 20 picks (140 rows)
+### Top 20 picks (149 rows)
 
 - d5f3f5f171f3ef9a: total None → W
 - 945ed04d8208d96e: moneyline None → L
 - ceaa59f7305de03c: prop:rec Kyren Williams → W
+- ff200d2da384b9cd: moneyline None → L
 - f29fd784dd87d87d: total None → L
 - 0e0bd67a764e4731: spread None → W
 - 64474dbc0526296d: total None → W
@@ -124,6 +125,9 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 - 13345c3402e035d9: moneyline None → L
 - fcc365f93b1725d1: spread None → L
 - 2555905b26f98739: total None → W
+- 45784857a9b6964f: moneyline None → W
+- 5a7b93324be17092: spread None → L
+- fee89e9a60722ace: total None → L
 - 0670c2fda61c77d1: spread None → L
 - 685d8947265b41be: total None → W
 - 33d3c7be52187553: total None → W
@@ -140,6 +144,7 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 - 987c5b8628dd4c0e: spread None → L
 - 38f7c05054e3bee4: spread None → L
 - 5894ebee956d4148: total None → L
+- 9621176a2203beec: spread None → L
 - 0ea2b7b496878acb: spread None → W
 - 1bbe3f9e4e1b2988: total None → L
 - a3b3fd1679772b52: total None → W
@@ -147,6 +152,7 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 - 36ed727e85050e61: spread None → L
 - dcec327254490b24: spread None → W
 - bbd82f2afa76b8ca: spread None → L
+- f2622fb190ff4cc1: total None → W
 - 4bb63053e7341173: spread None → L
 - 9b6194e7c1308d0a: total None → W
 - 35a57e02c3faa483: total None → L
@@ -198,6 +204,9 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 - ea4e3aa88713862b: spread None → W
 - a524c07b3a70867d: total None → L
 - 08d267298f445285: spread None → W
+- e3d3789553e3ad74: total None → W
+- 07162415a214e73a: total None → W
+- 5f12b4302783964f: total None → W
 
 ### 10 largest-|ln(A/L)| losses (10 rows)
 
@@ -216,4 +225,4 @@ Generated: 2026-12-07T12:36:33.274153+00:00
 
 - ceaa59f7305de03c: ROLE_SHIFT prop:rec Kyren Williams
 
-Total flagged: 151
+Total flagged: 160
