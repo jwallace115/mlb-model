@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_13_DAL_SEA",
+  "week": 13,
+  "home": "SEA",
+  "away": "DAL",
+  "final_score": {
+    "home": 36,
+    "away": 10
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 157,
+      "plays_leading_14": 157,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 36,
+        "away": 10
+      },
+      "garbage_time_plays": 33
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 157,
+      "plays_trailing_14": 157,
+      "halftime_score": {
+        "home": 36,
+        "away": 10
+      },
+      "garbage_time_plays": 33
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 56,
+      "dropbacks": 15,
+      "rush_attempts": 41,
+      "pass_rate": 0.26785714285714285,
+      "run_rate": 0.7321428571428572,
+      "pass_oe": -18.815449554295768
+    },
+    "away": {
+      "plays": 56,
+      "dropbacks": 29,
+      "rush_attempts": 27,
+      "pass_rate": 0.5178571428571429,
+      "run_rate": 0.4821428571428571,
+      "pass_oe": -8.33279046096972
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 1,
+      "total": 3
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 6,
+      "touchdowns": 4
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 0
+    }
+  },
+  "injuries": [
+    {
+      "player": "Z.Charbonnet",
+      "team": "SEA",
+      "quarter": 2,
+      "play_id": 1241,
+      "desc": "(12:15) 26-Z.Charbonnet right end to DAL 24 for 3 yards (50-S.James). DAL-7-R.Gary was injured during the play."
+    },
+    {
+      "player": "Z.Charbonnet",
+      "team": "SEA",
+      "quarter": 2,
+      "play_id": 1263,
+      "desc": "(11:30) (Shotgun) 14-S.Darnold pass short left to 26-Z.Charbonnet pushed ob at DAL 4 for 20 yards (24-M.Hooker). DAL-34-J.Thompson was injured during the play."
+    },
+    {
+      "player": "O.Oluwatimi",
+      "team": "SEA",
+      "quarter": 2,
+      "play_id": 1705,
+      "desc": "(4:29) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to DAL 1 for no gain (7-R.Gary). DAL-91-O.Ogbonnia was injured during the play. PENAL"
+    }
+  ],
+  "ftn": "not covered"
+}
