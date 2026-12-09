@@ -1,0 +1,44 @@
+[
+  {
+    "game_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "game_date": "2026-12-09",
+    "sport": "NHL",
+    "home_team": "New Jersey Devils",
+    "away_team": "Detroit Red Wings",
+    "commence_time": "2026-12-10T00:10:00Z",
+    "snapshot_type": "afternoon",
+    "total_line": 6.0,
+    "over_price": 100,
+    "under_price": -112,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-09T18:00:06.823945+00:00"
+  },
+  {
+    "game_id": "7d0518c089c23ed9ebc53e6595221fd4",
+    "game_date": "2026-12-09",
+    "sport": "NHL",
+    "home_team": "Dallas Stars",
+    "away_team": "Toronto Maple Leafs",
+    "commence_time": "2026-12-10T00:40:00Z",
+    "snapshot_type": "afternoon",
+    "total_line": 6.0,
+    "over_price": -106,
+    "under_price": -106,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-09T18:00:06.823945+00:00"
+  },
+  {
+    "game_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "game_date": "2026-12-09",
+    "sport": "NHL",
+    "home_team": "Los Angeles Kings",
+    "away_team": "San Jose Sharks",
+    "commence_time": "2026-12-10T02:40:00Z",
+    "snapshot_type": "afternoon",
+    "total_line": 6.5,
+    "over_price": -101,
+    "under_price": -111,
+    "book": "pinnacle",
+    "capture_timestamp": "2026-12-09T18:00:06.823945+00:00"
+  }
+]
