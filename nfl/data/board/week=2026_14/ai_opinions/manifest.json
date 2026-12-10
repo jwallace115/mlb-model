@@ -457,5 +457,26 @@
     "01548e41e7ba5318bb25c9bc2a32f73d": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261210T220816Z.parquet",
+  "sha256": "9b4bb3020a4f4dd210c284d47005f3933d7891887268a5815aaa2766229da298",
+  "logged_utc": "2026-12-10T22:08:16.234199+00:00",
+  "rows": 45,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "reader_v3b",
+  "pilot": false,
+  "window": "mid",
+  "games": 15,
+  "no_view_share": 0.111,
+  "revised_rows": 0,
+  "oldest_source_age_min": 8.0,
+  "first_kickoff_utc": "2026-12-11T01:15:00Z",
+  "reader_sha256": "a413d38af2157fcb8a04c1d71cbc17a791cdadaa375e6ec3da56b1e616ba6bfd",
+  "inputs": {
+   "props": "data_2026_12.parquet",
+   "lines": "snap_20261210T220014Z.parquet"
+  }
  }
 ]
