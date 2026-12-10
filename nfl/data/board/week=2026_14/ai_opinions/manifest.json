@@ -478,5 +478,151 @@
    "props": "data_2026_12.parquet",
    "lines": "snap_20261210T220014Z.parquet"
   }
+ },
+ {
+  "file": "ai_opinions_20261210T221705Z.parquet",
+  "sha256": "8428691d20fbb877eba5cb70d1f16859bec5863ce33005af038f2b9ce396640e",
+  "logged_utc": "2026-12-10T22:17:05.218922+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 16.8,
+  "first_kickoff_utc": "2026-12-11T01:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261210T220014Z.parquet",
+   "inputs_digest": "{\"01548e41e7ba5318bb25c9bc2a32f73d\": \"8159505a6d59c9d5\"}",
+   "components": {
+    "01548e41e7ba5318bb25c9bc2a32f73d": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Minnesota Vikings",
+       0,
+       -230
+      ],
+      [
+       "New England Patriots",
+       0,
+       190
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Minnesota Vikings",
+       -4.5,
+       -110
+      ],
+      [
+       "New England Patriots",
+       4.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       39.5,
+       -115
+      ],
+      [
+       "Under",
+       39.5,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Minnesota Vikings",
+       0,
+       -222
+      ],
+      [
+       "New England Patriots",
+       0,
+       196
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Minnesota Vikings",
+       -4.5,
+       -107
+      ],
+      [
+       "New England Patriots",
+       4.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.5,
+       -107
+      ],
+      [
+       "Under",
+       39.5,
+       -105
+      ]
+     ],
+     "inj_New England Patriots": "7eb66d57c62174d9",
+     "inj_Minnesota Vikings": "b9fe32be17389e6b",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "A sweet reunion: Falcons gift Kirk Cousins his fav",
+      "Atlanta Falcons vs. Minnesota Vikings: Game Highli",
+      "Can Vikes' offense carry the defense?",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "Early bets for Week 13: Vikings stay in NFC North ",
+      "Falcons' equipment staff gift Kirk Cousins pound c",
+      "Falcons' equipment staff gifts Kirk Cousins pound ",
+      "How active NFL players continue to redefine all-ti",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "Kyler Murray moves to QB2",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New England Patriots vs. Los Angeles Chargers: Gam",
+      "Patriots OC Josh McDaniels has done it before: Can",
+      "Patriots star WR A.J. Brown placed on IR in latest",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Ranking the top 10 individual offensive performanc",
+      "Rhamondre Stevenson (4 TDs) helps Patriots end ski",
+      "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shi",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Three top storylines from Patriots' win over Charg",
+      "Vikings rattle Penix with 3 late turnovers in 28-1",
+      "Vikings waive WR Jauan Jennings, claim WR Cody Whi",
+      "Vikings' Kirk Cousins: Didn't play well enough vs.",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261210T2205Z.parquet"
+    }
+   },
+   "triggers": {
+    "01548e41e7ba5318bb25c9bc2a32f73d": "anchor_prekick"
+   }
+  }
  }
 ]

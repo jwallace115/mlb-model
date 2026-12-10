@@ -1,32 +1,12 @@
 [
  {
   "sport": "nfl",
-  "window": "mid",
-  "started_utc": "2026-12-03T22:08:35.045876+00:00",
-  "finished_utc": "2026-12-03T22:08:35.045876+00:00",
-  "result": "STOP",
-  "step": "reader_v3",
-  "message": "exit -9",
-  "freeze_file": null
- },
- {
-  "sport": "nfl",
   "window": "late",
   "started_utc": "2026-12-05T22:18:40.870583+00:00",
   "finished_utc": "2026-12-05T22:18:40.870583+00:00",
   "result": "COMPLETE",
   "step": "done",
   "message": "",
-  "freeze_file": null
- },
- {
-  "sport": "nfl",
-  "window": "prekick",
-  "started_utc": "2026-12-07T22:25:07.236839+00:00",
-  "finished_utc": "2026-12-07T22:25:07.236839+00:00",
-  "result": "STOP",
-  "step": "reader_v3",
-  "message": "exit -9",
   "freeze_file": null
  },
  {
@@ -40,23 +20,43 @@
   "freeze_file": null
  },
  {
-  "sport": "nfl",
+  "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-10T21:47:03.756806+00:00",
-  "finished_utc": "2026-12-10T21:47:03.756806+00:00",
+  "started_utc": "2026-12-10T22:19:06.406335+00:00",
+  "finished_utc": "2026-12-10T22:19:06.406335+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
   "freeze_file": null
  },
  {
-  "sport": "ncaaf",
-  "window": "event",
-  "started_utc": "2026-12-10T21:49:03.998706+00:00",
-  "finished_utc": "2026-12-10T21:49:03.998706+00:00",
-  "result": "no_triggers",
-  "step": "window_watch",
+  "sport": "nfl",
+  "window": "mid",
+  "started_utc": "2026-12-10T22:19:14.911760+00:00",
+  "finished_utc": "2026-12-10T22:19:14.911760+00:00",
+  "result": "COMPLETE",
+  "step": "done",
   "message": "",
+  "freeze_file": null
+ },
+ {
+  "sport": "nfl",
+  "window": "event",
+  "started_utc": "2026-12-10T22:22:00.956281+00:00",
+  "finished_utc": "2026-12-10T22:22:00.956281+00:00",
+  "result": "COMPLETE",
+  "step": "window_watch",
+  "message": "['anchor_prekick']",
+  "freeze_file": "ai_opinions_20261210T221705Z.parquet"
+ },
+ {
+  "sport": "nfl",
+  "window": "prekick",
+  "started_utc": "2026-12-10T22:24:12.291528+00:00",
+  "finished_utc": "2026-12-10T22:24:12.291528+00:00",
+  "result": "STOP",
+  "step": "reader_v3",
+  "message": "exit -9",
   "freeze_file": null
  }
 ]
