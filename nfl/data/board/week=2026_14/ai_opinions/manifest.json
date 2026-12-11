@@ -1858,5 +1858,155 @@
     "45203f985f8d1567ad19b0617dd267f8": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261211T210204Z.parquet",
+  "sha256": "b1e66f46ab09bb557e8cc178049e929b3ec9c4c06873a559a309918d025af2ca",
+  "logged_utc": "2026-12-11T21:02:04.771012+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 1.9,
+  "first_kickoff_utc": "2026-12-13T18:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261211T210009Z.parquet",
+   "inputs_digest": "{\"bec99e2f2b4c80e345731d69ee38d831\": \"55f5ea42e4292318\"}",
+   "components": {
+    "bec99e2f2b4c80e345731d69ee38d831": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Baltimore Ravens",
+       0,
+       -135
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       115
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Baltimore Ravens",
+       -2.5,
+       -110
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       2.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       43.0,
+       -110
+      ],
+      [
+       "Under",
+       43.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Baltimore Ravens",
+       0,
+       -135
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       0,
+       120
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Baltimore Ravens",
+       -2.5,
+       -105
+      ],
+      [
+       "Tampa Bay Buccaneers",
+       2.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.5,
+       -105
+      ],
+      [
+       "Under",
+       43.5,
+       -111
+      ]
+     ],
+     "inj_Baltimore Ravens": "eeecea9d17abaf5b",
+     "inj_Tampa Bay Buccaneers": "df9c41a0db6aa0a4",
+     "news": [
+      "'My Wish': Thatcher Severin joins the Bucs for a d",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Anxiety, anger and the human side of a coach on th",
+      "Baltimore Ravens vs. Houston Texans: Game Highligh",
+      "Bryce Young brags on Chuba Hubbard after wild perf",
+      "Buccaneers lose again, but Mayfield's struggles 'n",
+      "Chuba Hubbard runs for 198 yards and 3 touchdowns,",
+      "Chuba Hubbard rushes for 3 scores as Panthers take",
+      "Chuba Hubbard rushes for three scores as Panthers ",
+      "Chuba Hubbard steals the show in MNF as he continu",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Domonique Foxworth pays tribute to former teammate",
+      "Fantasy football buzz: How Shough injury affects O",
+      "Fantasy football buzz: Hubbard, Coker shine as Car",
+      "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
+      "Haloti Ngata dies at 42",
+      "How active NFL players continue to redefine all-ti",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "Ka'imi Fairbairn drills 57-yard OT winner as the T",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "Ngata suffered medical emergency at home before hi",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Panthers, Chuba Hubbard run over Bucs in NFC South",
+      "Panthers-Buccaneers betting: Give edge to Tampa Ba",
+      "Ravens GM Eric DeCosta: 'I have a lot of faith' in",
+      "Ravens set single-season record in loss",
+      "Ravens' Marlon Humphrey to return to lineup; role ",
+      "Stephen A.: Todd Bowles is going to lose his job w",
+      "The opposite of clutch: Ravens' blown double-digit",
+      "Todd Bowles backs Baker Mayfield as QB1, Zac Robin",
+      "Vega Ioane has been ruled out for Sunday's game",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261211T2105Z.parquet"
+    }
+   },
+   "triggers": {
+    "bec99e2f2b4c80e345731d69ee38d831": "line_move: pinnacle spreads Baltimore Ravens -1.0\u2192-2.5; line_move: pinnacle spreads Tampa Bay Buccaneers 1.0\u21922.5"
+   }
+  }
  }
 ]
