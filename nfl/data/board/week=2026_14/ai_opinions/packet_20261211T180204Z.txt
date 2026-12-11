@@ -1,0 +1,481 @@
+packet built 2026-12-11T18:02Z | snap snap_20261211T180009Z.parquet | props pull none | kalshi snap_20261211T1735Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: anchor_morning
+######## Atlanta Falcons @ Cleveland Browns  kick 12-13T18:00Z
+  HR ML: Browns -175 / Falcons +150 (no-vig home 0.614) | Pinnacle no-vig home 0.604
+  HR spread: Browns -3 -120 / Falcons +3 +100 | Pinnacle Browns -3.5 (+108) | HR open -5.0 (20261208)
+  HR total: 35.5 O-110/U-110 | Pinnacle 36.5 O+103/U-120 | HR open 36.5
+  Kalshi ML [('Cleveland wins', 0.61, 161274), ('Atlanta wins', 0.39, 194341)] | spread [('Cleveland wins by over 2.5 points?', 0.56, 150959), ('Cleveland wins by over 3.5 points?', 0.47, 566159)] | total [('Full Game: over 35.5 points scored?', 0.52, 4003), ('Full Game: over 36.5 points scored?', 0.48, 6327)]
+  -- Atlanta Falcons injuries (20261202T1230)
+     Acti RB Khalil Herbert: Herbert didn't log a touch or target Sunday in a loss to the Vikings.
+     Ques WR Jahan Dotson: questionable
+     Ques S  DeMarcco Hellams: questionable
+     Ques G  Matthew Bergeron: questionable
+     Ques CB Billy Bowman Jr.: questionable
+     Ques WR Zachariah Branch: questionable
+     Acti WR Olamide Zaccheaus: Zaccheaus failed to catch his lone target in Sunday's 28-14 loss to the Vikings.
+     Acti TE Charlie Woerner: Woerner caught both of his targets for 10 yards and rushed once for 11 yards in the Falcons' 28-14 loss to the Vikings on Sunday.
+     Inju S  Delarrin Turner-Yell: The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports.
+     Acti RB Jam Miller: Miller reverted to the Falcons' practice squad Monday, per the NFL's transaction log.
+     Acti QB Michael Penix Jr.: Head coach Kevin Stefanski said Monday that Penix remains the Falcons' starting quarterback for a Week 13 matchup with the Lions and for the rest of t
+     Acti QB Jack Strand: 
+     Acti TE Kyle Pitts Sr.: Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday.
+     Acti WR Drake London: London secured six of 10 targets for 108 yards in the Falcons' 28-14 loss to the Vikings on Sunday.
+     Acti RB Bijan Robinson: Robinson rushed 27 times for 151 yards and a touchdown and brought in both targets for 32 yards in the Falcons' 28-14 loss to the Vikings on Sunday.
+     Ques CB Mike Ford Jr.: Ford (ribs/ankle) is questionable to return to Sunday's game against the Vikings, William McFadden of the Falcons' official site reports.
+     Acti TE Austin Hooper: Hooper recorded an eight-yard reception on his lone target in Sunday's 35-13 loss to the Chiefs.
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:24 Barry Sanders a fan of Jahmyr Gibbs, Bijan Robinson
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- Cleveland Browns injuries (20261202T1230)
+     Inju QB Deshaun Watson: The Browns placed Watson (knee) on injured reserve Tuesday.
+     Acti WR Dillon Bell: The Browns signed Bell off the Vikings' practice squad Tuesday.
+     Ques DE Derek Barnett: questionable
+     Ques WR Denzel Boston: questionable
+     Acti WR Tylan Wallace: Wallace caught three of his six targets for 42 yards in the Browns' 16-13 loss to the Raiders on Sunday.
+     Acti RB Raheim Sanders: Sanders didn't record any offensive stats during Cleveland's loss to the Raiders on Sunday.
+     Acti RB Dylan Sampson: Sampson rushed three times for 11 yards while catching three of five targets for 20 yards during Sunday night's 16-13 loss to the Raiders.
+     Acti QB Dillon Gabriel: Following Deshaun Watson's season-ending knee injury in Sunday night's loss to the Raiders, Gabriel will be elevated to QB2 duties behind Shedeur Sand
+     Acti QB Shedeur Sanders: Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending
+     Acti QB Taylen Green: 
+     Ques WR Malachi Corley: Corley sustained a thigh injury in Sunday's 16-13 loss to the Raiders.
+     Acti WR KC Concepcion: Concepcion caught five of eight targets for 62 yards in Sunday's 16-13 loss to the Raiders.
+     Acti WR Jerry Jeudy: Jeudy caught five of eight targets for 70 yards and a touchdown in Sunday's 16-13 loss to the Raiders.
+     Acti TE Harold Fannin Jr.: Fannin caught six of seven targets for 52 yards and rushed once for minus-3 yards in Sunday's 16-13 loss to the Raiders.
+     Acti RB Quinshon Judkins: Judkins rushed 12 times for 42 yards and caught both of his targets for 24 yards in Sunday's 16-13 loss to the Raiders.
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T18:23 What's next for the Browns after Watson's injury?
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Tampa Bay Buccaneers @ Baltimore Ravens  kick 12-13T18:00Z
+  HR ML: Ravens -135 / Buccaneers +115 (no-vig home 0.553) | Pinnacle no-vig home 0.566
+  HR spread: Ravens -2.5 -110 / Buccaneers +2.5 -110 | Pinnacle Ravens -1.0 (-130) | HR open -2.0 (20261208)
+  HR total: 43 O-110/U-110 | Pinnacle 43.5 O-105/U-111 | HR open 43.0
+  Kalshi ML [('Tampa Bay wins', 0.43, 44863), ('Baltimore wins', 0.56, 30403)] | spread [('Baltimore wins by over 2.5 points?', 0.51, 16127), ('Baltimore wins by over 3.5 points?', 0.41, 660)] | total [('Full Game: over 43.5 points scored?', 0.48, 152927), ('Full Game: over 42.5 points scored?', 0.54, 0)]
+  -- Tampa Bay Buccaneers injuries (20261202T1230)
+     Acti TE Bauer Sharp: Sharp caught three of four targets for 36 yards Monday in a Week 12 loss to the Panthers.
+     Acti WR Tez Johnson: Johnson caught one of three targets for 23 yards in Monday's loss to Carolina. He added 17 yards on two punt returns.
+     Acti RB Sean Tucker: Tucker caught his lone target for nine yards and returned seven kickoffs for 174 yards during the Buccaneers' 38-20 loss to the Panthers on Monday.
+     Acti WR Ted Hurst III: Hurst recorded three receptions for 46 yards on six targets in Monday's 38-20 loss to the Panthers.
+     Ques S  Antoine Winfield Jr.: questionable
+     Acti TE Cade Otton: Otton brought in five of eight targets for 60 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.
+     Acti WR Chris Godwin Jr.: Godwin brought in five of eight targets for 39 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night.
+     Acti WR Emeka Egbuka: Egbuka brought in seven of nine targets for 74 yards and a touchdown in the Buccaneers' 38-20 loss to the Panthers on Monday night.
+     Acti QB Baker Mayfield: Mayfield completed 31 of 46 passes for 323 yards with one touchdown and two interceptions while adding two rushes for 20 yards in the Buccaneers' 38-2
+     Acti RB Bucky Irving: Irving rushed 15 times for 144 yards and two touchdowns and brought in both targets for 13 yards in the Buccaneers' 38-20 loss to the Panthers on Mond
+     Ques RB Kenny Gainwell: Gainwell is dealing with a shoulder injury and is questionable to return to Monday's matchup against Carolina.
+     Ques LB SirVocea Dennis: Dennis (back) is inactive for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.
+     Acti QB Easton Stick: Stick (coach's decision) is inactive but will serve as the emergency third quarterback Monday night against the Panthers.
+     Inju WR Jalen McMillan: McMillan (knee/calf) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Panthers.
+     Inju CB Josh Hayes: The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.
+     Inju CB Benjamin Morrison: The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T23:06 Fantasy football buzz: How Shough injury affects Olave, Tyson and others
+     news 12-02T06:59 Chuba Hubbard steals the show in MNF as he continues phenomenal run for Carolina Panthers
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- Baltimore Ravens injuries (20261202T1230)
+     Out  DT Nnamdi Madubuike: out
+     Out  G  Olaivavega Ioane: out
+     Out  S  Jaylinn Hawkins: out
+     Acti TE Josh Cuevas: Cuevas didn't garner any targets during Baltimore's overtime loss to the Texans on Sunday.
+     Acti WR Ja'Kobi Lane: Lane wasn't targeted during Baltimore's overtime loss to the Texans on Sunday.
+     Acti WR Devontez Walker: Walker hauled in his lone target for 57 yards and returned five kickoffs for 119 yards during Baltimore's overtime loss to the Texans on Sunday.
+     Acti WR Rashod Bateman: Bateman did not catch his only target during Sunday's 26-23 loss at Houston.
+     Acti TE Matt Hibner: Hibner caught two of three targets for 37 yards during Sunday's 26-23 overtime loss to the Texans.
+     Inju PK Tyler Loop: Head coach Jesse Minter told reporters Monday that the Ravens will make a decision after the Week 13 bye on whether to activate Loop (groin) from inju
+     Inju QB Lamar Jackson: GM Eric DeCosta said Monday that Jackson is in the "early stages" of his rehab process following right thumb surgery, and that the Ravens will evaluat
+     Acti RB Adam Randall: 
+     Acti TE Mark Andrews: Andrews caught two of three targets for 20 yards in Sunday's 26-23 overtime loss to the Texans.
+     Acti RB Justice Hill: Hill carried the ball eight times for 41 yards and a touchdown and caught two of three targets for 24 yards in Sunday's 26-23 overtime loss to the Tex
+     Acti QB Jacoby Brissett: Brissett completed 13 of 27 passes for 251 yards and one touchdown in Sunday's 26-23 overtime loss to the Texans. He added four yards on four carries.
+     Acti WR Zay Flowers: Flowers caught five of seven targets for 110 yards and a touchdown in Sunday's 26-23 overtime loss to Houston.
+     Acti RB Derrick Henry: Henry carried the ball 20 times for 83 yards and caught one of three targets for three yards in Sunday's 26-23 overtime loss to the Texans.
+     Acti WR Elijah Sarratt: Sarratt (coach's decision) is inactive for Sunday's game against the Texans.
+     news 12-01T14:10 Domonique Foxworth pays tribute to former teammate Haloti Ngata
+     news 12-01T14:15 The opposite of clutch: Ravens' blown double-digit leads reach historic levels
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:57 Ngata suffered medical emergency at home before his death
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## New Orleans Saints @ Carolina Panthers  kick 12-13T18:00Z
+  HR ML: Panthers -250 / Saints +200 (no-vig home 0.682) | Pinnacle no-vig home 0.691
+  HR spread: Panthers -6 -110 / Saints +6 -110 | Pinnacle Panthers -5.5 (-108) | HR open -5.5 (20261208)
+  HR total: 45.5 O-110/U-110 | Pinnacle 45.5 O-106/U-110 | HR open 45.0
+  Kalshi ML [('New Orleans wins', 0.3, 25950), ('Carolina wins', 0.7, 20883)] | spread [('Carolina wins by over 6.5 points?', 0.46, 32537), ('Carolina wins by over 5.5 points?', 0.51, 9402)] | total [('Full Game: over 45.5 points scored?', 0.49, 20327), ('Full Game: over 46.5 points scored?', 0.46, 447)]
+  -- New Orleans Saints injuries (20261202T1230)
+     Acti WR Bryce Lance: Lance didn't log a target or touch Sunday in a loss to Cincinnati.
+     Out  QB Tyler Shough: Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Ada
+     Acti QB Spencer Rattler: Rattler is in line to serve as the Saints' starting quarterback in Sunday's game against the Packers with Tyler Shough (shoulder) considered out indef
+     Ques OT Asim Richards: questionable
+     Ques TE Juwan Johnson: questionable
+     Ques OT Taliese Fuaga: questionable
+     Acti TE Noah Fant: Fant caught one of four targets for nine yards during the Saints' 19-9 loss to the Bengals on Sunday.
+     Acti WR Devaughn Vele: Vele caught three of eight targets for 27 yards and a touchdown during the Saints' 19-9 loss to the Bengals on Sunday.
+     Acti RB Audric Estime: Estime carried six times for 21 yards and didn't draw a target while playing 29 of 71 snaps on offense in Sunday's 19-9 loss to the Bengals.
+     Acti RB Alvin Kamara: Kamara caught one pass for 13 yards on two targets in Sunday's 19-9 loss to the Bengals.
+     Acti WR Jordyn Tyson: Tyson caught three of seven targets for 38 yards in Sunday's 19-9 loss to the Bengals.
+     Acti RB Travis Etienne Jr.: Etienne carried the ball 15 times for 47 yards and caught all five of his targets for 22 yards in Sunday's 19-9 loss to the Bengals.
+     Acti WR Chris Olave: Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Bengals.
+     Ques CB Quincy Riley: Riley (back) has been ruled out for the remainder of Sunday's game against the Bengals, Matthew Paras of The New Orleans Times-Picayune reports.
+     Acti RB CJ Donaldson: Donaldson (coach's decision) is inactive for Sunday's game against the Bengals.
+     Acti QB Zach Wilson: Wilson (coach's decision) is inactive but will operate as the Saints' emergency third quarterback against the Bengals on Sunday.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T23:54 Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder
+     news 12-01T23:54 With Tyler Shough out, pressure mounts for coach Kellen Moore, Saints
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- Carolina Panthers injuries (20261202T1230)
+     Acti WR John Metchie III: Metchie caught his only target for five yards Monday in a 38-20 win over the Buccaneers.
+     Acti TE Tommy Tremble: Tremble caught one of two targets for five yards against Tampa Bay in Monday's 38-20 win.
+     Acti TE Mitchell Evans: Evans caught three of four targets for 19 yards and a touchdown in a 38-20 win over the Buccaneers on Monday Night Football.
+     Acti RB Trevor Etienne: Etienne rushed twice for minus-3 yards, returned three punts for 11 yards, returned one kickoff for 28 yards and lost a fumble during Monday's 38-20 w
+     Inju CB Jaycee Horn: Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Charlotte Obs
+     Inju RB Jonathon Brooks: Panthers head coach Dave Canales said Tuesday that Brooks (groin) will be activated from injured reserve this week, Joe Person of The Athletic reports
+     Ques LB Bobby Okereke: questionable
+     Ques LB Patrick Jones II: questionable
+     Acti QB Haynes King: 
+     Acti TE Darren Waller: Waller brought in one of three targets for 14 yards in the Panthers' 38-20 win over the Buccaneers on Monday night.
+     Acti QB Bryce Young: Young completed 22 of 29 passes for 304 yards with two touchdowns and no interceptions in the Panthers' 38-20 win over the Buccaneers on Monday night.
+     Acti WR Tetairoa McMillan: McMillan secured all six targets for 77 yards and committed a fumble recovered by Carolina in the Panthers' 38-20 win over the Buccaneers on Monday ni
+     Acti WR Jalen Coker: Coker brought in six of seven targets for 162 yards and a touchdown and recovered a fumble in the Panthers' 38-20 win over the Buccaneers on Monday ni
+     Acti RB Chuba Hubbard: Hubbard rushed 25 times for 198 yards and three touchdowns and brought in four of five targets for 22 yards in the Panthers' 38-20 win over the Buccan
+     Acti TE Feleipe Franks: Franks (wrist) is active for Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T21:15 Panthers planning to activate RB Jonathon Brooks (groin) from injured reserve
+     news 12-01T23:06 Fantasy football buzz: How Shough injury affects Olave, Tyson and others
+     news 12-02T06:59 Chuba Hubbard steals the show in MNF as he continues phenomenal run for Carolina Panthers
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Chicago Bears @ Miami Dolphins  kick 12-13T18:00Z
+  HR ML: Dolphins +1000 / Bears -2200 (no-vig home 0.087) | Pinnacle no-vig home 0.089
+  HR spread: Dolphins +15.5 -110 / Bears -15.5 -110 | Pinnacle Dolphins 16.5 (-121) | HR open 17.0 (20261208)
+  HR total: 41 O-110/U-110 | Pinnacle 41.0 O-103/U-113 | HR open 43.0
+  Kalshi ML [('Miami wins', 0.08, 671385), ('Chicago wins', 0.93, 295635)] | spread [('Chicago wins by over 16.5 points?', 0.46, 39308), ('Chicago wins by over 14.5 points?', 0.53, 3249)] | total [('Full Game: over 41.5 points scored?', 0.46, 20728), ('Full Game: over 40.5 points scored?', 0.52, 10751)]
+  -- Chicago Bears injuries (20261202T1230)
+     Inju TE Hayden Large: The Bears designated Large (abdomen) to return from injured reserve, Courtney Cronin of ESPN.com reports.
+     Inju S  Coby Bryant: Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of 
+     Ques RB Roschon Johnson: questionable
+     Ques CB Kyler Gordon: questionable
+     Ques S  Elijah Hicks: questionable
+     Out  TE Colston Loveland: Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports.
+     Acti QB Case Keenum: 
+     Acti RB Salvon Ahmed: Ahmed reverted to the Bears' practice squad Friday, per the NFL's transaction log.
+     Acti TE Sam Roush: Roush is likely to work as Chicago's top tight end for the next few weeks, as Courtney Cronin and Adam Schefter of ESPN report that Colston Loveland (
+     Acti TE Stephen Carlson: Carlson caught two of his four targets for 30 yards during Chicago's win over the Lions on Thursday.
+     Acti WR Kalif Raymond: Raymond caught three of his five targets for 20 yards during Chicago's win over the Lions on Thursday.
+     Acti WR Rome Odunze: Odunze caught six of nine targets for 87 yards and two touchdowns in Thursday's 39-35 win over the Lions.
+     Acti WR Luther Burden III: Burden caught three of seven targets for 44 yards in Thursday's 39-35 win over the Lions.
+     Acti RB Kyle Monangai: Monangai carried the ball eight times for 15 yards and two touchdowns and caught one of two targets for 14 yards in Thursday's 39-35 win over the Lion
+     Acti RB D'Andre Swift: Swift carried the ball nine times for 65 yards and a touchdown and caught seven of eight targets for 97 yards in Thursday's 39-35 win over the Lions.
+     Ques QB Caleb Williams: Williams said after Thursday's 39-35 win in Detroit that he's "fine" and likely just has "a bruise on his abdomen," Jason Lieser of the Chicago Sun-Ti
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- Miami Dolphins injuries (20261202T1230)
+     Acti WR Jalen Tolbert: Tolbert failed to haul in his lone target during the Dolphins' 23-12 loss to the Jets on Sunday.
+     Inju LB Ronnie Harrison Jr.: The Dolphins placed Harrison (wrist) on injured reserve Tuesday.
+     Inju WR Malik Washington: The Dolphins placed Washington (knee) on injured reserve Tuesday.
+     Ques WR Jared Wayne: questionable
+     Ques P  Bradley Pinion: questionable
+     Ques CB JuJu Brents: questionable
+     Acti RB Kaytron Allen: Allen didn't play any offensive snaps in Sunday's 23-12 loss to the Jets.
+     Acti WR Kevin Coleman Jr.: Coleman caught one pass for zero yards on four targets in Sunday's 23-12 loss to the Jets.
+     Acti RB Jaylen Wright: Wright rushed two times for zero yards and caught one pass for one yard on one target in Sunday's 23-12 loss to the Jets.
+     Acti WR Chris Bell: Bell caught three of his five targets for 24 yards and made one tackle in the Dolphins' 23-12 loss to the Jets on Sunday.
+     Inju QB Malik Willis: Head coach Jeff Hafley said Monday that he's "not sure" whether Willis (groin/core) will be ready to return from IR when he's eligible to do so follow
+     Acti TE Justin Joly: 
+     Acti WR Caleb Douglas: Douglas caught three passes for 49 yards on nine targets in Sunday's 23-12 loss to the Jets.
+     Acti TE Greg Dulcich: Dulcich caught seven of eight targets for 48 yards and a touchdown in Sunday's 23-12 loss to the Jets.
+     Acti QB Kyle McCord: McCord completed 27 of 40 passes for 218 yards, one touchdown and two interceptions in Sunday's 23-12 loss to the Jets. He added one rushing attempt f
+     Acti RB Ollie Gordon II: Gordon rushed 16 times for 65 yards while catching all seven of his targets for 48 yards in Sunday's 23-12 loss to the Jets.
+     Ques LB Willie Gay Jr.: Gay (neck) is questionable to return to Sunday's game against the Jets.
+     Ques OT Austin Jackson: Jackson (knee) is questionable to return to Sunday's game against the Jets.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Kansas City Chiefs @ Cincinnati Bengals  kick 12-13T18:00Z
+  HR ML: Bengals +130 / Chiefs -150 (no-vig home 0.420) | Pinnacle no-vig home 0.427
+  HR spread: Bengals +2.5 +100 / Chiefs -2.5 -120 | Pinnacle Bengals 2.5 (+102) | HR open 2.5 (20261208)
+  HR total: 47.5 O-115/U-105 | Pinnacle 48.5 O+101/U-118 | HR open 47.5
+  Kalshi ML [('Kansas City wins', 0.57, 250712), ('Cincinnati wins', 0.42, 100378)] | spread [('Kansas City wins by over 2.5 points?', 0.52, 63905), ('Kansas City wins by over 3.5 points?', 0.41, 5004)] | total [('Full Game: over 47.5 points scored?', 0.51, 105512), ('Full Game: over 48.5 points scored?', 0.48, 9541)]
+  -- Kansas City Chiefs injuries (20261202T1230)
+     Acti RB Kenneth Walker III: Chiefs head coach Andy Reid confirmed that Walker (groin) is on track to play Thursday against the Rams after practicing fully Tuesday, Nate Taylor of
+     Ques DT Peter Woods: questionable
+     Ques WR Jalen Royals: Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports.
+     Ques DT Omarr Norman-Lott: questionable
+     Ques OT Jaylon Moore: Moore (ankle) was a limited participant at practice Monday.
+     Acti RB Emmett Johnson: With Kenneth Walker (groin) returning to a full practice Monday, Johnson likely will return to RB2 duties for Thursday night's game against the Rams.
+     Ques G  Joshua Ezeudu: questionable
+     Acti QB Garrett Nussmeier: 
+     Acti TE John FitzPatrick: FitzPatrick reverted to the Chiefs' practice squad Friday, per the NFL's transaction log.
+     Acti TE Noah Gray: Gray caught all three of his targets for 23 yards during the Chiefs' 13-10 loss to the Bills on Thursday.
+     Acti WR Cyrus Allen: Allen caught his lone target for 19 yards during the Chiefs' 13-10 loss to the Bills on Thursday.
+     Acti WR Josh Downs: Downs secured one of four targets for 13 yards in the Chiefs' 13-10 loss to the Bills on Thursday.
+     Acti WR Xavier Worthy: Worthy didn't corral any of his three targets during Thursday's 13-10 loss at Buffalo.
+     Acti WR Rashee Rice: Rice brought in two of five targets for 19 yards in the Chiefs' 13-10 loss to the Bills on Thursday.
+     Ques G  Trey Smith: Head coach Andy Reid said Smith sustained an ankle sprain during Thursday's 13-10 loss in Buffalo, Charles Goldman of AtoZSports.com reports.
+     Acti QB Patrick Mahomes: Mahomes completed 16 of 29 passes for 174 yards with no touchdowns or interceptions and rushed three times for two yards in the Chiefs' 13-10 loss to 
+     Acti TE Travis Kelce: Kelce brought in four of seven targets for 71 yards in the Chiefs' 13-10 loss to the Bills on Thursday.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T20:24 Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- Cincinnati Bengals injuries (20261202T1230)
+     Ques G  Dalton Risner: questionable
+     Acti TE Drew Sample: Sample hauled in his lone target for two yards during the Bengals' win over the Saints on Sunday.
+     Acti TE Jack Endries: Endries caught all three of his targets for 45 yards during Cincinnati's win over the Saints on Sunday.
+     Acti WR Dohnte Meyers: Meyers caught his lone target for 13 yards, returned one punt for 17 yards and returned two kickoffs for 47 yards during Cincinnati's 19-9 win over Ne
+     Acti WR Colbie Young: Young brought in his lone target for a one-yard touchdown pass during the Bengals' 19-9 win over the Saints on Sunday.
+     Ques QB Joe Burrow: Coach Zac Taylor said Monday that Burrow (ankle) will probably be "pretty sore" following Sunday's 19-9 win over the Saints, and when asked if there's
+     Ques WR Tee Higgins: Coach Zac Taylor noted Monday that Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports.
+     Acti TE Mike Gesicki: Gesicki caught one pass for 11 yards on two targets in Sunday's 19-9 win over the Saints.
+     Acti WR Andrei Iosivas: Iosivas caught two of three targets for 51 yards in Sunday's 19-9 win over the Saints.
+     Acti RB Samaje Perine: Perine carried the ball 14 times for 64 yards in Sunday's 19-9 win over the Saints.
+     Acti RB Chase Brown: Brown carried the ball 12 times for 27 yards and caught one of two targets for three yards in Sunday's 19-9 win over the Saints.
+     Acti WR Ja'Marr Chase: Chase caught just one of five targets for 15 yards in Sunday's 19-9 win over the Saints.
+     Inju CB Jalen Davis: Davis (hamstring) has been downgraded to out for Sundays game against the Saints, Paul Dehner Jr. of The Athletic reports.
+     Acti TE Cam Grandy: 
+     Inju LB Oren Burks: The Bengals placed Burks (groin) on injured reserve Saturday.
+     Acti QB Joe Flacco: Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running bac
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T02:12 Breaking down the state of the Bengals run game
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Denver Broncos @ New York Jets  kick 12-13T18:00Z
+  HR ML: Jets +135 / Broncos -155 (no-vig home 0.412) | Pinnacle no-vig home 0.411
+  HR spread: Jets +3 -115 / Broncos -3 -105 | Pinnacle Jets 2.5 (+106) | HR open 3.0 (20261208)
+  HR total: 43 O-110/U-110 | Pinnacle 43.0 O-108/U-108 | HR open 42.5
+  Kalshi ML [('New York J wins', 0.41, 41286), ('Denver wins', 0.59, 188118)] | spread [('Denver wins by over 2.5 points?', 0.54, 130957), ('Denver wins by over 3.5 points?', 0.43, 335767)] | total [('Full Game: over 43.5 points scored?', 0.48, 615), ('Full Game: over 42.5 points scored?', 0.53, 6496)]
+  -- Denver Broncos injuries (20261202T1230)
+     Ques S  Taylor Rapp: questionable
+     Acti WR Lil'Jordan Humphrey: 
+     Acti TE Dallen Bentley: 
+     Acti QB Sam Ehlinger: 
+     Acti TE Adam Trautman: Trautman caught both of his targets for 17 yards Friday in a loss to Pittsburgh.
+     Acti TE Nate Adkins: Adkins caught one pass for six yards on two targets in Friday's loss to the Steelers.
+     Acti WR Marvin Mims Jr.: Mims wasn't targeted in Friday's loss to the Steelers. He rushed one time for minus-2 yards.
+     Acti RB Tyler Badie: Badie carried once for 11 yards and returned four kickoffs for 94 yards Friday in a Week 12 loss to the Steelers.
+     Acti WR Troy Franklin: Franklin caught his lone target for one yard in Friday's loss to the Steelers.
+     Acti RB J.K. Dobbins: The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports.
+     Acti TE Evan Engram: Engram failed to catch either of his two targets during the Broncos' 27-5 loss to the Steelers on Friday.
+     Acti WR Pat Bryant: Bryant caught four of seven targets for 42 yards in Friday's 27-5 loss to the Steelers.
+     Acti WR Courtland Sutton: Sutton caught one of eight targets for four yards in Friday's 27-5 loss to the Steelers.
+     Acti QB Bo Nix: Nix completed 22 of 40 passes for 169 yards, no touchdowns and two interceptions in Friday's 27-5 loss to the Steelers. He also rushed once for seven 
+     Acti WR Jaylen Waddle: Waddle caught five of eight targets for 53 yards in Friday's 27-5 loss to the Steelers.
+     Acti RB Jonah Coleman: Coleman rushed 15 times for 26 yards and caught eight of 10 targets for 46 yards in Friday's 27-5 loss to the Steelers.
+     Inju DE Sai'vion Jones: The Broncos placed Jones (hamstring) on injured reserve Thursday.
+     Inju TE Caleb Lohner: Lohner (foot) has been ruled out for Friday's game against the Steelers.
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:00 Broncos defense looks to tighten on third down, allow fewer big plays to RBs, TEs
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- New York Jets injuries (20261202T1230)
+     Acti RB Isaiah Davis: Davis returned his lone kickoff for 93 yards and returned five punts for 53 yards during the Jets' 23-12 win over the Dolphins on Sunday. He also adde
+     Out  WR Omar Cooper Jr.: out
+     Acti WR Isaiah Williams: Williams caught one of two targets for five yards and rushed once for a loss of three yards during Sunday's 23-12 win over the Dolphins.
+     Ques LB David Bailey: Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.
+     Acti TE Jelani Woods: 
+     Acti TE Mason Taylor: Taylor caught all three targets for 50 yards in Sunday's 23-12 win over the Dolphins.
+     Acti TE Kenyon Sadiq: Sadiq caught two passes for nine yards on two targets in Sunday's 23-12 win over the Dolphins.
+     Acti WR Adonai Mitchell: Mitchell caught three of four targets for 65 yards and a touchdown in Sunday's 23-12 win over the Dolphins.
+     Acti QB Geno Smith: Smith completed 14 of 22 passes for 243 yards and one touchdown in Sunday's 23-12 win over the Dolphins. He also rushed twice for minus-2 yards.
+     Acti RB Braelon Allen: Allen rushed 13 times for 54 yards while catching one of two targets for 20 yards in Sunday's 23-12 win over the Dolphins.
+     Acti RB Breece Hall: Hall rushed 11 times for 23 yards while failing to catch either of his two targets in Sunday's 23-12 win over the Dolphins.
+     Acti WR Garrett Wilson: Wilson caught four of five targets for 94 yards and lost a fumble in Sunday's 23-12 win over the Dolphins.
+     Inju DT David Onyemata: Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.
+     Acti TE Jeremy Ruckert: Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense in Sunday's 27-24 win over the Chargers.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Tennessee Titans @ Detroit Lions  kick 12-13T18:00Z
+  HR ML: Lions -550 / Titans +400 (no-vig home 0.809) | Pinnacle no-vig home 0.797
+  HR spread: Lions -9 -110 / Titans +9 -110 | Pinnacle Lions -10.5 (+104) | HR open -8.5 (20261208)
+  HR total: 53.5 O-110/U-110 | Pinnacle 53.0 O-114/U-102 | HR open 55.0
+  Kalshi ML [('Tennessee wins', 0.18, 246482), ('Detroit wins', 0.81, 369929)] | spread [('Detroit wins by over 9.5 points?', 0.53, 29319), ('Detroit wins by over 7.5 points?', 0.57, 11868)] | total [('Full Game: over 53.5 points scored?', 0.51, 41490), ('Full Game: over 54.5 points scored?', 0.46, 12789)]
+  -- Tennessee Titans injuries (20261202T1230)
+     Ques S  Terrell Burgess: questionable
+     Ques CB Cor'Dale Flott: questionable
+     Acti TE Daniel Bellinger: Bellinger caught one of two targets for minus-1 yard during Sunday's 37-20 loss to Jacksonville.
+     Acti WR Calvin Ridley: Ridley caught his only target for nine yards during Sunday's 37-20 loss to the Jaguars.
+     Acti WR Xavier Restrepo: Restrepo caught one pass for seven yards on two targets in Sunday's 37-20 loss to the Jaguars.
+     Acti WR Elic Ayomanor: Ayomanor caught two of four targets for 28 yards and a touchdown in Sunday's 37-20 loss to the Jaguars.
+     Acti WR Chimere Dike: Dike finished with six receptions for 27 yards on eight targets and carried once for two yards in Sunday's 37-20 loss to the Jaguars. He also returned
+     Acti RB Nicholas Singleton: Singleton carried once for three yards while playing three of the Titans' 70 snaps on offense in Sunday's 37-20 loss to the Jaguars.
+     Acti TE Gunnar Helm: Helm caught three of four targets for 25 yards in Sunday's 37-20 loss to the Jaguars.
+     Acti QB Cam Ward: Ward completed 27 of 36 passes for 253 yards with one touchdown and no interceptions and added seven carries for 43 yards and another score in the Tit
+     Acti RB Tony Pollard: Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday.
+     Acti WR Carnell Tate: Tate brought in eight of nine targets for 141 yards in the Titans' 37-20 loss to the Jaguars on Sunday.
+     Ques G  Chandler Zavala: Zavala (hamstring) has been ruled out for the remainder of Sunday's game against the Jaguars.
+     Ques CB Alontae Taylor: Taylor (neck) has been ruled out for the rest of Sunday's game against the Jaguars.
+     Inju G  Fernando Carmona: Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- Detroit Lions injuries (20261202T1230)
+     Ques LB DJ Wonnum: questionable
+     Ques CB Ennis Rakestraw Jr.: questionable
+     Ques S  Chuck Clark: questionable
+     Ques LB Devin White: The Lions activated White (forearm) from injured reserve Monday.
+     Inju LB Jack Campbell: Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.
+     Acti TE Tyler Conklin: Conklin brought in his lone target for nine yards during Thursday's 39-35 loss to the Bears. He also recorded a tackle.
+     Acti TE Brock Wright: Wright did not catch his lone target during the Lions' 39-35 loss to the Bears on Thursday.
+     Acti WR Isaac TeSlaa: TeSlaa failed to haul in his lone target during the Lions' 39-35 loss to the Bears on Thursday.
+     Acti RB Jacob Saylors: Saylors turned four kickoff returns into 108 yards during the Lions' 39-35 loss to the Bears on Thursday.
+     Acti RB Sione Vaki: Vaki carried the ball six times for 19 yards and hauled in two of his three targets for minus-4 yards during Detroit's loss to Chicago on Thursday.
+     Acti TE Sam LaPorta: LaPorta caught four of five targets for 44 yards and a touchdown in Thursday's 39-35 loss to the Bears.
+     Acti WR Jameson Williams: Williams caught six of nine targets for 68 yards in Thursday's 39-35 loss to the Bears. He added 12 yards on his lone carry.
+     Acti QB Jared Goff: Goff completed 25 of 36 passes for 313 yards and one touchdown with one interception in Thursday's 39-35 loss to the Bears. He added 10 rushing yards 
+     Acti WR Amon-Ra St. Brown: St. Brown caught seven of 10 targets for 146 yards in Thursday's 39-35 loss to the Bears.
+     Acti RB Jahmyr Gibbs: Gibbs carried the ball 21 times for 205 yards and three touchdowns while catching all five of his targets for 47 yards in Thursday's 39-35 loss to the
+     Inju DT Skyler Gill-Howard: The Lions placed Gill-Howard (knee) on injured reserve Wednesday.
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T19:55 Barry Sanders praises star RBs Jahmyr Gibbs and Bijan Robinson
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Houston Texans @ Washington Commanders  kick 12-13T18:00Z
+  HR ML: Commanders +140 / Texans -165 (no-vig home 0.401) | Pinnacle no-vig home 0.397
+  HR spread: Commanders +3 -105 / Texans -3 -115 | Pinnacle Commanders 3.0 (-103) | HR open 3.0 (20261208)
+  HR total: 44.5 O-115/U-105 | Pinnacle 45.0 O-115/U-102 | HR open 45.0
+  Kalshi ML [('Washington wins', 0.4, 76103), ('Houston wins', 0.6, 30527)] | spread [('Houston wins by over 2.5 points?', 0.55, 55997), ('Houston wins by over 3.5 points?', 0.46, 7590)] | total [('Full Game: over 44.5 points scored?', 0.53, 1160), ('Full Game: over 45.5 points scored?', 0.49, 350)]
+  -- Houston Texans injuries (20261202T1230)
+     Ques G  Keylan Rutledge: questionable
+     Ques TE Brevin Jordan: questionable
+     Ques WR Kayshon Boutte: questionable
+     Acti TE Marlin Klein: Klein caught his only target for 29 yards during Sunday's 26-23 overtime win against the Ravens.
+     Acti RB Emari Demercado: Demercado logged one tackle (one solo) during Houston's overtime win over the Ravens on Sunday.
+     Acti WR Xavier Hutchinson: Hutchinson caught one of his three targets for 11 yards in the Texans' 26-23 win over the Ravens on Sunday.
+     Inju LB Azeez Al-Shaair: Al-Shaair underwent surgery Monday to repair a groin injury and will be sidelined for the rest of the regular season, Aaron Wilson of KPRC 2 Houston r
+     Ques DE Danielle Hunter: Texans coach DeMeco Ryans said Monday that Hunter (hamstring) remains week-to-week, Jonathan M. Alexander of the Houston Chronicle reports.
+     Ques DE Will Anderson Jr.: Texans coach DeMeco Ryans said Monday that Anderson (eye) avoided a serious injury and is expected to be available for Sunday's game against the Steel
+     Acti TE Dalton Schultz: Schultz caught three passes for 26 yards and a touchdown on five targets in Sunday's 26-23 overtime win over the Ravens.
+     Acti WR Marvin Harrison Jr.: Harrison caught all four of his targets for 63 yards and a touchdown in Sunday's 26-23 overtime win over the Ravens.
+     Acti WR Tank Dell: Dell caught four of six targets for 64 yards in Sunday's 26-23 overtime win over Baltimore.
+     Acti RB Woody Marks: Marks carried the ball seven times for 13 yards and caught four of seven targets for 35 yards in Sunday's 26-23 overtime win over the Ravens.
+     Acti RB David Montgomery: Montgomery carried the ball 13 times for 35 yards and caught two of three targets for 14 yards in Sunday's 26-23 overtime win over Baltimore.
+     Acti WR Nico Collins: Collins caught six of eight targets for 102 yards in Sunday's 26-23 overtime win over the Ravens.
+     Acti QB C.J. Stroud: Stroud completed 26 of 42 passes for 346 yards and two touchdowns in Sunday's 26-23 overtime win over the Ravens. He added 27 rushing yards on five ca
+     Ques G  Ed Ingram: Ingram sustained a stinger to his right shoulder during Sunday's 26-23 overtime win over the Ravens and will undergo an MRI on Monday, Aaron Wilson of
+     Ques LB Jake Hansen: Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens.
+     Ques LB Wade Woodaz: Woodaz (ankle) has been ruled out for the rest of Sunday's game against the Ravens.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+  -- Washington Commanders injuries (20261202T1230)
+     Acti TE Ben Sinnott: Sinnott did not record a touch or a target Sunday in a 27-17 victory against Arizona.
+     Acti WR Van Jefferson: Jefferson played 27 snaps (23 on offense, four on special teams) but did not show up in the box score otherwise during the Commanders' 27-17 win over 
+     Ques WR Treylon Burks: Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideo
+     Ques CB Amik Robertson: questionable
+     Inju WR Dyami Brown: Brown (calf) could return before the end of the 2026 season, Tashan Reed of The Washington Post reported Monday.
+     Ques WR Luke McCaffrey: Head coach Dan Quinn said Monday that McCaffrey will undergo tests on his neck after he sustained a stinger injury during the Commanders' 27-17 win ov
+     Doub WR Antonio Williams: Williams is expected to undergo surgery on his meniscus in the coming days, and the Commanders are hopeful that he'll be able to return after missing 
+     Acti RB Robert Henry Jr.: 
+     Acti RB Austin Ekeler: Ekeler turned six carries into 30 yards and secured two of four targets for nine yards during Sunday's 27-17 victory in Arizona.
+     Acti TE Chig Okonkwo: Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the Cardinals.
+     Acti RB Rachaad White: White rushed four times for 12 yards in Sunday's 27-17 win over the Cardinals. He added one catch for four yards on two targets.
+     Acti WR Stefon Diggs: Diggs gathered in all seven targets for 66 yards during Sunday's 27-17 victory at Arizona.
+     Acti RB Jacory Croskey-Merritt: Croskey-Merritt notched 12 carries for 14 yards and two touchdowns to go with two catches (on four targets) for three yards during Sunday's 27-17 win 
+     Ques LB Ale Kaho: Head coach Dan Quinn stated Kaho suffered a hamstring injury late in Sunday's 27-17 win over Arizona, Ben Standig reports.
+     Acti QB Jayden Daniels: Daniels completed 21 of 30 passes for 160 yards, no touchdowns and one interception and took five carries for 27 yards during Sunday's 27-17 win at Ar
+     Acti QB Athan Kaliakmanis: Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday.
+     Acti TE John Bates: Bates didn't garner a target during Monday night's 22-20 win over the Bengals.
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T21:45 Commanders trying to get Brandon Aiyuk ready
+     news 12-02T11:18 Improved defense lies at heart of Commanders' surge
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
+
+  WHAT CHANGED: anchor_morning
+######## Indianapolis Colts @ Philadelphia Eagles  kick 12-13T18:00Z
+  HR ML: Eagles -155 / Colts +135 (no-vig home 0.588) | Pinnacle no-vig home 0.59
+  HR spread: Eagles -3 -105 / Colts +3 -115 | Pinnacle Eagles -3.0 (+101) | HR open -3.0 (20261208)
+  HR total: 42 O-110/U-110 | Pinnacle 42.0 O-110/U-106 | HR open 41.5
+  Kalshi ML [('Philadelphia wins', 0.59, 60121), ('Indianapolis wins', 0.41, 28967)] | spread [('Philadelphia wins by over 2.5 points?', 0.54, 144834), ('Philadelphia wins by over 3.5 points?', 0.43, 25902)] | total [('Full Game: over 41.5 points scored?', 0.53, 13194), ('Full Game: over 42.5 points scored?', 0.49, 12145)]
+  -- Indianapolis Colts injuries (20261202T1230)
+     Out  DT Jerry Tillery: out
+     Out  OT Jalen Travis: out
+     Out  CB Charvarius Ward: out
+     Out  TE Will Mallory: out
+     Out  RB Seth McGowan: out
+     Acti WR Ashton Dulin: Dulin failed to catch his only target while also adding 130 yards as a kickoff returner during Sunday's 34-30 loss to the Giants.
+     Acti WR Deion Burks: Burks caught his only target for 17 yards during Sunday's 34-30 loss to the Giants.
+     Acti RB DJ Giddens: Giddens rushed one time for two yards in Sunday's 34-30 loss to the Giants.
+     Acti WR Anthony Gould: Gould secured one of his two targets for 61 yards and also returned two punts for 48 yards and two kicks for 46 yards in the Colts' 34-30 loss to the 
+     Acti WR Laquon Treadwell: Treadwell caught one of three targets for 12 yards during Sunday's 34-30 loss versus the Giants.
+     Acti TE Tyler Warren: Warren caught six of nine targets for 63 yards in Sunday's 34-30 loss to the Giants.
+     Acti QB Anthony Richardson Sr.: Richardson completed 14 of 25 passes for 198 yards and an interception in Sunday's 34-30 loss to the Giants. He added 53 rushing yards and a touchdown
+     Acti RB Jonathan Taylor: Taylor carried the ball 21 times for 133 yards and two touchdowns and caught three of four targets for 46 yards in Sunday's 34-30 loss to the Giants.
+     Ques DE Arden Key: Key (calf) is questionable to return to Sunday's game against the Giants.
+     Acti QB Shane Buechele: Buechele (coach's decision) is inactive but will serve as the Colts' emergency third quarterback against the Giants on Sunday.
+     Acti TE Drew Ogletree: Ogletree (knee) is active for Sunday's game against the Giants.
+     Inju LB Caden Curry: Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of
+     Inju WR Alec Pierce: When addressing the press Wednesday, Pierce (heel) noted that the offseason procedure he underwent this past March was done because he was dealing wit
+     Acti TE Pharaoh Brown: Brown went without a target while playing eight of the Colts' 50 offensive snaps in Thursday's 26-3 loss to the Texans.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T04:57 Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- Philadelphia Eagles injuries (20261202T1230)
+     Ques CB Jonathan Jones: questionable
+     Ques LB Arnold Ebiketie: questionable
+     Acti TE Grant Calcaterra: 
+     Acti QB Cole Payton: 
+     Acti TE Eli Stowers: Stowers wasn't targeted in Thursday's win over the Cowboys.
+     Acti TE Zach Ertz: Ertz wasn't targeted in Thursday's win over the Cowboys.
+     Acti TE Johnny Mundt: Mundt wasn't targeted in Thursday's win over the Cowboys.
+     Acti WR Elijah Moore: Moore caught three of five passes for 57 yards during the Eagles' 39-38 win over the Cowboys on Thursday.
+     Acti WR Darius Cooper: Cooper caught one of his two targets for 14 yards during the Eagles' win over the Cowboys on Thursday.
+     Ques WR DeVonta Smith: Smith (back) was seen limping badly in the locker room after Thursday's 39-38 win over the Cowboys, Martin Frank of the Delaware News Journal reports.
+     Ques TE Dallas Goedert: Goedert (shoulder) had his right arm in a sling following Thursday's 39-38 victory over the Cowboys, Jimmy Kempski of PhillyVoice.com reports.
+     Acti WR Makai Lemon: Lemon caught five of six targets for 51 yards and a touchdown in Thursday's 39-38 win over the Cowboys.
+     Acti RB Will Shipley: Shipley carried the ball 10 times for 46 yards and failed to catch his only target in Thursday's 39-38 win over the Cowboys.
+     Acti QB Joe Milton III: Milton completed 21 of 31 passes for 331 yards and three touchdowns with one interception in Thursday's 39-38 win over the Cowboys. He added 15 yards 
+     Ques DT Gabe Hall: Hall (wrist) is questionable to return to the Eagles' matchup against the Cowboys on Sunday.
+     Ques S  Marcus Epps: Epps (foot) has been ruled out for the remainder of Philadelphia's matchup versus the Cowboys on Thursday, Mike Kaye of ESPN.com reports.
+     Ques RB Saquon Barkley: Barkley suffered a stinger during Thursday's game in Dallas.
+     Ques CB Cooper DeJean: DeJean has entered the league's concussion protocol and has been ruled out for the rest of Thursday's game against the Cowboys.
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-01T22:28 Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more
+     news 12-02T02:03 Why the Eagles' defense has a good fantasy matchup against the Cardinals
+     news 12-02T11:18 2027 NFL free agency: Early top-25 list, plus predicting who might re-sign
+     news 12-02T11:48 NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing
+  -- props (pull none)
