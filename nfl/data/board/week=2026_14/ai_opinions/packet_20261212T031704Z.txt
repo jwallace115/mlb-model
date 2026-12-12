@@ -1,0 +1,48 @@
+packet built 2026-12-12T03:17Z | snap snap_20261212T030009Z.parquet | props pull none | kalshi snap_20261212T0305Z.parquet | injuries injuries_20261202T1230Z.json.gz
+Lines are quoted from the first side; first = home/Over, second = away/Under.
+
+  WHAT CHANGED: anchor_morning
+######## Buffalo Bills @ Green Bay Packers  kick 12-14T01:20Z
+  HR ML: Packers +125 / Bills -145 (no-vig home 0.429) | Pinnacle no-vig home 0.432
+  HR spread: Packers +2.5 -105 / Bills -2.5 -115 | Pinnacle Packers 2.5 (-101) | HR open 2.5 (20261208)
+  HR total: 50.5 O-115/U-105 | Pinnacle 50.5 O-109/U-107 | HR open 49.5
+  Kalshi ML [('Green Bay wins', 0.43, 100150), ('Buffalo wins', 0.56, 152316)] | spread [('Buffalo wins by over 2.5 points?', 0.52, 34895), ('Buffalo wins by over 3.5 points?', 0.42, 9618)] | total [('Full Game: over 50.5 points scored?', 0.52, 3462), ('Full Game: over 51.5 points scored?', 0.47, 2382)]
+  -- Buffalo Bills injuries (20261202T1230)
+     Ques CB Christian Benford: questionable
+     Acti WR Skyler Bell: 
+     Acti TE Keleki Latu: Latu played 18 snaps (seven on offense, 11 on special teams) but didn't show up in the box score otherwise during Thursday's 13-10 win over Kansas Cit
+     Acti WR Tyrell Shavers: Shavers logged one tackle on special teams during the Bills' 13-10 win over the Chiefs on Thursday.
+     Acti RB Ray Davis: Davis turned four carries into six yards, failed to haul in his lone target and returned three kickoffs for 71 yards during Buffalo's 13-10 win over K
+     Acti RB Ty Johnson: Johnson grabbed both of his targets for 12 yards during the Bills' 13-10 win over the Chiefs on Thursday.
+     Acti WR Keon Coleman: Coleman didn't catch his only target in Thursday's 13-10 win over the Chiefs.
+     Acti TE Dawson Knox: Knox didn't catch his only target in Thursday's 13-10 win over the Chiefs.
+     Acti WR Khalil Shakir: Shakir brought in three of six targets for 33 yards in the Bills' 13-10 in over the Chiefs on Thursday.
+     Acti WR DJ Moore: Moore hauled in two of six targets for 15 yards in the Bills' 13-10 win over the Chiefs on Thursday.
+     Acti TE Dalton Kincaid: Kincaid brought in both targets for 13 yards in the Bills' 13-10 loss to the Chiefs on Thursday.
+     Acti QB Josh Allen: Allen completed 10 of 21 passes for 81 yards with no touchdowns and two interceptions and added seven carries for 43 yards in the Bills' 13-10 win ove
+     Acti RB James Cook III: Cook rushed 32 times for 117 yards and a touchdown and brought in his only target for eight yards in the Bills' 13-10 win over the Chiefs on Thursday.
+     news 12-01T11:47 2027 NFL draft order projections for Round 1, chances for top pick, more
+     news 12-01T19:23 2027 NFL draft order projections for Round 1, chances for top pick after Week 12
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T20:24 Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+  -- Green Bay Packers injuries (20261202T1230)
+     Ques RB Josh Jacobs: questionable
+     Ques LB Zaire Franklin: questionable
+     Ques WR Christian Watson: Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but already has passed some of the testing since exiting We
+     Acti WR Skyy Moore: Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday in a loss to the Rams.
+     Acti WR Bo Melton: Melton finished Wednesday's Thanksgiving Eve loss to the Rams with one rush for three yards and two catches (on three targets) for 20 yards. He also r
+     Acti WR Savion Williams: Williams carried twice for 18 yards and caught one of three targets for three yards against the Rams in a Thanksgiving Eve loss Wednesday.
+     Acti RB Chris Brooks: Brooks rushed once for four yards and caught four of five targets for 22 yards in Wednesday's Thanksgiving Eve loss to the Rams.
+     Acti RB MarShawn Lloyd: Lloyd rushed once for 10 yards and caught his only target for six yards in Wednesday's Week 12 loss to the Rams.
+     Acti RB Kaleb Johnson: Johnson rushed eight times for 13 yards and brought in one of two targets for 19 yards in the Packers' 26-13 loss to the Rams on Wednesday night.
+     Acti QB Jordan Love: Love completed 17 of 29 passes for 198 yards with one touchdown and two interceptions and rushed once for seven yards in the Packers' 26-13 loss to th
+     Acti WR Matthew Golden: Golden secured one of five targets for 39 yards in the Packers' 26-13 loss to the Rams on Wednesday night.
+     Acti TE Tucker Kraft: Kraft brought in three of five targets for 24 yards in the Packers' 26-13 loss to the Rams on Wednesday night. He also lost a fumble.
+     Ques DE Barryn Sorrell: Sorrell (thumb) is questionable to return to Wednesday night's game against the Rams.
+     news 12-01T00:56 NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'
+     news 12-01T04:57 Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls
+     news 12-01T19:40 Super Bowl LXI odds: All 32 teams' odds to win the championship
+     news 12-01T21:11 How active NFL players continue to redefine all-time sack list
+     news 12-02T11:21 What's missing from Packers' formula for sustained winning?
+  -- props (pull none)
