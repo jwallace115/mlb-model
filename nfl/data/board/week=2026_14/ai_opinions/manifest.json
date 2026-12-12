@@ -2008,5 +2008,389 @@
     "bec99e2f2b4c80e345731d69ee38d831": "line_move: pinnacle spreads Baltimore Ravens -1.0\u2192-2.5; line_move: pinnacle spreads Tampa Bay Buccaneers 1.0\u21922.5"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261212T001703Z.parquet",
+  "sha256": "a97e6ff9105bebe54baef3be0954afa98212e63f781d45c9cb7bdd9a98cea311",
+  "logged_utc": "2026-12-12T00:17:03.953314+00:00",
+  "rows": 9,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 3,
+  "no_view_share": 0.889,
+  "revised_rows": 0,
+  "oldest_source_age_min": 16.8,
+  "first_kickoff_utc": "2026-12-13T21:05:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261212T000017Z.parquet",
+   "inputs_digest": "{\"484c491dc1dee090d740ba077b7d9709\": \"0f24648dce833eb5\", \"6174916c7e2df8d1b80a88cfbd259d44\": \"3e2686ed405cb36f\", \"f5ab9d8455daf9e2a6c4c443fe0cd19f\": \"7942ef35e5ef1c18\"}",
+   "components": {
+    "484c491dc1dee090d740ba077b7d9709": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Las Vegas Raiders",
+       0,
+       -165
+      ],
+      [
+       "Los Angeles Chargers",
+       0,
+       140
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Las Vegas Raiders",
+       -3.0,
+       -115
+      ],
+      [
+       "Los Angeles Chargers",
+       3.0,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       43.0,
+       -115
+      ],
+      [
+       "Under",
+       43.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Las Vegas Raiders",
+       0,
+       -166
+      ],
+      [
+       "Los Angeles Chargers",
+       0,
+       146
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Las Vegas Raiders",
+       -3.0,
+       -110
+      ],
+      [
+       "Los Angeles Chargers",
+       3.0,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.0,
+       102
+      ],
+      [
+       "Under",
+       44.0,
+       -120
+      ]
+     ],
+     "inj_Las Vegas Raiders": "102faedc003347bb",
+     "inj_Los Angeles Chargers": "97c99210cceef113",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Behind Fernando Mendoza's first NFL win",
+      "Betting Raiders-Browns: Tips, analysis and top pro",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "DJ Uiagalelei trying to not overthink first NFL st",
+      "Fernando Mendoza credits Tom Brady for his develop",
+      "How active NFL players continue to redefine all-ti",
+      "How has Fernando Mendoza played in his first two s",
+      "Mendoza gets 1st win as NFL quarterback as Raiders",
+      "Mendoza gets first win as the Raiders beat the Bro",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New England Patriots vs. Los Angeles Chargers: Gam",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Raiders QB Fernando Mendoza leads comeback vs. Bro",
+      "Raiders TE Brock Bowers (ankle) doesn't practice F",
+      "Ranking the top 10 individual offensive performanc",
+      "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shi",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Why Mike Clay feels good about Raiders' upcoming s"
+     ],
+     "kalshi_snap": "snap_20261212T0005Z.parquet"
+    },
+    "6174916c7e2df8d1b80a88cfbd259d44": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Los Angeles Rams",
+       0,
+       210
+      ],
+      [
+       "San Francisco 49ers",
+       0,
+       -260
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Los Angeles Rams",
+       5.5,
+       -105
+      ],
+      [
+       "San Francisco 49ers",
+       -5.5,
+       -115
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       46.5,
+       -110
+      ],
+      [
+       "Under",
+       46.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Los Angeles Rams",
+       0,
+       206
+      ],
+      [
+       "San Francisco 49ers",
+       0,
+       -240
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Los Angeles Rams",
+       6.0,
+       -110
+      ],
+      [
+       "San Francisco 49ers",
+       -6.0,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       46.5,
+       -109
+      ],
+      [
+       "Under",
+       46.5,
+       -107
+      ]
+     ],
+     "inj_San Francisco 49ers": "40397acadafc02ea",
+     "inj_Los Angeles Rams": "85e0117e455edd7b",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "49ers erase 14-point deficit for thrilling win ove",
+      "49ers optimistic QB Purdy will return to practice ",
+      "49ers rule QB Brock Purdy (ankle) out; Mac Jones t",
+      "Behind San Fran's massive sack display vs. Seattle",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Fed up with 'unnecessary talk,' Juszczyk, 49ers co",
+      "How active NFL players continue to redefine all-ti",
+      "How the 49ers' pass rush found its rhythm for nine",
+      "How the 49ers' pass rush founds its rhythm for nin",
+      "Kyle Juszczyk discusses events that led up to post",
+      "Mac Jones rallies the 49ers from 14 points down to",
+      "Mac Jones to make first 49ers start since last sea",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Rams TE Davis Allen to IR; Tyler Higbee has chest ",
+      "Ranking the top 10 individual offensive performanc",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "The 49ers get another tough test with backup QB Ma",
+      "The 49ers want to keep Mike Evans healthy",
+      "Week 12 NFL highlights: Best plays, moments, touch"
+     ],
+     "kalshi_snap": "snap_20261212T0005Z.parquet"
+    },
+    "f5ab9d8455daf9e2a6c4c443fe0cd19f": {
+     "hardrockbet_fl_h2h": [
+      [
+       "New York Giants",
+       0,
+       350
+      ],
+      [
+       "Seattle Seahawks",
+       0,
+       -450
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "New York Giants",
+       8.5,
+       -110
+      ],
+      [
+       "Seattle Seahawks",
+       -8.5,
+       -110
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       39.5,
+       -110
+      ],
+      [
+       "Under",
+       39.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "New York Giants",
+       0,
+       348
+      ],
+      [
+       "Seattle Seahawks",
+       0,
+       -437
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "New York Giants",
+       10.0,
+       -120
+      ],
+      [
+       "Seattle Seahawks",
+       -10.0,
+       107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.5,
+       -112
+      ],
+      [
+       "Under",
+       39.5,
+       -104
+      ]
+     ],
+     "inj_Seattle Seahawks": "18acf087de6a4c77",
+     "inj_New York Giants": "22a250cba93b4114",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "49ers erase 14-point deficit for thrilling win ove",
+      "Anthony Richardson Sr. makes most of starting nod,",
+      "Betting buzz: New York the Giant favorite in a new",
+      "Cam Skattebo remains Giants' 'best back'",
+      "Chuba Hubbard steals the show in MNF as he continu",
+      "Could the Seahawks really bench Sam Darnold?",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Do the Giants have a chance to win the NFC East?",
+      "Fed up with 'unnecessary talk,' Juszczyk, 49ers co",
+      "Giants favored heading into Colts matchup",
+      "Giants still finding ways to win",
+      "Giants waive safety Jason Pinnock after he was hea",
+      "How active NFL players continue to redefine all-ti",
+      "Is it time to move on from Sam Darnold?",
+      "Jaxon Smith-Njigba's pace to break NFL receiving r",
+      "Kyle Juszczyk discusses events that led up to post",
+      "Mac Jones rallies the 49ers from 14 points down to",
+      "Macdonald noncommittal on Sam Darnold remaining Se",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 latest intel, buzz questions, news, fa",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "New York Giants vs. Indianapolis Colts: Game Highl",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Sam Darnold 'ready to roll' vs. 49ers as Seahawks ",
+      "Sam Darnold returns to lineup",
+      "Seahawks decide to stick with QB Darnold next week",
+      "Seahawks put QB Drew Lock on IR due to lingering e",
+      "Seahawks' Macdonald not ready to make call on QB b",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Sources: Giants waiving safety Jason Pinnock after",
+      "Stephen A. and Orlovsky get heated during Sam Darn",
+      "The 49ers get another tough test with backup QB Ma",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Xavier Gipson's 67-yard punt return for TD helps G",
+      "Xavier Gipson's up-and-down NFL journey hits high "
+     ],
+     "kalshi_snap": "snap_20261212T0005Z.parquet"
+    }
+   },
+   "triggers": {
+    "484c491dc1dee090d740ba077b7d9709": "anchor_morning",
+    "6174916c7e2df8d1b80a88cfbd259d44": "anchor_morning",
+    "f5ab9d8455daf9e2a6c4c443fe0cd19f": "anchor_morning"
+   }
+  }
  }
 ]
