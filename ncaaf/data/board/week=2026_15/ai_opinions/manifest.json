@@ -211,5 +211,76 @@
     "ea19c798fc1f9c5f8c38a3a60be9448f": "line_move: pinnacle totals Over 37.0\u219238.0; line_move: pinnacle totals Under 37.0\u219238.0"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261212T150405Z.parquet",
+  "sha256": "8b2aa2d32a620ea030d73e120b38a9c0298e6d00ffaa6eb2f240ecf950e419bf",
+  "logged_utc": "2026-12-12T15:04:05.077580+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 2,
+  "oldest_source_age_min": 3.9,
+  "first_kickoff_utc": "2026-12-12T20:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"ea19c798fc1f9c5f8c38a3a60be9448f\": \"d864df3700d0118f\"}",
+   "components": {
+    "ea19c798fc1f9c5f8c38a3a60be9448f": {
+     "pinnacle_h2h": [
+      [
+       "Army Black Knights",
+       0,
+       137
+      ],
+      [
+       "Navy Midshipmen",
+       0,
+       -152
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Army Black Knights",
+       3.0,
+       -109
+      ],
+      [
+       "Navy Midshipmen",
+       -3.0,
+       -104
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       39.0,
+       -104
+      ],
+      [
+       "Under",
+       39.0,
+       -113
+      ]
+     ],
+     "news": [
+      "Army Black Knights vs. Rice Owls: Full Highlights",
+      "Cale Hellums 2 TDs help Army beat Rice 35-17, clin",
+      "Gutierrez rushes for 3 TDs, passes for another in ",
+      "Navy Midshipmen vs. Charlotte 49ers: Full Highligh"
+     ],
+     "kalshi_snap": "snap_20261212T1437Z.parquet"
+    }
+   },
+   "triggers": {
+    "ea19c798fc1f9c5f8c38a3a60be9448f": "anchor_morning"
+   }
+  }
  }
 ]
