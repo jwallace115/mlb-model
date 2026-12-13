@@ -7039,5 +7039,165 @@
    "props": "data_2026_12.parquet",
    "lines": "snap_20261212T150011Z.parquet"
   }
+ },
+ {
+  "file": "ai_opinions_20261213T181703Z.parquet",
+  "sha256": "9e2b9a1b057591478612ccbf9a9fe943cf3a902e8569a4d2a5e04e5dae546495",
+  "logged_utc": "2026-12-13T18:17:03.447594+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 1636.9,
+  "first_kickoff_utc": "2026-12-13T21:05:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"484c491dc1dee090d740ba077b7d9709\": \"47221721f08433bd\"}",
+   "components": {
+    "484c491dc1dee090d740ba077b7d9709": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Las Vegas Raiders",
+       0,
+       -165
+      ],
+      [
+       "Los Angeles Chargers",
+       0,
+       140
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Las Vegas Raiders",
+       -3.0,
+       -115
+      ],
+      [
+       "Los Angeles Chargers",
+       3.0,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       43.0,
+       -115
+      ],
+      [
+       "Under",
+       43.0,
+       -105
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Las Vegas Raiders",
+       0,
+       -166
+      ],
+      [
+       "Los Angeles Chargers",
+       0,
+       146
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Las Vegas Raiders",
+       -3.0,
+       -110
+      ],
+      [
+       "Los Angeles Chargers",
+       3.0,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       43.5,
+       -104
+      ],
+      [
+       "Under",
+       43.5,
+       -112
+      ]
+     ],
+     "inj_Las Vegas Raiders": "102faedc003347bb",
+     "inj_Los Angeles Chargers": "97c99210cceef113",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Behind Fernando Mendoza's first NFL win",
+      "Betting Raiders-Browns: Tips, analysis and top pro",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "DJ Uiagalelei to start for Chargers with Justin He",
+      "DJ Uiagalelei trying to not overthink first NFL st",
+      "Fernando Mendoza credits Tom Brady for his develop",
+      "How active NFL players continue to redefine all-ti",
+      "How has Fernando Mendoza played in his first two s",
+      "Mendoza gets 1st win as NFL quarterback as Raiders",
+      "Mendoza gets first win as the Raiders beat the Bro",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 predictions: Upsets, fantasy sleepers,",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New England Patriots vs. Los Angeles Chargers: Gam",
+      "Patriots-Chargers will be battle of backup QBs for",
+      "Raiders QB Fernando Mendoza leads comeback vs. Bro",
+      "Raiders TE Brock Bowers (ankle) doesn't practice F",
+      "Ranking the top 10 individual offensive performanc",
+      "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shi",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Why Mike Clay feels good about Raiders' upcoming s"
+     ],
+     "kalshi_snap": "snap_20261213T1805Z.parquet"
+    }
+   },
+   "triggers": {
+    "484c491dc1dee090d740ba077b7d9709": "anchor_prekick"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261213T182538Z.parquet",
+  "sha256": "2ec57a635090bd174d3f919426f79d858970bef06875bf2ff5f01b3b2bae38bd",
+  "logged_utc": "2026-12-13T18:25:38.888616+00:00",
+  "rows": 9,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "reader_v3b",
+  "pilot": false,
+  "window": "prekick",
+  "games": 3,
+  "no_view_share": 0.111,
+  "revised_rows": 9,
+  "oldest_source_age_min": 1645.5,
+  "first_kickoff_utc": "2026-12-13T21:05:00Z",
+  "reader_sha256": "a413d38af2157fcb8a04c1d71cbc17a791cdadaa375e6ec3da56b1e616ba6bfd",
+  "inputs": {
+   "props": "data_2026_12.parquet",
+   "lines": "snap_20261212T150011Z.parquet"
+  }
  }
 ]
