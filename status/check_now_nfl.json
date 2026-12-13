@@ -1,12 +1,49 @@
 {
- "started_utc": "2026-12-13T16:47:03.850954+00:00",
- "finished_utc": "2026-12-13T16:49:52.274778+00:00",
+ "started_utc": "2026-12-13T17:17:04.042388+00:00",
+ "finished_utc": "2026-12-13T17:21:35.751303+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "f7fba6b1804e02292ee0ce4738484258",
+   "text": "anchor_close"
+  },
+  {
+   "game": "bec99e2f2b4c80e345731d69ee38d831",
+   "text": "anchor_close"
+  },
+  {
+   "game": "dcc7b377d3b3ec990304612bbef47d3d",
+   "text": "anchor_close"
+  },
+  {
+   "game": "2c6added7199a59f1e9dae8492c29da4",
+   "text": "anchor_close"
+  },
+  {
+   "game": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+   "text": "anchor_close"
+  },
+  {
+   "game": "5185ace33aebc87d39074147940f2fa5",
+   "text": "anchor_close"
+  },
+  {
+   "game": "a31f461ccd92e1072f23ccfae281ae9a",
+   "text": "anchor_close"
+  },
+  {
+   "game": "5dc9cb8fba610d682dc670ae4e7d59f3",
+   "text": "anchor_close"
+  },
+  {
+   "game": "45203f985f8d1567ad19b0617dd267f8",
+   "text": "anchor_close"
+  }
+ ],
+ "games_read": 9,
+ "frozen_file": "ai_opinions_20261213T171704Z.parquet",
+ "spend_usd": 3.6403,
+ "result": "COMPLETE"
 }
