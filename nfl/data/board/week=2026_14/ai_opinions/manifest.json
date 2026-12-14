@@ -8030,5 +8030,134 @@
     "c4877c048defcb80e0ab37c0688f37f6": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261214T004703Z.parquet",
+  "sha256": "ca6dd66e093dcd7ea1fffe486be0392c8b0526e615e6d12f015cf93b82faf0fd",
+  "logged_utc": "2026-12-14T00:47:03.737557+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 2026.9,
+  "first_kickoff_utc": "2026-12-14T01:20:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"c4877c048defcb80e0ab37c0688f37f6\": \"7085ec1a612c7ac2\"}",
+   "components": {
+    "c4877c048defcb80e0ab37c0688f37f6": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Buffalo Bills",
+       0,
+       -140
+      ],
+      [
+       "Green Bay Packers",
+       0,
+       120
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Buffalo Bills",
+       -2.5,
+       -115
+      ],
+      [
+       "Green Bay Packers",
+       2.5,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       51.0,
+       -110
+      ],
+      [
+       "Under",
+       51.0,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Buffalo Bills",
+       0,
+       -141
+      ],
+      [
+       "Green Bay Packers",
+       0,
+       125
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Buffalo Bills",
+       -2.5,
+       -112
+      ],
+      [
+       "Green Bay Packers",
+       2.5,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.5,
+       -109
+      ],
+      [
+       "Under",
+       50.5,
+       -107
+      ]
+     ],
+     "inj_Green Bay Packers": "df28212f6229b396",
+     "inj_Buffalo Bills": "a198cb45fbf2cc06",
+     "news": [
+      "2027 NFL draft order projections for Round 1, chan",
+      "Bills beat Chiefs with clutch Thanksgiving FG",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "How active NFL players continue to redefine all-ti",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "Thanksgiving NFL football had it all: Comebacks, w",
+      "What's missing from Packers' formula for sustained",
+      "Why has Josh Allen been struggling lately?",
+      "Why the Chiefs and Bills can give thanks to 2017 t"
+     ],
+     "kalshi_snap": "snap_20261214T0035Z.parquet"
+    }
+   },
+   "triggers": {
+    "c4877c048defcb80e0ab37c0688f37f6": "anchor_close"
+   }
+  }
  }
 ]
