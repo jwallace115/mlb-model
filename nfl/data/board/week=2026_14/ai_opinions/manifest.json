@@ -8317,5 +8317,163 @@
     "690e2ee2ed5f0875f7cbaecdc51373f5": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261214T221703Z.parquet",
+  "sha256": "008bfa02c5c64f734be7632f3b9b9ba7fb363f814dbf2d2ad324031be4a77479",
+  "logged_utc": "2026-12-14T22:17:03.961995+00:00",
+  "rows": 3,
+  "sport": "nfl",
+  "book": "hardrockbet_fl",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 3,
+  "oldest_source_age_min": 3316.9,
+  "first_kickoff_utc": "2026-12-15T01:15:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "props_file": "/root/mlb-model/data/odds_archive/nfl/props/season=2026/month=12/data_2026_12.parquet",
+   "lines_file": "/root/mlb-model/data/odds_archive/nfl/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"690e2ee2ed5f0875f7cbaecdc51373f5\": \"326d6f6569b47a18\"}",
+   "components": {
+    "690e2ee2ed5f0875f7cbaecdc51373f5": {
+     "hardrockbet_fl_h2h": [
+      [
+       "Jacksonville Jaguars",
+       0,
+       -300
+      ],
+      [
+       "Pittsburgh Steelers",
+       0,
+       250
+      ]
+     ],
+     "hardrockbet_fl_spreads": [
+      [
+       "Jacksonville Jaguars",
+       -6.5,
+       -115
+      ],
+      [
+       "Pittsburgh Steelers",
+       6.5,
+       -105
+      ]
+     ],
+     "hardrockbet_fl_totals": [
+      [
+       "Over",
+       38.5,
+       -110
+      ],
+      [
+       "Under",
+       38.5,
+       -110
+      ]
+     ],
+     "pinnacle_h2h": [
+      [
+       "Jacksonville Jaguars",
+       0,
+       -286
+      ],
+      [
+       "Pittsburgh Steelers",
+       0,
+       240
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville Jaguars",
+       -6.5,
+       -109
+      ],
+      [
+       "Pittsburgh Steelers",
+       6.5,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       38.0,
+       -110
+      ],
+      [
+       "Under",
+       38.0,
+       -106
+      ]
+     ],
+     "inj_Jacksonville Jaguars": "f0d9b7cbda8de6d8",
+     "inj_Pittsburgh Steelers": "f5bde9486bf8354b",
+     "news": [
+      "11 NFL teams that might need a new QB in 2027: Sea",
+      "2027 NFL draft order projections for Round 1, chan",
+      "2027 NFL free agency: Early top-25 list, plus pred",
+      "Aaron Rodgers has no suitors; sources detail QB's ",
+      "Chris Rodriguez scores 3 TDs, and Jaguars beat Tit",
+      "Countdown to Super Bowl LXI: Top-10 lists, project",
+      "Denver Broncos vs. Pittsburgh Steelers: Game Highl",
+      "Does Aaron Rodgers deserve credit for calling out ",
+      "Does Mike McCarthy still have players' backing in ",
+      "How active NFL players continue to redefine all-ti",
+      "How the Aaron Rodgers-Mike McCarthy reunion implod",
+      "Inspired Steelers move on from Rodgers' exit with ",
+      "Jaguars LT Walker Little, CB Jarrian Jones to miss",
+      "Jaguars WR Parker Washington (shoulder) is 'week-t",
+      "Jaguars lose three more key players in win over Ti",
+      "Jaguars' Parker Washington, Bhayshul Tuten both ou",
+      "Josh Hines-Allen had his most impactful game of th",
+      "Judging overreactions to NFL Week 12: Could the Te",
+      "Mike McCarthy has no concern that he has 'lost the",
+      "Mike McCarthy says he's not worried about losing S",
+      "NFL Power Rankings: Stacking all 32 teams for Week",
+      "NFL Week 12 arrivals: Bryce Young leads arrivals a",
+      "NFL Week 12 arrivals: Cameron Heyward leads arriva",
+      "NFL Week 12 arrivals: Fernando Mendoza leads arriv",
+      "NFL Week 12 arrivals: Stefon Diggs leads arrivals ",
+      "NFL Week 12 arrivals: Will Anderson Jr. leads arri",
+      "NFL Week 12 betting odds: Lines and totals for eve",
+      "NFL Week 12 preview: Picks, predictions, schedule,",
+      "NFL Week 12 uniforms: Rams debut alternates, Cowbo",
+      "NFL Week 12: Big takeaways, questions and fantasy ",
+      "NFL Week 12: Highlights of Thanksgiving weekend ga",
+      "NFL Week 13 odds for every game: Nine road teams f",
+      "NFL expected to review catch rules again after rec",
+      "New York Giants jab Indianapolis Colts multiple ti",
+      "Panthers poke fun at Buccaneers multiple times aft",
+      "Ranking the top 10 individual offensive performanc",
+      "Rex Ryan questions any team that would sign Aaron ",
+      "Seven things Solak thinks for NFL Week 13: Takes o",
+      "Sources: Jaguars fear starting LT Walker Little wi",
+      "Steelers DT Derrick Harmon headed back to IR with ",
+      "Steelers rally after tumultuous week to grab key B",
+      "Steelers' confidence in QB Mason Rudolph born from",
+      "Steelers, fueled by jabs over Aaron Rodgers drama,",
+      "Super Bowl LXI odds: All 32 teams' odds to win the",
+      "T.J. Watt breaks down tumultuous week with Steeler",
+      "Tennessee Titans vs. Jacksonville Jaguars: Game Hi",
+      "Tracking Jaguars CB/WR Travis Hunter's 2026 season",
+      "Week 12 NFL highlights: Best plays, moments, touch",
+      "Week-by-week tracker of Aaron Rodgers' final seaso",
+      "What will Jaguars do with Parker Washington out we",
+      "Why Josh Cameron should expect more playing time t",
+      "Why Stephen A.'s takeaway for Steelers is misery a"
+     ],
+     "kalshi_snap": "snap_20261214T2205Z.parquet"
+    }
+   },
+   "triggers": {
+    "690e2ee2ed5f0875f7cbaecdc51373f5": "anchor_prekick"
+   }
+  }
  }
 ]
