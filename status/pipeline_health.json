@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-14T14:47:01.755615+00:00",
+ "generated_utc": "2026-12-14T15:17:01.499225+00:00",
  "counts": {
   "ERRORING": 6,
   "SILENT": 3,
-  "QUIET": 32,
-  "FIRING": 11,
+  "QUIET": 31,
+  "FIRING": 12,
   "OFF": 1
  },
  "feeds": [
@@ -16,12 +16,12 @@
    "schedule": [
     "*/15 14-23,0-3 * * *"
    ],
-   "last_due_utc": "2026-12-14T14:15:00+00:00",
+   "last_due_utc": "2026-12-14T14:45:00+00:00",
    "newest_file": "data/odds_archive/baseball_mlb/line_history/season=2026/snap_20261029T031502Z.parquet",
    "newest_utc": "2026-10-29T03:15:02+00:00",
-   "age_min": 66932,
+   "age_min": 66962,
    "log": "/root/logs/capture_mlb.log",
-   "log_last_line": "2026-12-14 14:45:04,805 [ERROR] FAILED sports: baseball_mlb \u2014 exiting 1",
+   "log_last_line": "2026-12-14 15:15:03,948 [ERROR] FAILED sports: baseball_mlb \u2014 exiting 1",
    "push": "OK",
    "status": "ERRORING",
    "note": "data capture only; no MLB signals until 2027"
@@ -36,12 +36,12 @@
     "30 15 * * *",
     "0 22 * * *"
    ],
-   "last_due_utc": "2026-12-14T14:00:00+00:00",
+   "last_due_utc": "2026-12-14T14:30:00+00:00",
    "newest_file": "data/odds_archive/nba/line_history/season=2026/snap_20261212T143006Z.parquet",
    "newest_utc": "2026-12-12T14:30:06+00:00",
-   "age_min": 2897,
+   "age_min": 2927,
    "log": "/root/logs/capture_football.log",
-   "log_last_line": "2026-12-14 14:30:08,737 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
+   "log_last_line": "2026-12-14 15:00:14,955 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
    "push": "OK",
    "status": "ERRORING",
    "note": ""
@@ -55,12 +55,12 @@
     "*/30 14-23,0-5 * * *",
     "0 12,13 * * 0"
    ],
-   "last_due_utc": "2026-12-14T14:00:00+00:00",
+   "last_due_utc": "2026-12-14T14:30:00+00:00",
    "newest_file": "data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
    "newest_utc": "2026-12-12T15:00:11+00:00",
-   "age_min": 2867,
+   "age_min": 2897,
    "log": "/root/logs/capture_football.log",
-   "log_last_line": "2026-12-14 14:30:08,737 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
+   "log_last_line": "2026-12-14 15:00:14,955 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
    "push": "OK",
    "status": "ERRORING",
    "note": ""
@@ -74,12 +74,12 @@
     "*/30 14-23,0-5 * * *",
     "0 12,13 * * 0"
    ],
-   "last_due_utc": "2026-12-14T14:00:00+00:00",
+   "last_due_utc": "2026-12-14T14:30:00+00:00",
    "newest_file": "data/odds_archive/nfl/line_history/season=2026/snap_20261212T150011Z.parquet",
    "newest_utc": "2026-12-12T15:00:11+00:00",
-   "age_min": 2867,
+   "age_min": 2897,
    "log": "/root/logs/capture_football.log",
-   "log_last_line": "2026-12-14 14:30:08,737 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
+   "log_last_line": "2026-12-14 15:00:14,955 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
    "push": "OK",
    "status": "ERRORING",
    "note": ""
@@ -93,12 +93,12 @@
     "*/30 14-23,0-5 * * *",
     "0 12,13 * * 0"
    ],
-   "last_due_utc": "2026-12-14T14:00:00+00:00",
+   "last_due_utc": "2026-12-14T14:30:00+00:00",
    "newest_file": "data/odds_archive/nfl/line_history/season=2026/snap_20261212T150011Z.parquet",
    "newest_utc": "2026-12-12T15:00:11+00:00",
-   "age_min": 2867,
+   "age_min": 2897,
    "log": "/root/logs/capture_football.log",
-   "log_last_line": "2026-12-14 14:30:08,737 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
+   "log_last_line": "2026-12-14 15:00:14,955 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
    "push": "OK",
    "status": "ERRORING",
    "note": ""
@@ -112,12 +112,12 @@
     "*/30 14-23,0-5 * * *",
     "0 12,13 * * 0"
    ],
-   "last_due_utc": "2026-12-14T14:00:00+00:00",
+   "last_due_utc": "2026-12-14T14:30:00+00:00",
    "newest_file": "data/odds_archive/nhl/line_history/season=2026/snap_20261212T150011Z.parquet",
    "newest_utc": "2026-12-12T15:00:11+00:00",
-   "age_min": 2867,
+   "age_min": 2897,
    "log": "/root/logs/capture_football.log",
-   "log_last_line": "2026-12-14 14:30:08,737 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
+   "log_last_line": "2026-12-14 15:00:14,955 [ERROR] FAILED sports: americanfootball_nfl, americanfootball_ncaaf, icehockey_nhl, basketball_nba \u2014 exiting 1",
    "push": "OK",
    "status": "ERRORING",
    "note": ""
@@ -130,10 +130,10 @@
    "schedule": [
     "every 15 min"
    ],
-   "last_due_utc": "2026-12-14T13:32:01.755615+00:00",
+   "last_due_utc": "2026-12-14T14:02:01.499225+00:00",
    "newest_file": "data/injury_archive/nba/season=2026/espn/injuries_20261105T224505Z.json.gz",
    "newest_utc": "2026-11-05T22:45:05+00:00",
-   "age_min": 55682,
+   "age_min": 55712,
    "log": null,
    "log_last_line": null,
    "push": "OK",
@@ -148,10 +148,10 @@
    "schedule": [
     "every 1440 min"
    ],
-   "last_due_utc": "2026-12-14T10:47:01.755615+00:00",
+   "last_due_utc": "2026-12-14T11:17:01.499225+00:00",
    "newest_file": "nba_results.json",
    "newest_utc": "2026-11-05T22:03:11.076077+00:00",
-   "age_min": 55724,
+   "age_min": 55754,
    "log": null,
    "log_last_line": null,
    "push": "OK",
@@ -170,7 +170,7 @@
    "last_due_utc": "2026-12-14T12:30:00+00:00",
    "newest_file": "data/injury_archive/nfl/season=2026/injuries_20261202T1230Z.json.gz",
    "newest_utc": "2026-12-02T12:30:00+00:00",
-   "age_min": 17417,
+   "age_min": 17447,
    "log": "/root/mlb-model/logs/espn_nfl_status.log",
    "log_last_line": "HALT: injuries endpoint HTTP 403",
    "push": "OK",
@@ -185,7 +185,7 @@
    "schedule": [
     "45 * * * *"
    ],
-   "last_due_utc": "2026-12-14T13:45:00+00:00",
+   "last_due_utc": "2026-12-14T14:45:00+00:00",
    "newest_file": null,
    "newest_utc": null,
    "age_min": null,
@@ -460,7 +460,7 @@
     "5 22 * * 5",
     "3-59/15 * * * *"
    ],
-   "last_due_utc": "2026-12-14T14:18:00+00:00",
+   "last_due_utc": "2026-12-14T14:48:00+00:00",
    "newest_file": null,
    "newest_utc": null,
    "age_min": null,
@@ -481,7 +481,7 @@
     "7 22 * * 6",
     "8-59/15 * * * *"
    ],
-   "last_due_utc": "2026-12-14T14:23:00+00:00",
+   "last_due_utc": "2026-12-14T14:53:00+00:00",
    "newest_file": null,
    "newest_utc": null,
    "age_min": null,
@@ -535,12 +535,12 @@
    "schedule": [
     "4,19,34,49 * * * *"
    ],
-   "last_due_utc": "2026-12-14T14:19:00+00:00",
+   "last_due_utc": "2026-12-14T14:49:00+00:00",
    "newest_file": null,
    "newest_utc": null,
    "age_min": null,
    "log": "/root/logs/window_watch_ncaaf.log",
-   "log_last_line": "cadence: quiet (nearest kick 31.9h, last sweep 90min)",
+   "log_last_line": "odds credits: {'remaining': 2221119, 'updated_utc': '2026-11-30T15:03:06.014403+00:00', 'used_today': {'2026-10-23': 1010, '2026-10-24': 4040, '2026-10-25': 740, '2026-10-26': 84, '2026-10-27': 64, '2",
    "push": null,
    "status": "QUIET",
    "note": ""
@@ -553,12 +553,12 @@
    "schedule": [
     "2,17,32,47 * * * *"
    ],
-   "last_due_utc": "2026-12-14T14:17:00+00:00",
+   "last_due_utc": "2026-12-14T14:47:00+00:00",
    "newest_file": null,
    "newest_utc": null,
    "age_min": null,
    "log": "/root/logs/window_watch_nfl.log",
-   "log_last_line": "cadence: quiet (nearest kick 10.7h, last sweep 60min)",
+   "log_last_line": "cadence: quiet (nearest kick 10.0h, last sweep 15min)",
    "push": null,
    "status": "QUIET",
    "note": ""
@@ -575,7 +575,7 @@
    "last_due_utc": "2026-12-13T22:00:00+00:00",
    "newest_file": "data/odds_archive/nba/event_markets/season=2026/snap_20261205T220009Z.parquet",
    "newest_utc": "2026-12-05T22:00:09+00:00",
-   "age_min": 12527,
+   "age_min": 12557,
    "log": "/root/mlb-model/logs/nba_event_markets.log",
    "log_last_line": "HALT: no markets discovered (after exclusions)",
    "push": "OK",
@@ -593,7 +593,7 @@
    "last_due_utc": "2026-12-14T12:20:00+00:00",
    "newest_file": "data/news_archive/ncaaf/season=2026/news_20261202T1220Z.json.gz",
    "newest_utc": "2026-12-02T12:20:00+00:00",
-   "age_min": 17427,
+   "age_min": 17457,
    "log": "/root/mlb-model/logs/espn_ncaaf_news.log",
    "log_last_line": "HALT: 146/146 teams failed (100% > 5%) \u2014 writing nothing",
    "push": "OK",
@@ -613,7 +613,7 @@
    "last_due_utc": "2026-12-12T13:00:00+00:00",
    "newest_file": "data/odds_archive/ncaaf/event_markets/season=2026/snap_20261205T130005Z.parquet",
    "newest_utc": "2026-12-05T13:00:05+00:00",
-   "age_min": 13067,
+   "age_min": 13097,
    "log": "/root/mlb-model/logs/ncaaf_event_markets.log",
    "log_last_line": "HALT: remaining 79 - cost 24 = 55 < 3000",
    "push": "OK",
@@ -631,7 +631,7 @@
    "last_due_utc": "2026-12-14T12:10:00+00:00",
    "newest_file": "data/news_archive/nfl/season=2026/news_20261202T1210Z.json.gz",
    "newest_utc": "2026-12-02T12:10:00+00:00",
-   "age_min": 17437,
+   "age_min": 17467,
    "log": "/root/mlb-model/logs/espn_nfl_news.log",
    "log_last_line": "HALT: 32/32 teams failed (100% > 5%) \u2014 writing nothing",
    "push": "OK",
@@ -659,7 +659,7 @@
    "last_due_utc": "2026-12-13T23:15:00+00:00",
    "newest_file": "data/odds_archive/nfl/event_markets/season=2026/snap_20261205T140010Z.parquet",
    "newest_utc": "2026-12-05T14:00:10+00:00",
-   "age_min": 13007,
+   "age_min": 13037,
    "log": "/root/mlb-model/logs/nfl_event_markets.log",
    "log_last_line": "HALT: no markets discovered (after exclusions)",
    "push": "OK",
@@ -687,7 +687,7 @@
    "last_due_utc": "2026-12-13T23:15:00+00:00",
    "newest_file": "data/odds_archive/nfl/props/season=2026/month=12/data_2026_12_mac.parquet",
    "newest_utc": "2026-11-30T14:48:16.917643+00:00",
-   "age_min": 20159,
+   "age_min": 20189,
    "log": "/root/mlb-model/logs/props_capture.log",
    "log_last_line": "HALT: remaining 0 - cost 10 = -10 < 3000",
    "push": "OK",
@@ -707,7 +707,7 @@
    "last_due_utc": "2026-12-14T11:00:00+00:00",
    "newest_file": "nhl/nhl_decisions.parquet",
    "newest_utc": "2026-12-13T11:00:21.322003+00:00",
-   "age_min": 1667,
+   "age_min": 1697,
    "log": "/root/logs/nhl_morning.log",
    "log_last_line": "No qualified signals \u2014 nhl_decisions.parquet unchanged",
    "push": "OK",
@@ -728,9 +728,9 @@
    "last_due_utc": "2026-12-14T01:15:00+00:00",
    "newest_file": "data/odds_archive/nhl/event_markets/season=2026/snap_20261205T150011Z.parquet",
    "newest_utc": "2026-12-05T15:00:11+00:00",
-   "age_min": 12947,
+   "age_min": 12977,
    "log": "/root/mlb-model/logs/nhl_event_markets.log",
-   "log_last_line": "No events in window",
+   "log_last_line": "HALT: no markets discovered (after exclusions)",
    "push": "OK",
    "status": "QUIET",
    "note": ""
@@ -749,24 +749,6 @@
    "age_min": null,
    "log": "/root/logs/pick_layers.log",
    "log_last_line": "built 0 / exists 3",
-   "push": null,
-   "status": "QUIET",
-   "note": ""
-  },
-  {
-   "id": "picks_adapters",
-   "label": "Picks ledger adapters",
-   "sport": "Ops",
-   "host": "VM",
-   "schedule": [
-    "20 * * * *"
-   ],
-   "last_due_utc": "2026-12-14T14:20:00+00:00",
-   "newest_file": "/root/private/ledger/picks.jsonl",
-   "newest_utc": "2026-12-14T10:31:13.220081+00:00",
-   "age_min": 256,
-   "log": "/root/logs/picks_adapters.log",
-   "log_last_line": "files read: 604 pick_source files, 436 NFL AI opinion files, 0 site ticket files",
    "push": null,
    "status": "QUIET",
    "note": ""
@@ -800,7 +782,7 @@
    "last_due_utc": "2026-12-14T06:10:00+00:00",
    "newest_file": "status/history_spender.json",
    "newest_utc": "2026-12-14T06:10:08.375493+00:00",
-   "age_min": 517,
+   "age_min": 547,
    "log": "/root/logs/history_spender.log",
    "log_last_line": "done: reserve reached (remaining 0 <= reserve 194000) | spent 0 in 0 calls",
    "push": "OK",
@@ -816,11 +798,11 @@
     "0 */3 * * *"
    ],
    "last_due_utc": "2026-12-14T12:00:00+00:00",
-   "newest_file": "data/weather_archive/nws/forecasts/season=2026/snap_20261214T120010Z.parquet",
-   "newest_utc": "2026-12-14T12:00:10+00:00",
-   "age_min": 167,
+   "newest_file": "data/weather_archive/nws/forecasts/season=2026/snap_20261214T150012Z.parquet",
+   "newest_utc": "2026-12-14T15:00:12+00:00",
+   "age_min": 17,
    "log": "/root/logs/nws_capture.log",
-   "log_last_line": "2026-12-14 12:03:06,206 [INFO] APPEND-ONLY: this snapshot is part of the tape. Never overwrite it.",
+   "log_last_line": "2026-12-14 15:02:22,919 [INFO] APPEND-ONLY: this snapshot is part of the tape. Never overwrite it.",
    "push": "OK",
    "status": "FIRING",
    "note": ""
@@ -839,11 +821,11 @@
     "7 0,3,6,9,12,15,18,21 * * 1-4"
    ],
    "last_due_utc": "2026-12-14T12:07:00+00:00",
-   "newest_file": "data/odds_archive/kalshi/ncaaf/season=2026/snap_20261214T1207Z.parquet",
-   "newest_utc": "2026-12-14T12:07:00+00:00",
-   "age_min": 160,
+   "newest_file": "data/odds_archive/kalshi/ncaaf/season=2026/snap_20261214T1507Z.parquet",
+   "newest_utc": "2026-12-14T15:07:00+00:00",
+   "age_min": 10,
    "log": "/root/mlb-model/logs/kalshi_ncaaf.log",
-   "log_last_line": "elapsed: 0.7s",
+   "log_last_line": "elapsed: 1.2s",
    "push": "OK",
    "status": "FIRING",
    "note": ""
@@ -856,12 +838,12 @@
    "schedule": [
     "5,35 0-5,14-23 * * *"
    ],
-   "last_due_utc": "2026-12-14T14:05:00+00:00",
-   "newest_file": "data/odds_archive/kalshi/nfl/season=2026/snap_20261214T1435Z.parquet",
-   "newest_utc": "2026-12-14T14:35:00+00:00",
+   "last_due_utc": "2026-12-14T14:35:00+00:00",
+   "newest_file": "data/odds_archive/kalshi/nfl/season=2026/snap_20261214T1505Z.parquet",
+   "newest_utc": "2026-12-14T15:05:00+00:00",
    "age_min": 12,
    "log": "/root/mlb-model/logs/kalshi_nfl.log",
-   "log_last_line": "elapsed: 0.4s",
+   "log_last_line": "elapsed: 1.4s",
    "push": "OK",
    "status": "FIRING",
    "note": ""
@@ -877,7 +859,7 @@
    "last_due_utc": "2026-12-14T09:30:00+00:00",
    "newest_file": "data/results_archive/nfl/schedules_2026_20261214T093007Z.parquet",
    "newest_utc": "2026-12-14T09:30:07+00:00",
-   "age_min": 317,
+   "age_min": 347,
    "log": "/root/logs/nfl_results.log",
    "log_last_line": "wrote /root/mlb-model/data/results_archive/nfl/schedules_2026_20261214T093007Z.parquet (272 rows, 207 completed)",
    "push": "OK",
@@ -895,7 +877,7 @@
    "last_due_utc": "2026-12-14T09:00:00+00:00",
    "newest_file": "data/depth_archive/nfl/season=2026/nflverse_depth_delta_20261214T0901Z.parquet",
    "newest_utc": "2026-12-14T09:01:00+00:00",
-   "age_min": 346,
+   "age_min": 376,
    "log": "/root/mlb-model/logs/nflverse_refresh.log",
    "log_last_line": "archived: nflverse_rosters_weekly_20261214T0900Z.parquet (4327116 bytes)",
    "push": "OK",
@@ -913,12 +895,30 @@
    "last_due_utc": "2026-12-07T15:40:00+00:00",
    "newest_file": "nfl/data/own/forward/week=2026_14.parquet",
    "newest_utc": "2026-12-07T17:18:26.430798+00:00",
-   "age_min": 9929,
+   "age_min": 9959,
    "log": null,
    "log_last_line": null,
    "push": "OK",
    "status": "FIRING",
    "note": "Runs Monday noon ET via shared/on_monday.sh. 18-min sim; file expected by 12:25 ET. File missing by 12:30 ET = red."
+  },
+  {
+   "id": "picks_adapters",
+   "label": "Picks ledger adapters",
+   "sport": "Ops",
+   "host": "VM",
+   "schedule": [
+    "20 * * * *"
+   ],
+   "last_due_utc": "2026-12-14T14:20:00+00:00",
+   "newest_file": "/root/private/ledger/picks.jsonl",
+   "newest_utc": "2026-12-14T15:12:20.160350+00:00",
+   "age_min": 5,
+   "log": "/root/logs/picks_adapters.log",
+   "log_last_line": "files read: 604 pick_source files, 436 NFL AI opinion files, 0 site ticket files",
+   "push": null,
+   "status": "FIRING",
+   "note": ""
   },
   {
    "id": "picks_backup",
@@ -931,7 +931,7 @@
    "last_due_utc": "2026-12-14T05:35:00+00:00",
    "newest_file": "/root/private/ledger_backup/picks_20261214T053501Z.jsonl.gz",
    "newest_utc": "2026-12-14T05:35:02.936496+00:00",
-   "age_min": 552,
+   "age_min": 582,
    "log": "/root/logs/picks_backup.log",
    "log_last_line": "backed up picks.jsonl -> picks_20261214T053501Z.jsonl.gz (30 kept)",
    "push": null,
@@ -948,8 +948,8 @@
    ],
    "last_due_utc": "2026-12-14T10:10:00+00:00",
    "newest_file": "/root/private/ledger/picks.jsonl",
-   "newest_utc": "2026-12-14T10:31:13.220081+00:00",
-   "age_min": 256,
+   "newest_utc": "2026-12-14T15:12:20.160350+00:00",
+   "age_min": 5,
    "log": "/root/logs/picks_grader.log",
    "log_last_line": "W          88",
    "push": null,
@@ -964,12 +964,12 @@
    "schedule": [
     "2-59/15 * * * *"
    ],
-   "last_due_utc": "2026-12-14T14:17:00+00:00",
+   "last_due_utc": "2026-12-14T14:47:00+00:00",
    "newest_file": "status/pipeline_health.json",
-   "newest_utc": "2026-12-14T14:32:07.588802+00:00",
+   "newest_utc": "2026-12-14T15:02:12.266649+00:00",
    "age_min": 15,
    "log": "/root/logs/pipeline_health.log",
-   "log_last_line": "pipeline_health 2026-12-14T14:32:01.438228+00:00  {'ERRORING': 6, 'SILENT': 3, 'QUIET': 32, 'FIRING': 11, 'OFF': 1}  problems={'ERRORING': 6, 'SILENT': 3}",
+   "log_last_line": "pipeline_health 2026-12-14T15:02:02.308373+00:00  {'ERRORING': 6, 'SILENT': 3, 'QUIET': 32, 'FIRING': 11, 'OFF': 1}  problems={'ERRORING': 6, 'SILENT': 3}",
    "push": "OK",
    "status": "FIRING",
    "note": ""
@@ -982,12 +982,12 @@
    "schedule": [
     "4-59/5 * * * *"
    ],
-   "last_due_utc": "2026-12-14T14:24:00+00:00",
+   "last_due_utc": "2026-12-14T14:54:00+00:00",
    "newest_file": "/var/www/iamnotuncertain/index.html",
-   "newest_utc": "2026-12-14T14:44:13.150197+00:00",
+   "newest_utc": "2026-12-14T15:14:14.466986+00:00",
    "age_min": 3,
    "log": "/root/logs/site_build.log",
-   "log_last_line": "site built 2026-12-14 14:44Z -> /var/www/iamnotuncertain: archive.html, forward.html, health.html, index.html, nba.html, ncaaf.html, nfl.html, nhl.html, signal-nhl_aligned.html, today.html, tracking.h",
+   "log_last_line": "site built 2026-12-14 15:14Z -> /var/www/iamnotuncertain: archive.html, forward.html, health.html, index.html, nba.html, ncaaf.html, nfl.html, nhl.html, signal-nhl_aligned.html, today.html, tracking.h",
    "push": "LOCAL_ONLY",
    "status": "FIRING",
    "note": ""
@@ -1003,7 +1003,7 @@
    "last_due_utc": "2026-12-13T15:00:00+00:00",
    "newest_file": "data/odds_archive/baseball_mlb/event_markets/season=2026/snap_20261028T150012Z.parquet",
    "newest_utc": "2026-10-28T15:00:12+00:00",
-   "age_min": 67667,
+   "age_min": 67697,
    "log": "/root/mlb-model/logs/mlb_event_markets.log",
    "log_last_line": "No events in window",
    "push": "OK",
@@ -1099,13 +1099,13 @@
  ],
  "vm": {
   "ram_total_mb": 1967,
-  "ram_available_mb": 1446,
-  "swap_used_mb": 121,
+  "ram_available_mb": 1501,
+  "swap_used_mb": 131,
   "disk_used_gb": 29.3,
   "disk_total_gb": 50.9
  },
  "push_daemon": {
-  "last_ok_utc": "2026-12-14T14:30:01+00:00",
+  "last_ok_utc": "2026-12-14T15:00:01+00:00",
   "failures_24h": 0
  },
  "credits": null
