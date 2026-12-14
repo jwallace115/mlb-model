@@ -1,0 +1,73 @@
+[
+ {
+  "file": "ai_opinions_20261214T001905Z.parquet",
+  "sha256": "f2aba153f14d7801cd94b873f4ae62079ab3a798bcf52ca04698f0c9fa3d157a",
+  "logged_utc": "2026-12-14T00:19:05.317391+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 1998.9,
+  "first_kickoff_utc": "2026-12-15T22:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"2b9c57781640f89a366cb84deb8ca152\": \"5ba91fd4de1845fe\"}",
+   "components": {
+    "2b9c57781640f89a366cb84deb8ca152": {
+     "pinnacle_h2h": [
+      [
+       "Kennesaw State Owls",
+       0,
+       214
+      ],
+      [
+       "Tulsa Golden Hurricane",
+       0,
+       -244
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Kennesaw State Owls",
+       6.5,
+       -107
+      ],
+      [
+       "Tulsa Golden Hurricane",
+       -6.5,
+       -109
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.5,
+       -111
+      ],
+      [
+       "Under",
+       53.5,
+       -105
+      ]
+     ],
+     "news": [
+      "Gary's 11-yard TD makes Kennesaw State bowl-eligib",
+      "Kennesaw State Owls vs. Western Kentucky Hilltoppe",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full "
+     ],
+     "kalshi_snap": "snap_20261214T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "2b9c57781640f89a366cb84deb8ca152": "anchor_morning"
+   }
+  }
+ }
+]
