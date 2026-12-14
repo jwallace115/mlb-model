@@ -1,0 +1,114 @@
+{
+  "game_id": "2026_14_HOU_WAS",
+  "week": 14,
+  "home": "WAS",
+  "away": "HOU",
+  "final_score": {
+    "home": 22,
+    "away": 19
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 22,
+        "away": 19
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 22,
+        "away": 19
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": true
+  },
+  "volume": {
+    "home": {
+      "plays": 56,
+      "dropbacks": 20,
+      "rush_attempts": 36,
+      "pass_rate": 0.35714285714285715,
+      "run_rate": 0.6428571428571428,
+      "pass_oe": -10.48608770860093
+    },
+    "away": {
+      "plays": 79,
+      "dropbacks": 52,
+      "rush_attempts": 27,
+      "pass_rate": 0.6582278481012658,
+      "run_rate": 0.3417721518987342,
+      "pass_oe": 4.582847044410475
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 5,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.Croskey-Merritt",
+      "team": "WAS",
+      "quarter": 1,
+      "play_id": 478,
+      "desc": "(6:31) 22-J.Croskey-Merritt up the middle to HOU 44 for 5 yards (39-H.To'oTo'o; 6-R.Blankenship). WAS-6-D.Brown was injured during the play."
+    },
+    {
+      "player": "J.Daniels",
+      "team": "WAS",
+      "quarter": 1,
+      "play_id": 707,
+      "desc": "(2:17) (Shotgun) 5-J.Daniels Aborted. 63-L.Patrick FUMBLES at HOU 21, recovered by WAS-5-J.Daniels at HOU 20. WAS-76-S.Cosmi was injured during the play."
+    },
+    {
+      "player": "M.Klein",
+      "team": "HOU",
+      "quarter": 3,
+      "play_id": 2086,
+      "desc": "(13:16) 7-C.Stroud pass short left to 83-M.Klein to HOU 27 for 1 yard (45-K.Chaisson). HOU-83-M.Klein was injured during the play."
+    },
+    {
+      "player": "T.Way",
+      "team": "WAS",
+      "quarter": 4,
+      "play_id": 2989,
+      "desc": "(12:01) 10-T.Way punts 44 yards to HOU 48, Center-69-T.Ott. 88-N.Remigio to WAS 37 for 15 yards (80-C.Yankoff). WAS-18-T.Owens was injured during the play."
+    },
+    {
+      "player": "W.Marks",
+      "team": "HOU",
+      "quarter": 4,
+      "play_id": 3084,
+      "desc": "(11:10) (Shotgun) 4-W.Marks up the middle to WAS 9 for 6 yards (39-J.Reaves; 91-D.Wise). WAS-39-J.Reaves was injured during the play. HOU-69-E.Ingram was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

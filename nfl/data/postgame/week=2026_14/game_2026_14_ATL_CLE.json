@@ -1,0 +1,86 @@
+{
+  "game_id": "2026_14_ATL_CLE",
+  "week": 14,
+  "home": "CLE",
+  "away": "ATL",
+  "final_score": {
+    "home": 27,
+    "away": 13
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 173,
+      "plays_leading_14": 173,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 27,
+        "away": 13
+      },
+      "garbage_time_plays": 32
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 173,
+      "plays_trailing_14": 173,
+      "halftime_score": {
+        "home": 27,
+        "away": 13
+      },
+      "garbage_time_plays": 32
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 72,
+      "dropbacks": 34,
+      "rush_attempts": 38,
+      "pass_rate": 0.4722222222222222,
+      "run_rate": 0.5277777777777778,
+      "pass_oe": 3.0233872977838123
+    },
+    "away": {
+      "plays": 50,
+      "dropbacks": 42,
+      "rush_attempts": 8,
+      "pass_rate": 0.84,
+      "run_rate": 0.16000000000000003,
+      "pass_oe": 3.5925995972421436
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 2
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.Jeudy",
+      "team": "CLE",
+      "quarter": 3,
+      "play_id": 2655,
+      "desc": "(2:57) (Shotgun) 2-S.Sanders pass short left to 3-J.Jeudy to CLE 30 for 8 yards (26-C.Henderson). ATL-56-H.Perkins was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

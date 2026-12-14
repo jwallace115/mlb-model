@@ -1,0 +1,93 @@
+{
+  "game_id": "2026_14_NYG_SEA",
+  "week": 14,
+  "home": "SEA",
+  "away": "NYG",
+  "final_score": {
+    "home": 38,
+    "away": 10
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 162,
+      "plays_leading_14": 162,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 38,
+        "away": 10
+      },
+      "garbage_time_plays": 37
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 162,
+      "plays_trailing_14": 162,
+      "halftime_score": {
+        "home": 38,
+        "away": 10
+      },
+      "garbage_time_plays": 37
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 51,
+      "dropbacks": 21,
+      "rush_attempts": 30,
+      "pass_rate": 0.4117647058823529,
+      "run_rate": 0.5882352941176471,
+      "pass_oe": -10.22250171677739
+    },
+    "away": {
+      "plays": 61,
+      "dropbacks": 37,
+      "rush_attempts": 24,
+      "pass_rate": 0.6065573770491803,
+      "run_rate": 0.39344262295081966,
+      "pass_oe": -0.9560364140914037
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 7,
+      "touchdowns": 4
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.McCarthy",
+      "team": "NYG",
+      "quarter": 2,
+      "play_id": 1377,
+      "desc": "(7:02) (Shotgun) 18-J.McCarthy sacked at SEA 29 for -7 yards (20-J.Love). NYG-72-J.Eluemunor was injured during the play."
+    },
+    {
+      "player": "J.McCarthy",
+      "team": "NYG",
+      "quarter": 4,
+      "play_id": 3070,
+      "desc": "(15:00) (Shotgun) 18-J.McCarthy pass incomplete deep left to 1-M.Nabers (39-T.Okada). SEA-39-T.Okada was injured during the play. PENALTY on SEA-56-D.Fowler, Roughing the Passer, 15 yards, enforced at"
+    }
+  ],
+  "ftn": "not covered"
+}

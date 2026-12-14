@@ -1,0 +1,121 @@
+{
+  "game_id": "2026_14_BUF_GB",
+  "week": 14,
+  "home": "GB",
+  "away": "BUF",
+  "final_score": {
+    "home": 37,
+    "away": 40
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 37,
+        "away": 40
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 37,
+        "away": 40
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 61,
+      "dropbacks": 35,
+      "rush_attempts": 26,
+      "pass_rate": 0.5737704918032787,
+      "run_rate": 0.42622950819672134,
+      "pass_oe": 3.4721478098823177
+    },
+    "away": {
+      "plays": 62,
+      "dropbacks": 34,
+      "rush_attempts": 28,
+      "pass_rate": 0.5483870967741935,
+      "run_rate": 0.4516129032258065,
+      "pass_oe": 0.2544620403876671
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 1,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 6,
+      "touchdowns": 3
+    },
+    "away": {
+      "trips": 6,
+      "touchdowns": 5
+    }
+  },
+  "injuries": [
+    {
+      "player": "D.Moore",
+      "team": "BUF",
+      "quarter": 1,
+      "play_id": 62,
+      "desc": "(14:55) (Shotgun) 2-D.Moore left end to BUF 43 for -4 yards (2-B.Cisse). FUMBLES (2-B.Cisse), RECOVERED by GB-1-M.Parsons at BUF 39. GB-2-B.Cisse was injured during the play. The fumble was assisted b"
+    },
+    {
+      "player": "T.Kraft",
+      "team": "GB",
+      "quarter": 1,
+      "play_id": 960,
+      "desc": "(:55) (Shotgun) 10-J.Love pass short right to 85-T.Kraft to BUF 5 for 11 yards (24-C.Bishop). GB-85-T.Kraft was injured during the play."
+    },
+    {
+      "player": "D.Kincaid",
+      "team": "BUF",
+      "quarter": 2,
+      "play_id": 1739,
+      "desc": "(4:40) (Shotgun) 17-J.Allen pass deep middle intended for 86-D.Kincaid INTERCEPTED by 29-X.McKinney [1-M.Parsons] at GB 28. 29-X.McKinney to BUF 49 for 23 yards (10-K.Shakir). BUF-66-C.McGovern was in"
+    },
+    {
+      "player": "S.Williams",
+      "team": "GB",
+      "quarter": 3,
+      "play_id": 2366,
+      "desc": "(14:55) (Shotgun) 83-S.Williams right end to GB 33 for 2 yards (23-D.Alford). BUF-23-D.Alford was injured during the play."
+    },
+    {
+      "player": "C.Watson",
+      "team": "GB",
+      "quarter": 4,
+      "play_id": 3401,
+      "desc": "(11:18) (No Huddle, Shotgun) 10-J.Love pass short right to 9-C.Watson to BUF 32 for 7 yards (47-C.Benford). BUF-47-C.Benford was injured during the play."
+    },
+    {
+      "player": "J.Jacobs",
+      "team": "GB",
+      "quarter": 4,
+      "play_id": 3429,
+      "desc": "(10:42) (Shotgun) 8-J.Jacobs up the middle to BUF 30 for 2 yards (22-A.Hooker). BUF-22-A.Hooker was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

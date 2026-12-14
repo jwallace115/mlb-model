@@ -1,0 +1,93 @@
+{
+  "game_id": "2026_14_TEN_DET",
+  "week": 14,
+  "home": "DET",
+  "away": "TEN",
+  "final_score": {
+    "home": 31,
+    "away": 24
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 173,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 31,
+        "away": 24
+      },
+      "garbage_time_plays": 15
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 173,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 31,
+        "away": 24
+      },
+      "garbage_time_plays": 15
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 65,
+      "dropbacks": 35,
+      "rush_attempts": 30,
+      "pass_rate": 0.5384615384615384,
+      "run_rate": 0.46153846153846156,
+      "pass_oe": 8.071735163147633
+    },
+    "away": {
+      "plays": 68,
+      "dropbacks": 44,
+      "rush_attempts": 24,
+      "pass_rate": 0.6470588235294118,
+      "run_rate": 0.3529411764705882,
+      "pass_oe": -0.45609134523307576
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 5,
+      "touchdowns": 4
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 3
+    }
+  },
+  "injuries": [
+    {
+      "player": "A.St. Brown",
+      "team": "DET",
+      "quarter": 1,
+      "play_id": 250,
+      "desc": "(13:31) 16-J.Goff pass short right to 14-A.St. Brown to DET 46 for 16 yards (18-C.Flott). DET-76-B.Miller was injured during the play."
+    },
+    {
+      "player": "S.Vaki",
+      "team": "DET",
+      "quarter": 3,
+      "play_id": 2545,
+      "desc": "(13:05) 33-S.Vaki up the middle to TEN 44 for 2 yards (53-A.Hill; 99-J.Laulu). DET-33-S.Vaki was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

@@ -1,0 +1,114 @@
+{
+  "game_id": "2026_14_CHI_MIA",
+  "week": 14,
+  "home": "MIA",
+  "away": "CHI",
+  "final_score": {
+    "home": 23,
+    "away": 29
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 23,
+        "away": 29
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 23,
+        "away": 29
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 76,
+      "dropbacks": 46,
+      "rush_attempts": 30,
+      "pass_rate": 0.6052631578947368,
+      "run_rate": 0.39473684210526316,
+      "pass_oe": -10.12868524381989
+    },
+    "away": {
+      "plays": 57,
+      "dropbacks": 26,
+      "rush_attempts": 31,
+      "pass_rate": 0.45614035087719296,
+      "run_rate": 0.543859649122807,
+      "pass_oe": 0.3669851780708494
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "K.Allen",
+      "team": "MIA",
+      "quarter": 2,
+      "play_id": 1537,
+      "desc": "(7:45) (Shotgun) 30-K.Allen up the middle to CHI 38 for 8 yards (21-C.Lewis). CHI-21-C.Lewis was injured during the play."
+    },
+    {
+      "player": "W.Kacmarek",
+      "team": "MIA",
+      "quarter": 3,
+      "play_id": 2226,
+      "desc": "(14:40) (Shotgun) 14-K.McCord pass short left to 89-W.Kacmarek to MIA 17 for 5 yards (94-A.Booker). CHI-12-D.Bush was injured during the play."
+    },
+    {
+      "player": "K.Allen",
+      "team": "MIA",
+      "quarter": 3,
+      "play_id": 2615,
+      "desc": "(10:06) 30-K.Allen right guard to CHI 22 for 3 yards (48-D.Jackson; 44-N.Sewell). CHI-48-D.Jackson was injured during the play."
+    },
+    {
+      "player": "J.Tolbert",
+      "team": "MIA",
+      "quarter": 4,
+      "play_id": 3582,
+      "desc": "(9:30) 14-K.McCord pass deep left to 1-J.Tolbert pushed ob at 50 for 23 yards (24-M.Muhammad). MIA-89-W.Kacmarek was injured during the play."
+    },
+    {
+      "player": "G.Dulcich",
+      "team": "MIA",
+      "quarter": 4,
+      "play_id": 4293,
+      "desc": "(1:29) (Shotgun) 14-K.McCord pass short left to 85-G.Dulcich to CHI 8 for 9 yards (53-T.Edwards). CHI-20-C.Phillips was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

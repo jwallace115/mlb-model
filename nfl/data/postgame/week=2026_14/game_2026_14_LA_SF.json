@@ -1,0 +1,78 @@
+{
+  "game_id": "2026_14_LA_SF",
+  "week": 14,
+  "home": "SF",
+  "away": "LA",
+  "final_score": {
+    "home": 27,
+    "away": 12
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 163,
+      "plays_leading_14": 163,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 27,
+        "away": 12
+      },
+      "garbage_time_plays": 21
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 163,
+      "plays_trailing_14": 163,
+      "halftime_score": {
+        "home": 27,
+        "away": 12
+      },
+      "garbage_time_plays": 21
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 61,
+      "dropbacks": 29,
+      "rush_attempts": 32,
+      "pass_rate": 0.47540983606557374,
+      "run_rate": 0.5245901639344263,
+      "pass_oe": 4.420128333397576
+    },
+    "away": {
+      "plays": 56,
+      "dropbacks": 38,
+      "rush_attempts": 18,
+      "pass_rate": 0.6785714285714286,
+      "run_rate": 0.3214285714285714,
+      "pass_oe": -5.6747512544615795
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 0
+    }
+  },
+  "injuries": [],
+  "ftn": "not covered"
+}

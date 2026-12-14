@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_14_NO_CAR",
+  "week": 14,
+  "home": "CAR",
+  "away": "NO",
+  "final_score": {
+    "home": 52,
+    "away": 35
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 184,
+      "plays_leading_14": 184,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 52,
+        "away": 35
+      },
+      "garbage_time_plays": 13
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 184,
+      "plays_trailing_14": 184,
+      "halftime_score": {
+        "home": 52,
+        "away": 35
+      },
+      "garbage_time_plays": 13
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 74,
+      "dropbacks": 32,
+      "rush_attempts": 42,
+      "pass_rate": 0.43243243243243246,
+      "run_rate": 0.5675675675675675,
+      "pass_oe": -4.2392772992383945
+    },
+    "away": {
+      "plays": 56,
+      "dropbacks": 38,
+      "rush_attempts": 18,
+      "pass_rate": 0.6785714285714286,
+      "run_rate": 0.3214285714285714,
+      "pass_oe": -0.6482769868203572
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 7,
+      "touchdowns": 6
+    },
+    "away": {
+      "trips": 5,
+      "touchdowns": 4
+    }
+  },
+  "injuries": [
+    {
+      "player": "S.Rattler",
+      "team": "NO",
+      "quarter": 2,
+      "play_id": 1581,
+      "desc": "(9:29) (No Huddle, Shotgun) 2-S.Rattler sacked at NO 15 for -5 yards (95-D.Brown). CAR-55-D.Lloyd was injured during the play."
+    },
+    {
+      "player": "R.Fitzgerald",
+      "team": "NO",
+      "quarter": 2,
+      "play_id": 1747,
+      "desc": "10-R.Fitzgerald kicks 62 yards from CAR 35 to NO 3. 85-J.Moreno-Cropper to NO 31 for 28 yards (36-M.DeWalt, 48-T.Incoom). FUMBLES (48-T.Incoom), ball out of bounds at NO 31. NO-85-J.Moreno-Cropper was"
+    },
+    {
+      "player": "D.Vele",
+      "team": "NO",
+      "quarter": 4,
+      "play_id": 3469,
+      "desc": "(12:49) 2-S.Rattler pass short right to 14-D.Vele to CAR 5 for 3 yards (2-M.Jackson). CAR-95-D.Brown was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
