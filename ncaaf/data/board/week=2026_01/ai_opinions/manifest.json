@@ -332,5 +332,170 @@
     "9f52fe1752290861f138520867512ec2": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261215T150405Z.parquet",
+  "sha256": "7ed88e74b83c9665441936e01ccdab41c69593bab51a487c5d4df193c2de3fc7",
+  "logged_utc": "2026-12-15T15:04:05.145008+00:00",
+  "rows": 9,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 3,
+  "no_view_share": 0.667,
+  "revised_rows": 9,
+  "oldest_source_age_min": 4323.9,
+  "first_kickoff_utc": "2026-12-15T22:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"2b9c57781640f89a366cb84deb8ca152\": \"d4eb61c70595ab16\", \"8530fca72fafd8feddc42d15f3300f63\": \"55f8addf39531aa3\", \"9f52fe1752290861f138520867512ec2\": \"e46052484b5df24a\"}",
+   "components": {
+    "2b9c57781640f89a366cb84deb8ca152": {
+     "pinnacle_h2h": [
+      [
+       "Kennesaw State Owls",
+       0,
+       214
+      ],
+      [
+       "Tulsa Golden Hurricane",
+       0,
+       -244
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Kennesaw State Owls",
+       6.5,
+       -107
+      ],
+      [
+       "Tulsa Golden Hurricane",
+       -6.5,
+       -109
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.5,
+       -111
+      ],
+      [
+       "Under",
+       53.5,
+       -105
+      ]
+     ],
+     "news": [
+      "Gary's 11-yard TD makes Kennesaw State bowl-eligib",
+      "Kennesaw State Owls vs. Western Kentucky Hilltoppe",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full "
+     ],
+     "kalshi_snap": "snap_20261215T1507Z.parquet"
+    },
+    "8530fca72fafd8feddc42d15f3300f63": {
+     "pinnacle_h2h": [
+      [
+       "Buffalo Bulls",
+       0,
+       362
+      ],
+      [
+       "North Texas Mean Green",
+       0,
+       -440
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Buffalo Bulls",
+       11.0,
+       100
+      ],
+      [
+       "North Texas Mean Green",
+       -11.0,
+       -117
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       58.0,
+       -103
+      ],
+      [
+       "Under",
+       58.0,
+       -114
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Burch has 130 yards rushing and a TD, Buffalo beat",
+      "North Texas rides emergency QB James Tyre to win, ",
+      "Tyre leads North Texas to 23-8 win over UAB for sp",
+      "UAB Blazers vs. North Texas Mean Green: Full Highl",
+      "Who are the winningest college football coaches of"
+     ],
+     "kalshi_snap": "snap_20261215T1507Z.parquet"
+    },
+    "9f52fe1752290861f138520867512ec2": {
+     "pinnacle_h2h": [
+      [
+       "Fresno State Bulldogs",
+       0,
+       -189
+      ],
+      [
+       "South Alabama Jaguars",
+       0,
+       169
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Fresno State Bulldogs",
+       -4.0,
+       -108
+      ],
+      [
+       "South Alabama Jaguars",
+       4.0,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -110
+      ],
+      [
+       "Under",
+       55.5,
+       -106
+      ]
+     ],
+     "news": [
+      "Appalachian State Mountaineers vs. South Alabama J",
+      "Murphy, Reichle help Oregon State close out regula",
+      "Oregon State Beavers vs. Fresno State Bulldogs: Fu",
+      "Phillips's 7-yard rushing TD with 1:46 left helps "
+     ],
+     "kalshi_snap": "snap_20261215T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "2b9c57781640f89a366cb84deb8ca152": "anchor_morning",
+    "8530fca72fafd8feddc42d15f3300f63": "anchor_morning",
+    "9f52fe1752290861f138520867512ec2": "anchor_morning"
+   }
+  }
  }
 ]
