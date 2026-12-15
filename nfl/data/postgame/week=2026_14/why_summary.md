@@ -1,22 +1,22 @@
 # WHY Summary — Week 14
 
-Generated: 2026-12-14T12:46:46.262302+00:00
+Generated: 2026-12-15T12:47:16.881293+00:00
 
 
 ## Graded rows
 
-- ai_nfl / moneyline / L: 35
-- ai_nfl / moneyline / W: 22
-- ai_nfl / spread / L: 27
+- ai_nfl / moneyline / L: 37
+- ai_nfl / moneyline / W: 23
+- ai_nfl / spread / L: 31
 - ai_nfl / spread / W: 45
 - ai_nfl / total / L: 59
-- ai_nfl / total / W: 29
+- ai_nfl / total / W: 36
 
 ## why_code_auto (losses)
 
-- NOISE: 46
+- NOISE: 48
 - TURNOVERS: 35
-- GARBAGE: 24
+- GARBAGE: 28
 - OT: 8
 - NON_OFFENSIVE_TD: 6
 - SCRIPT: 2
@@ -24,19 +24,19 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 ## why_code_auto (wins)
 
 - TURNOVERS: 40
-- NOISE: 36
-- GARBAGE: 10
+- NOISE: 37
+- GARBAGE: 17
 - SCRIPT: 4
 - OT: 3
 - NON_OFFENSIVE_TD: 3
 
 ## Thesis verdicts
 
-- thesis_source=freeze: 217 rows
+- thesis_source=freeze: 231 rows
 
 ## Freeze-join accounting
 
-- Freeze-sourced thesis: 217
+- Freeze-sourced thesis: 231
 - Tag-map thesis: 0
 - No thesis: 0
 
@@ -46,7 +46,7 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 ## FLAGGED FOR THE TUESDAY READ
 
 
-### Top 20 picks (146 rows)
+### Top 20 picks (157 rows)
 
 - ea35d17010774946: spread None → W
 - 83ba3f9eae81f058: total None → L
@@ -61,6 +61,7 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 - b4a8f6aad7e13264: spread None → W
 - 2dc498dca7bd51df: total None → L
 - 5451ba386d18a7c1: total None → L
+- daf16ccac16dd807: moneyline None → L
 - 36dd8f579c607a54: spread None → L
 - 5401ed35fbad077b: moneyline None → W
 - bd31a35754ace4a2: spread None → W
@@ -127,6 +128,9 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 - 9b0ef858e938faab: moneyline None → L
 - f7e9bc19b4cf23d2: spread None → L
 - 09462cc21cdcbd2d: total None → L
+- 4f62db9ae3101faa: moneyline None → L
+- a9fbca28a64b23d5: spread None → L
+- d0d9448a3315ad2b: total None → W
 - df3ddac4c85f2ef5: spread None → L
 - 966e4d8bf331e8f8: total None → L
 - a294ca930f3aae58: total None → W
@@ -134,6 +138,7 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 - 2c1ff8cb21729403: spread None → L
 - 126809676b79c23b: moneyline None → L
 - fce7c45566667953: spread None → L
+- cd0a565ca386cd4f: total None → W
 - 0e8d5e12c1e3fdb1: total None → W
 - a265ee78af3dd244: spread None → L
 - b95e6e72a2da1b38: total None → L
@@ -141,6 +146,7 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 - 27818c411f32150e: spread None → W
 - 44cd8390e0b19eec: spread None → L
 - 655c2f20775755c1: total None → W
+- 4fd600271c0b56fe: total None → W
 - e03c6a6610d475ca: spread None → L
 - a2feb7bdd9d511f6: total None → L
 - 4d15240f830a7ada: total None → W
@@ -194,6 +200,11 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 - a7dad30bfd1aa0cb: total None → W
 - e027289e7f34ea6e: total None → L
 - 8784154d4fbbfecb: total None → L
+- 9a41575405e6e360: total None → W
+- c69809980f8d7737: spread None → L
+- 3e76e467ae7772db: total None → W
+- b502fdd4d4a026e9: spread None → L
+- 19d87f6e849a2c3a: total None → W
 
 ### 10 largest-|ln(A/L)| losses (10 rows)
 
@@ -208,4 +219,4 @@ Generated: 2026-12-14T12:46:46.262302+00:00
 - 2dc498dca7bd51df: total None A=nan L=44.5 |ln|=nan
 - 6b3e76fc607f110d: moneyline None A=nan L=0.0 |ln|=nan
 
-Total flagged: 156
+Total flagged: 167
