@@ -929,5 +929,110 @@
     "bb3628c3e954ea7dfbb3b4469b7a1259": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261216T194903Z.parquet",
+  "sha256": "5f32a6658814fb11fd0b9b6fa64673354b60b25d2694ed56d61572df98fa8eae",
+  "logged_utc": "2026-12-16T19:49:03.531411+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 6048.9,
+  "first_kickoff_utc": "2026-12-18T19:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"8e52a80ab735764d2b74aa0eeeac9978\": \"5af8a9681fdc1a3a\"}",
+   "components": {
+    "8e52a80ab735764d2b74aa0eeeac9978": {
+     "pinnacle_h2h": [
+      [
+       "Alabama Crimson Tide",
+       0,
+       -530
+      ],
+      [
+       "Cincinnati Bearcats",
+       0,
+       425
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Alabama Crimson Tide",
+       -14.0,
+       -103
+      ],
+      [
+       "Cincinnati Bearcats",
+       14.0,
+       -113
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       54.5,
+       -108
+      ],
+      [
+       "Under",
+       54.5,
+       -108
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama leaves its CFP fate in the committee's han",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Alabama's CFP hopes in peril after shocking loss t",
+      "Allstate Playoff Predictor",
+      "Auburn Tigers vs. Alabama Crimson Tide: Full Highl",
+      "Auburn beats No. 6 Alabama 30-23 and potentially k",
+      "Auburn wins Iron Bowl with upset victory over Alab",
+      "Bachmeier throws for 3 TDs, runs for another score",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cincinnati Bearcats vs. BYU Cougars: Game Highligh",
+      "Cincinnati fires Scott Satterfield after 1-4 finis",
+      "Cincinnati fires Scott Satterfield after 4 years",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Cubelic brings Iron Bowl receipts for Harper",
+      "Greg Byrne shares wise words from Nick Saban, talk",
+      "Heather Dinich: Alabama's CFP chances are 'dire at",
+      "Kalen DeBoer details what makes Rivalry Week so sp",
+      "Matt Barrie analyzes the weight of upcoming Iron B",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Russell sits down with Harper ahead of his first I",
+      "SEC College Football Playoff contender updated pro",
+      "Taylor Hicks explains new song 'Iron Bowl Dreams'",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who are the candidates and roster priorities after",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261216T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "8e52a80ab735764d2b74aa0eeeac9978": "anchor_morning"
+   }
+  }
  }
 ]
