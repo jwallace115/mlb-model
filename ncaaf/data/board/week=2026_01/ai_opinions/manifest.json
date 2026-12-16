@@ -1034,5 +1034,76 @@
     "8e52a80ab735764d2b74aa0eeeac9978": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261216T213403Z.parquet",
+  "sha256": "328b508d6d2385554912dc31e87db0d650420ca3413923f98c2656aa5598b0ee",
+  "logged_utc": "2026-12-16T21:34:03.863705+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 6153.9,
+  "first_kickoff_utc": "2026-12-17T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"9f52fe1752290861f138520867512ec2\": \"85d4cbb71f879538\"}",
+   "components": {
+    "9f52fe1752290861f138520867512ec2": {
+     "pinnacle_h2h": [
+      [
+       "Fresno State Bulldogs",
+       0,
+       -189
+      ],
+      [
+       "South Alabama Jaguars",
+       0,
+       169
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Fresno State Bulldogs",
+       -4.0,
+       -108
+      ],
+      [
+       "South Alabama Jaguars",
+       4.0,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -110
+      ],
+      [
+       "Under",
+       55.5,
+       -106
+      ]
+     ],
+     "news": [
+      "Appalachian State Mountaineers vs. South Alabama J",
+      "Murphy, Reichle help Oregon State close out regula",
+      "Oregon State Beavers vs. Fresno State Bulldogs: Fu",
+      "Phillips's 7-yard rushing TD with 1:46 left helps "
+     ],
+     "kalshi_snap": "snap_20261216T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "9f52fe1752290861f138520867512ec2": "anchor_prekick"
+   }
+  }
  }
 ]
