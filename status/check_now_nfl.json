@@ -1,6 +1,6 @@
 {
- "started_utc": "2026-12-16T18:19:34.958568+00:00",
- "finished_utc": "2026-12-16T18:19:34.977693+00:00",
+ "started_utc": "2026-12-16T18:47:04.194207+00:00",
+ "finished_utc": "2026-12-16T18:47:04.593640+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
@@ -8,5 +8,5 @@
  "games_read": 0,
  "frozen_file": null,
  "spend_usd": null,
- "result": "STOP: AttributeError: 'DataFrame' object has no attribute 'event_id'"
+ "result": "no_triggers"
 }
