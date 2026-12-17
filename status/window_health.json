@@ -42,9 +42,9 @@
  {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-17T16:21:16.090537+00:00",
-  "finished_utc": "2026-12-17T16:21:16.090537+00:00",
-  "result": "STOP",
+  "started_utc": "2026-12-17T16:47:04.445464+00:00",
+  "finished_utc": "2026-12-17T16:47:04.445464+00:00",
+  "result": "no_triggers",
   "step": "window_watch",
   "message": "",
   "freeze_file": null
@@ -52,8 +52,8 @@
  {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-17T16:27:13.476322+00:00",
-  "finished_utc": "2026-12-17T16:27:13.476322+00:00",
+  "started_utc": "2026-12-17T16:49:03.843137+00:00",
+  "finished_utc": "2026-12-17T16:49:03.843137+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
