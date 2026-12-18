@@ -1736,5 +1736,78 @@
     "caa5491e80a29e45e2c769070ec1c5eb": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261218T130403Z.parquet",
+  "sha256": "c9f2a247797eab8289e27b5b10638d0a4d12ab2a6b8dda258e52dd94626c26e6",
+  "logged_utc": "2026-12-18T13:04:03.438290+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 8523.9,
+  "first_kickoff_utc": "2026-12-18T16:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"bb3628c3e954ea7dfbb3b4469b7a1259\": \"7c73eaf0cfc8cee6\"}",
+   "components": {
+    "bb3628c3e954ea7dfbb3b4469b7a1259": {
+     "pinnacle_h2h": [
+      [
+       "Florida Atlantic Owls",
+       0,
+       130
+      ],
+      [
+       "UConn Huskies",
+       0,
+       -145
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Florida Atlantic Owls",
+       3.0,
+       -116
+      ],
+      [
+       "UConn Huskies",
+       -3.0,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       65.5,
+       -105
+      ],
+      [
+       "Under",
+       65.5,
+       -111
+      ]
+     ],
+     "news": [
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cyncir Bowers scores twice, runs for 134 yards and",
+      "Ervin rushes for 3 TDs, special teams score 2 and ",
+      "Florida Atlantic Owls vs. East Carolina Pirates: F",
+      "Ranking the top 75 college football recruiting cla",
+      "Why has one guy been to 189 consecutive UConn foot"
+     ],
+     "kalshi_snap": "snap_20261218T1207Z.parquet"
+    }
+   },
+   "triggers": {
+    "bb3628c3e954ea7dfbb3b4469b7a1259": "anchor_prekick"
+   }
+  }
  }
 ]
