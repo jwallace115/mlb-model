@@ -1809,5 +1809,537 @@
     "bb3628c3e954ea7dfbb3b4469b7a1259": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261218T150405Z.parquet",
+  "sha256": "ca9202f1744c4c4c049afcabcaa89cd235bd2762533d53862ea5970711ed0341",
+  "logged_utc": "2026-12-18T15:04:05.518944+00:00",
+  "rows": 18,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 6,
+  "no_view_share": 0.778,
+  "revised_rows": 18,
+  "oldest_source_age_min": 8643.9,
+  "first_kickoff_utc": "2026-12-18T16:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"bb3628c3e954ea7dfbb3b4469b7a1259\": \"72c7c5c9022d5a6e\", \"8e52a80ab735764d2b74aa0eeeac9978\": \"a8f5c16dc16369e7\", \"3a3e2a092374bb4b00bc443f3feb8abc\": \"12700072386f5c0c\", \"d94a023332980f94da087d07618884ff\": \"67534e5d787d1b9d\", \"72454370ae4133ce910736bd79a3035c\": \"1e28e15549653aaa\", \"caa5491e80a29e45e2c769070ec1c5eb\": \"d18052e5d0449015\"}",
+   "components": {
+    "bb3628c3e954ea7dfbb3b4469b7a1259": {
+     "pinnacle_h2h": [
+      [
+       "Florida Atlantic Owls",
+       0,
+       130
+      ],
+      [
+       "UConn Huskies",
+       0,
+       -145
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Florida Atlantic Owls",
+       3.0,
+       -116
+      ],
+      [
+       "UConn Huskies",
+       -3.0,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       65.5,
+       -105
+      ],
+      [
+       "Under",
+       65.5,
+       -111
+      ]
+     ],
+     "news": [
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cyncir Bowers scores twice, runs for 134 yards and",
+      "Ervin rushes for 3 TDs, special teams score 2 and ",
+      "Florida Atlantic Owls vs. East Carolina Pirates: F",
+      "Ranking the top 75 college football recruiting cla",
+      "Why has one guy been to 189 consecutive UConn foot"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    },
+    "8e52a80ab735764d2b74aa0eeeac9978": {
+     "pinnacle_h2h": [
+      [
+       "Alabama Crimson Tide",
+       0,
+       -530
+      ],
+      [
+       "Cincinnati Bearcats",
+       0,
+       425
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Alabama Crimson Tide",
+       -14.0,
+       -103
+      ],
+      [
+       "Cincinnati Bearcats",
+       14.0,
+       -113
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       54.5,
+       -108
+      ],
+      [
+       "Under",
+       54.5,
+       -108
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama leaves its CFP fate in the committee's han",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Alabama's CFP hopes in peril after shocking loss t",
+      "Allstate Playoff Predictor",
+      "Auburn Tigers vs. Alabama Crimson Tide: Full Highl",
+      "Auburn beats No. 6 Alabama 30-23 and potentially k",
+      "Auburn wins Iron Bowl with upset victory over Alab",
+      "Bachmeier throws for 3 TDs, runs for another score",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cincinnati Bearcats vs. BYU Cougars: Game Highligh",
+      "Cincinnati fires Scott Satterfield after 1-4 finis",
+      "Cincinnati fires Scott Satterfield after 4 years",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Cubelic brings Iron Bowl receipts for Harper",
+      "Greg Byrne shares wise words from Nick Saban, talk",
+      "Heather Dinich: Alabama's CFP chances are 'dire at",
+      "Kalen DeBoer details what makes Rivalry Week so sp",
+      "Matt Barrie analyzes the weight of upcoming Iron B",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Russell sits down with Harper ahead of his first I",
+      "SEC College Football Playoff contender updated pro",
+      "Taylor Hicks explains new song 'Iron Bowl Dreams'",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who are the candidates and roster priorities after",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    },
+    "3a3e2a092374bb4b00bc443f3feb8abc": {
+     "pinnacle_h2h": [
+      [
+       "BYU Cougars",
+       0,
+       -117
+      ],
+      [
+       "Indiana Hoosiers",
+       0,
+       106
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "BYU Cougars",
+       -1.0,
+       -111
+      ],
+      [
+       "Indiana Hoosiers",
+       1.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.0,
+       -107
+      ],
+      [
+       "Under",
+       44.0,
+       -109
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Bachmeier throws for 3 TDs, runs for another score",
+      "Becker helps No. 12 Indiana beat rival Purdue 41-1",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cignetti, Chesney appreciative of 'second chance' ",
+      "Cincinnati Bearcats vs. BYU Cougars: Game Highligh",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Finebaum: Indiana has 'somehow risen from the grav",
+      "How will conference championship weekend impact th",
+      "Indiana routs Purdue, clinches Big Ten title game ",
+      "Indiana routs Purdue, then clinches Big Ten title ",
+      "Oregon sees Big Ten title, CFP hopes dashed with 2",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    },
+    "d94a023332980f94da087d07618884ff": {
+     "pinnacle_h2h": [
+      [
+       "Iowa Hawkeyes",
+       0,
+       177
+      ],
+      [
+       "Tennessee Volunteers",
+       0,
+       -199
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Iowa Hawkeyes",
+       4.0,
+       -106
+      ],
+      [
+       "Tennessee Volunteers",
+       -4.0,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       37.0,
+       -104
+      ],
+      [
+       "Under",
+       37.0,
+       -112
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Faizon Brandon rejoined Vols for trip home after h",
+      "Finebaum: Indiana has 'somehow risen from the grav",
+      "First reactions to latest College Football Playoff",
+      "Former Vol Jayson Swain lauds Tennessee's growth, ",
+      "Hank Brown rushes for three touchdowns, throws for",
+      "Iowa moves into CFP field with No. 10 ranking",
+      "Kirk Ferentz tell McAfee why he worries about the ",
+      "Nebraska Cornhuskers vs. Iowa Hawkeyes: Full Highl",
+      "Nebraska Cornhuskers vs. Iowa Hawkeyes: Game Highl",
+      "No. 13 Iowa waits for Big Ten, CFP fates after cru",
+      "No. 7 Tennessee beats Vanderbilt 26-12, closing in",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Roman Harper points out Tennessee's need to improv",
+      "SEC College Football Playoff contender updated pro",
+      "Sources: Tennessee loses QB Faizon Brandon (knee) ",
+      "Taylor Davis reviews Vols' 'reinvented identity', ",
+      "Tennessee Volunteers vs. Vanderbilt Commodores: Fu",
+      "Tennessee closes in on hosting CFP game at Neyland",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Vols QB Faizon Brandon taken to hospital with knee",
+      "Vols close in on hosting CFP game at Neyland with ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    },
+    "72454370ae4133ce910736bd79a3035c": {
+     "pinnacle_h2h": [
+      [
+       "Boise State Broncos",
+       0,
+       871
+      ],
+      [
+       "Texas Longhorns",
+       0,
+       -1277
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Boise State Broncos",
+       20.5,
+       -109
+      ],
+      [
+       "Texas Longhorns",
+       -20.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -105
+      ],
+      [
+       "Under",
+       51.5,
+       -111
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Analyzing how Texas and Georgia create confusion o",
+      "Arch Manning and No. 5 Texas grind past Texas A&M ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Cubelic, Harper discuss what's naughty or nice for",
+      "First reactions to latest College Football Playoff",
+      "Georgia, Notre Dame, Texas favorites to win CFP ch",
+      "How will conference championship weekend impact th",
+      "Looking ahead to the SEC Championship by looking b",
+      "No. 22 Boise State beats Colorado State 49-28 to k",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "SEC Championship X-factors for No. 1 Georgia and N",
+      "SEC College Football Playoff contender updated pro",
+      "SEC Nation crew previews the final SEC Championshi",
+      "Steve Sarkisian praises Texas' resilience, looks t",
+      "Texas 'not perfect' but finds way again at Texas A",
+      "Texas Longhorns vs. Texas A&M Aggies: Full Highlig",
+      "Texas wins fourth straight rivalry matchup with Te",
+      "Texas' defensive dominance starts in the trenches",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Where is 'College GameDay'? 2026 schedule, locatio",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    },
+    "caa5491e80a29e45e2c769070ec1c5eb": {
+     "pinnacle_h2h": [
+      [
+       "Miami Hurricanes",
+       0,
+       -269
+      ],
+      [
+       "Texas Tech Red Raiders",
+       0,
+       234
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Miami Hurricanes",
+       -7.0,
+       -111
+      ],
+      [
+       "Texas Tech Red Raiders",
+       7.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       64.5,
+       -110
+      ],
+      [
+       "Under",
+       64.5,
+       -106
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "Boston College Eagles vs. Miami Hurricanes: Full H",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Darian Mensah throws for 431 yards and 5 TDs, No. ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Quarterback Brendan Sorsby accepts invitation to S",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "bb3628c3e954ea7dfbb3b4469b7a1259": "anchor_morning",
+    "8e52a80ab735764d2b74aa0eeeac9978": "anchor_morning",
+    "3a3e2a092374bb4b00bc443f3feb8abc": "anchor_morning",
+    "d94a023332980f94da087d07618884ff": "anchor_morning",
+    "72454370ae4133ce910736bd79a3035c": "anchor_morning",
+    "caa5491e80a29e45e2c769070ec1c5eb": "anchor_morning"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261218T151903Z.parquet",
+  "sha256": "2cd20253001842fb767db8200cb71e714c8996e101fe1fc462984860f27335dc",
+  "logged_utc": "2026-12-18T15:19:03.942144+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 8658.9,
+  "first_kickoff_utc": "2026-12-18T16:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"bb3628c3e954ea7dfbb3b4469b7a1259\": \"72c7c5c9022d5a6e\"}",
+   "components": {
+    "bb3628c3e954ea7dfbb3b4469b7a1259": {
+     "pinnacle_h2h": [
+      [
+       "Florida Atlantic Owls",
+       0,
+       130
+      ],
+      [
+       "UConn Huskies",
+       0,
+       -145
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Florida Atlantic Owls",
+       3.0,
+       -116
+      ],
+      [
+       "UConn Huskies",
+       -3.0,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       65.5,
+       -105
+      ],
+      [
+       "Under",
+       65.5,
+       -111
+      ]
+     ],
+     "news": [
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cyncir Bowers scores twice, runs for 134 yards and",
+      "Ervin rushes for 3 TDs, special teams score 2 and ",
+      "Florida Atlantic Owls vs. East Carolina Pirates: F",
+      "Ranking the top 75 college football recruiting cla",
+      "Why has one guy been to 189 consecutive UConn foot"
+     ],
+     "kalshi_snap": "snap_20261218T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "bb3628c3e954ea7dfbb3b4469b7a1259": "anchor_close"
+   }
+  }
  }
 ]
