@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_15_SF_LAC",
+  "week": 15,
+  "home": "LAC",
+  "away": "SF",
+  "final_score": {
+    "home": 21,
+    "away": 31
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 186,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 21,
+        "away": 31
+      },
+      "garbage_time_plays": 38
+    },
+    "away": {
+      "plays_leading_7": 186,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 21,
+        "away": 31
+      },
+      "garbage_time_plays": 38
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 67,
+      "dropbacks": 51,
+      "rush_attempts": 16,
+      "pass_rate": 0.7611940298507462,
+      "run_rate": 0.23880597014925375,
+      "pass_oe": 9.327739833006218
+    },
+    "away": {
+      "plays": 70,
+      "dropbacks": 35,
+      "rush_attempts": 35,
+      "pass_rate": 0.5,
+      "run_rate": 0.5,
+      "pass_oe": 8.595628746386085
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 2,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 1,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 2,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 6,
+      "touchdowns": 3
+    }
+  },
+  "injuries": [
+    {
+      "player": "O.Hampton",
+      "team": "LAC",
+      "quarter": 1,
+      "play_id": 143,
+      "desc": "(13:06) 8-O.Hampton up the middle to SF 45 for 1 yard (65-M.Jackson; 98-M.Williams). LAC-79-T.Pipkins was injured during the play."
+    },
+    {
+      "player": "C.McCaffrey",
+      "team": "SF",
+      "quarter": 2,
+      "play_id": 2096,
+      "desc": "(:40) (Shotgun) 13-B.Purdy pass short right to 23-C.McCaffrey to SF 11 for 1 yard (2-E.Molden). LAC-90-A.Mesidor was injured during the play."
+    },
+    {
+      "player": "D.Samuel",
+      "team": "SF",
+      "quarter": 4,
+      "play_id": 3616,
+      "desc": "(11:39) (Shotgun) 13-B.Purdy pass short right to 19-D.Samuel to SF 35 for 6 yards (58-M.Wax; 2-E.Molden). SF-19-D.Samuel was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
