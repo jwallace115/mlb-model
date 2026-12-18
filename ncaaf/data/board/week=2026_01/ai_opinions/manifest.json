@@ -2551,5 +2551,102 @@
     "8e52a80ab735764d2b74aa0eeeac9978": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261218T220403Z.parquet",
+  "sha256": "02495d315a099bae62dc4f942193925100c31f1613aa1356655d574030082fe0",
+  "logged_utc": "2026-12-18T22:04:03.640534+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 9063.9,
+  "first_kickoff_utc": "2026-12-19T01:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"3a3e2a092374bb4b00bc443f3feb8abc\": \"b9533c5a9b1d34c2\"}",
+   "components": {
+    "3a3e2a092374bb4b00bc443f3feb8abc": {
+     "pinnacle_h2h": [
+      [
+       "BYU Cougars",
+       0,
+       -117
+      ],
+      [
+       "Indiana Hoosiers",
+       0,
+       106
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "BYU Cougars",
+       -1.0,
+       -111
+      ],
+      [
+       "Indiana Hoosiers",
+       1.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       44.0,
+       -107
+      ],
+      [
+       "Under",
+       44.0,
+       -109
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Bachmeier throws for 3 TDs, runs for another score",
+      "Becker helps No. 12 Indiana beat rival Purdue 41-1",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cignetti, Chesney appreciative of 'second chance' ",
+      "Cincinnati Bearcats vs. BYU Cougars: Game Highligh",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Finebaum: Indiana has 'somehow risen from the grav",
+      "How will conference championship weekend impact th",
+      "Indiana routs Purdue, clinches Big Ten title game ",
+      "Indiana routs Purdue, then clinches Big Ten title ",
+      "Oregon sees Big Ten title, CFP hopes dashed with 2",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261218T2137Z.parquet"
+    }
+   },
+   "triggers": {
+    "3a3e2a092374bb4b00bc443f3feb8abc": "anchor_prekick"
+   }
+  }
  }
 ]
