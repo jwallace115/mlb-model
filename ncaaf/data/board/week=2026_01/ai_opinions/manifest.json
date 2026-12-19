@@ -2745,5 +2745,112 @@
     "3a3e2a092374bb4b00bc443f3feb8abc": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261219T140403Z.parquet",
+  "sha256": "04d392f1fba08c8809fd8818389a1c651cff3a18acf3d2515c518803e86f17a5",
+  "logged_utc": "2026-12-19T14:04:03.555305+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 10023.9,
+  "first_kickoff_utc": "2026-12-19T17:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"d94a023332980f94da087d07618884ff\": \"8c79068ae5acf65d\"}",
+   "components": {
+    "d94a023332980f94da087d07618884ff": {
+     "pinnacle_h2h": [
+      [
+       "Iowa Hawkeyes",
+       0,
+       177
+      ],
+      [
+       "Tennessee Volunteers",
+       0,
+       -199
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Iowa Hawkeyes",
+       4.0,
+       -106
+      ],
+      [
+       "Tennessee Volunteers",
+       -4.0,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       37.0,
+       -104
+      ],
+      [
+       "Under",
+       37.0,
+       -112
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "Faizon Brandon rejoined Vols for trip home after h",
+      "Finebaum: Indiana has 'somehow risen from the grav",
+      "First reactions to latest College Football Playoff",
+      "Former Vol Jayson Swain lauds Tennessee's growth, ",
+      "Hank Brown rushes for three touchdowns, throws for",
+      "Iowa moves into CFP field with No. 10 ranking",
+      "Kirk Ferentz tell McAfee why he worries about the ",
+      "Nebraska Cornhuskers vs. Iowa Hawkeyes: Full Highl",
+      "Nebraska Cornhuskers vs. Iowa Hawkeyes: Game Highl",
+      "No. 13 Iowa waits for Big Ten, CFP fates after cru",
+      "No. 7 Tennessee beats Vanderbilt 26-12, closing in",
+      "Predicting the College Football Playoff: Who's mos",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Roman Harper points out Tennessee's need to improv",
+      "SEC College Football Playoff contender updated pro",
+      "Sources: Tennessee loses QB Faizon Brandon (knee) ",
+      "Taylor Davis reviews Vols' 'reinvented identity', ",
+      "Tennessee Volunteers vs. Vanderbilt Commodores: Fu",
+      "Tennessee closes in on hosting CFP game at Neyland",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Vols QB Faizon Brandon taken to hospital with knee",
+      "Vols close in on hosting CFP game at Neyland with ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261219T1407Z.parquet"
+    }
+   },
+   "triggers": {
+    "d94a023332980f94da087d07618884ff": "anchor_prekick"
+   }
+  }
  }
 ]
