@@ -31,19 +31,9 @@
  },
  {
   "sport": "nfl",
-  "window": "prekick",
-  "started_utc": "2026-12-20T18:38:11.287666+00:00",
-  "finished_utc": "2026-12-20T18:38:11.287666+00:00",
-  "result": "STOP",
-  "step": "sheet",
-  "message": "exit 1",
-  "freeze_file": null
- },
- {
-  "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-20T21:47:04.023292+00:00",
-  "finished_utc": "2026-12-20T21:47:04.023292+00:00",
+  "started_utc": "2026-12-20T22:17:03.995244+00:00",
+  "finished_utc": "2026-12-20T22:17:03.995244+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
@@ -52,11 +42,21 @@
  {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-20T21:51:59.900478+00:00",
-  "finished_utc": "2026-12-20T21:51:59.900478+00:00",
+  "started_utc": "2026-12-20T22:19:03.644965+00:00",
+  "finished_utc": "2026-12-20T22:19:03.644965+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
+  "freeze_file": null
+ },
+ {
+  "sport": "nfl",
+  "window": "prekick",
+  "started_utc": "2026-12-20T22:23:11.491959+00:00",
+  "finished_utc": "2026-12-20T22:23:11.491959+00:00",
+  "result": "STOP",
+  "step": "sheet",
+  "message": "exit 1",
   "freeze_file": null
  }
 ]
