@@ -3760,5 +3760,118 @@
     "caa5491e80a29e45e2c769070ec1c5eb": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261220T150404Z.parquet",
+  "sha256": "a5974447dda2658483fa5808954f96813c24b11abba5c7577cce0ba45c816a95",
+  "logged_utc": "2026-12-20T15:04:04.541889+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 6,
+  "oldest_source_age_min": 11523.9,
+  "first_kickoff_utc": "2026-12-21T16:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"8bf72d4cb8d7d39f79e05702829dedd9\": \"00130b78e51af213\", \"be5b68d6fff3371df67b57000711f8ea\": \"a3abf36aad688f0d\"}",
+   "components": {
+    "8bf72d4cb8d7d39f79e05702829dedd9": {
+     "pinnacle_h2h": [
+      [
+       "Appalachian State Mountaineers",
+       0,
+       -201
+      ],
+      [
+       "Middle Tennessee Blue Raiders",
+       0,
+       178
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Appalachian State Mountaineers",
+       -4.5,
+       -109
+      ],
+      [
+       "Middle Tennessee Blue Raiders",
+       4.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.0,
+       -107
+      ],
+      [
+       "Under",
+       53.0,
+       -109
+      ]
+     ],
+     "news": [
+      "Gagliano throws 5 TD passes, Brown scores 3 times ",
+      "New Mexico State Aggies vs. Middle Tennessee Blue "
+     ],
+     "kalshi_snap": "snap_20261220T1507Z.parquet"
+    },
+    "be5b68d6fff3371df67b57000711f8ea": {
+     "pinnacle_h2h": [
+      [
+       "Texas State Bobcats",
+       0,
+       -403
+      ],
+      [
+       "Western Michigan Broncos",
+       0,
+       335
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas State Bobcats",
+       -12.5,
+       -107
+      ],
+      [
+       "Western Michigan Broncos",
+       12.5,
+       -109
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -118
+      ],
+      [
+       "Under",
+       55.5,
+       101
+      ]
+     ],
+     "news": [
+      "McCae Hillstead throws for 326 yards and a TD, Uta",
+      "Sources: Maryland targeting Western Michigan's Tay"
+     ],
+     "kalshi_snap": "snap_20261220T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "8bf72d4cb8d7d39f79e05702829dedd9": "anchor_morning",
+    "be5b68d6fff3371df67b57000711f8ea": "anchor_morning"
+   }
+  }
  }
 ]
