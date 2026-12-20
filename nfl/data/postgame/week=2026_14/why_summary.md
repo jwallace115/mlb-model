@@ -1,6 +1,6 @@
 # WHY Summary — Week 14
 
-Generated: 2026-12-19T12:46:42.523506+00:00
+Generated: 2026-12-20T12:28:32.336797+00:00
 
 
 ## Graded rows
