@@ -1,0 +1,93 @@
+{
+  "game_id": "2026_15_CHI_BUF",
+  "week": 15,
+  "home": "BUF",
+  "away": "CHI",
+  "final_score": {
+    "home": 34,
+    "away": 28
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 34,
+        "away": 28
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 34,
+        "away": 28
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 61,
+      "dropbacks": 31,
+      "rush_attempts": 30,
+      "pass_rate": 0.5081967213114754,
+      "run_rate": 0.4918032786885246,
+      "pass_oe": 1.0740638462205727
+    },
+    "away": {
+      "plays": 64,
+      "dropbacks": 41,
+      "rush_attempts": 23,
+      "pass_rate": 0.640625,
+      "run_rate": 0.359375,
+      "pass_oe": 1.7174400913883263
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 5,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 3
+    }
+  },
+  "injuries": [
+    {
+      "player": "D.Swift",
+      "team": "CHI",
+      "quarter": 1,
+      "play_id": 388,
+      "desc": "(9:14) (Shotgun) 4-D.Swift left guard to CHI 25 for 2 yards (96-D.Walker; 94-L.Jackson). BUF-94-L.Jackson was injured during the play."
+    },
+    {
+      "player": "D.Moore",
+      "team": "BUF",
+      "quarter": 2,
+      "play_id": 1898,
+      "desc": "(:25) (Shotgun) 17-J.Allen pass deep left intended for 2-D.Moore INTERCEPTED by 31-D.Thieneman at CHI 10. 31-D.Thieneman to CHI 10 for no gain (2-D.Moore). CHI-31-D.Thieneman was injured during the pl"
+    }
+  ],
+  "ftn": "not covered"
+}

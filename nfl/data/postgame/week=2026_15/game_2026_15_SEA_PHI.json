@@ -1,0 +1,107 @@
+{
+  "game_id": "2026_15_SEA_PHI",
+  "week": 15,
+  "home": "PHI",
+  "away": "SEA",
+  "final_score": {
+    "home": 17,
+    "away": 25
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 163,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 17,
+        "away": 25
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 163,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 17,
+        "away": 25
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 60,
+      "dropbacks": 34,
+      "rush_attempts": 26,
+      "pass_rate": 0.5666666666666667,
+      "run_rate": 0.43333333333333335,
+      "pass_oe": -8.572335465479705
+    },
+    "away": {
+      "plays": 58,
+      "dropbacks": 31,
+      "rush_attempts": 27,
+      "pass_rate": 0.5344827586206896,
+      "run_rate": 0.4655172413793104,
+      "pass_oe": 2.174011887661342
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 2
+    }
+  },
+  "injuries": [
+    {
+      "player": "S.Barkley",
+      "team": "PHI",
+      "quarter": 2,
+      "play_id": 1319,
+      "desc": "(4:03) (Shotgun) 26-S.Barkley right end to SEA 42 for -3 yards (7-U.Nwosu). PHI-26-S.Barkley was injured during the play."
+    },
+    {
+      "player": "Z.Charbonnet",
+      "team": "SEA",
+      "quarter": 3,
+      "play_id": 2518,
+      "desc": "(2:16) 26-Z.Charbonnet left tackle to PHI 15 for 3 yards (24-A.Mukuba; 54-J.Trotter). PHI-94-B.Young was injured during the play."
+    },
+    {
+      "player": "D.Smith",
+      "team": "PHI",
+      "quarter": 4,
+      "play_id": 2808,
+      "desc": "(13:51) (Shotgun) 14-J.Milton pass incomplete deep left to 6-D.Smith. PHI-6-D.Smith was injured during the play."
+    },
+    {
+      "player": "J.Milton",
+      "team": "PHI",
+      "quarter": 4,
+      "play_id": 3244,
+      "desc": "(7:15) (Shotgun) 14-J.Milton sacked at SEA 36 for -3 yards (91-B.Murphy). PHI-14-J.Milton was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
