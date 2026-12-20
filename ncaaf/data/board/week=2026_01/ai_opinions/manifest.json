@@ -3944,5 +3944,79 @@
     "f009fa70a49dbbb086cac6fd37683994": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261220T224903Z.parquet",
+  "sha256": "65804898666bb4e776ed44d93cb013db53a202ae94da003548bc8d93a1bc0d51",
+  "logged_utc": "2026-12-20T22:49:03.614846+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 11988.9,
+  "first_kickoff_utc": "2026-12-22T22:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"ebb4c46adec63fa370e60207b51e0400\": \"5c57a5a581657c12\"}",
+   "components": {
+    "ebb4c46adec63fa370e60207b51e0400": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Southern Eagles",
+       0,
+       -289
+      ],
+      [
+       "Toledo Rockets",
+       0,
+       249
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Southern Eagles",
+       -7.5,
+       -108
+      ],
+      [
+       "Toledo Rockets",
+       7.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -101
+      ],
+      [
+       "Under",
+       51.5,
+       -116
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Georgia Southern's 12 sacks, Weston Bryan's 3 tota",
+      "Griffith kicks 22-yard FG as time expires, Toledo ",
+      "Louisiana Tech Bulldogs vs. Georgia Southern Eagle",
+      "Toledo Rockets vs. Ohio Bobcats: Full Highlights",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261220T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "ebb4c46adec63fa370e60207b51e0400": "anchor_morning"
+   }
+  }
  }
 ]
