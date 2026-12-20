@@ -3667,5 +3667,98 @@
     "caa5491e80a29e45e2c769070ec1c5eb": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261219T234903Z.parquet",
+  "sha256": "8e98158f91381dcb066533848ea333bb2297dad71410c7710dce709387d3f4c6",
+  "logged_utc": "2026-12-19T23:49:03.422432+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 10608.9,
+  "first_kickoff_utc": "2026-12-20T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"caa5491e80a29e45e2c769070ec1c5eb\": \"b047ee37a0a8fe76\"}",
+   "components": {
+    "caa5491e80a29e45e2c769070ec1c5eb": {
+     "pinnacle_h2h": [
+      [
+       "Miami Hurricanes",
+       0,
+       -269
+      ],
+      [
+       "Texas Tech Red Raiders",
+       0,
+       234
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Miami Hurricanes",
+       -7.0,
+       -111
+      ],
+      [
+       "Texas Tech Red Raiders",
+       7.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       64.5,
+       -110
+      ],
+      [
+       "Under",
+       64.5,
+       -106
+      ]
+     ],
+     "news": [
+      "2026 college football SP+ rankings for all 138 FBS",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Auburn's jab at Alabama leads college football riv",
+      "Betting lines for conference championships: Utes, ",
+      "Boston College Eagles vs. Miami Hurricanes: Full H",
+      "College Football Playoff top 12 projection after W",
+      "College football Power Rankings: Top 25 changes fo",
+      "College football takeaways: Lasting impressions fr",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Darian Mensah throws for 431 yards and 5 TDs, No. ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "How will conference championship weekend impact th",
+      "Predicting the College Football Playoff: Who's mos",
+      "Quarterback Brendan Sorsby accepts invitation to S",
+      "Ranking the top 75 college football recruiting cla",
+      "Rivalry Week live: Top plays and playoff analysis",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What to watch for during recruiting's early signin",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261219T2337Z.parquet"
+    }
+   },
+   "triggers": {
+    "caa5491e80a29e45e2c769070ec1c5eb": "anchor_close"
+   }
+  }
  }
 ]
