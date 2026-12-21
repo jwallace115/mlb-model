@@ -4578,5 +4578,74 @@
     "be5b68d6fff3371df67b57000711f8ea": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261221T184903Z.parquet",
+  "sha256": "ca69d9782a84304e162e518535e1b7befd5655209ab1e60fc977ac2742ca2d65",
+  "logged_utc": "2026-12-21T18:49:03.283715+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 13188.9,
+  "first_kickoff_utc": "2026-12-21T19:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"be5b68d6fff3371df67b57000711f8ea\": \"e9b5cd42ec4dea6e\"}",
+   "components": {
+    "be5b68d6fff3371df67b57000711f8ea": {
+     "pinnacle_h2h": [
+      [
+       "Texas State Bobcats",
+       0,
+       -403
+      ],
+      [
+       "Western Michigan Broncos",
+       0,
+       335
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas State Bobcats",
+       -12.5,
+       -107
+      ],
+      [
+       "Western Michigan Broncos",
+       12.5,
+       -109
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -118
+      ],
+      [
+       "Under",
+       55.5,
+       101
+      ]
+     ],
+     "news": [
+      "McCae Hillstead throws for 326 yards and a TD, Uta",
+      "Sources: Maryland targeting Western Michigan's Tay"
+     ],
+     "kalshi_snap": "snap_20261221T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "be5b68d6fff3371df67b57000711f8ea": "anchor_close"
+   }
+  }
  }
 ]
