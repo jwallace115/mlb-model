@@ -1,0 +1,114 @@
+{
+  "game_id": "2026_15_NYJ_ARI",
+  "week": 15,
+  "home": "ARI",
+  "away": "NYJ",
+  "final_score": {
+    "home": 14,
+    "away": 35
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 180,
+      "plays_trailing_14": 180,
+      "halftime_score": {
+        "home": 14,
+        "away": 35
+      },
+      "garbage_time_plays": 47
+    },
+    "away": {
+      "plays_leading_7": 180,
+      "plays_leading_14": 180,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 14,
+        "away": 35
+      },
+      "garbage_time_plays": 47
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 66,
+      "dropbacks": 42,
+      "rush_attempts": 24,
+      "pass_rate": 0.6363636363636364,
+      "run_rate": 0.36363636363636365,
+      "pass_oe": -4.488686961787088
+    },
+    "away": {
+      "plays": 68,
+      "dropbacks": 27,
+      "rush_attempts": 41,
+      "pass_rate": 0.39705882352941174,
+      "run_rate": 0.6029411764705883,
+      "pass_oe": -2.2325430821249452
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 2,
+      "fumbles_lost": 1,
+      "total": 3
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 2,
+      "total": 3
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 7,
+      "touchdowns": 4
+    }
+  },
+  "injuries": [
+    {
+      "player": "T.Allgeier",
+      "team": "ARI",
+      "quarter": 1,
+      "play_id": 149,
+      "desc": "(13:30) 22-T.Allgeier right end to ARI 46 for 3 yards (29-M.Fitzpatrick). NYJ-29-M.Fitzpatrick was injured during the play. ARI-72-H.Froholdt was injured during the play."
+    },
+    {
+      "player": "B.Hall",
+      "team": "NYJ",
+      "quarter": 1,
+      "play_id": 411,
+      "desc": "(9:13) 20-B.Hall left tackle to ARI 32 for 11 yards (21-G.Williams). FUMBLES (21-G.Williams), ball out of bounds at ARI 32. NYJ-64-D.Parham was injured during the play."
+    },
+    {
+      "player": "T.McBride",
+      "team": "ARI",
+      "quarter": 3,
+      "play_id": 2313,
+      "desc": "(12:49) (Shotgun) 15-K.Slovis pass short middle intended for 85-T.McBride INTERCEPTED by 29-M.Fitzpatrick [6-D.Belton] at NYJ 44. 29-M.Fitzpatrick to NYJ 44 for no gain (85-T.McBride). ARI-15-K.Slovis"
+    },
+    {
+      "player": "B.Allen",
+      "team": "NYJ",
+      "quarter": 3,
+      "play_id": 2953,
+      "desc": "(5:08) (Shotgun) 0-B.Allen up the middle to ARI 47 for 4 yards (5-B.Browning; 56-D.Robinson). NYJ-7-G.Smith was injured during the play."
+    },
+    {
+      "player": "R.Virgil",
+      "team": "ARI",
+      "quarter": 4,
+      "play_id": 4118,
+      "desc": "(3:55) (No Huddle, Shotgun) 19-C.Beck pass incomplete deep left to 82-R.Virgil (21-B.Stephens). NYJ-21-B.Stephens was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

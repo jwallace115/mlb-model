@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_15_DEN_LV",
+  "week": 15,
+  "home": "LV",
+  "away": "DEN",
+  "final_score": {
+    "home": 30,
+    "away": 31
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 30,
+        "away": 31
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 30,
+        "away": 31
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 60,
+      "dropbacks": 29,
+      "rush_attempts": 31,
+      "pass_rate": 0.48333333333333334,
+      "run_rate": 0.5166666666666666,
+      "pass_oe": -8.155424206975907
+    },
+    "away": {
+      "plays": 63,
+      "dropbacks": 42,
+      "rush_attempts": 21,
+      "pass_rate": 0.6666666666666666,
+      "run_rate": 0.33333333333333337,
+      "pass_oe": 7.730342276760789
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 5,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 5,
+      "touchdowns": 3
+    }
+  },
+  "injuries": [
+    {
+      "player": "R.Harvey",
+      "team": "DEN",
+      "quarter": 1,
+      "play_id": 709,
+      "desc": "(2:19) (Shotgun) 12-R.Harvey up the middle to DEN 45 for 9 yards (27-T.McCollum; 72-C.Williams). DEN-69-M.McGlinchey was injured during the play."
+    },
+    {
+      "player": "A.Jeanty",
+      "team": "LV",
+      "quarter": 2,
+      "play_id": 1825,
+      "desc": "(3:41) 15-F.Mendoza pass short right to 2-A.Jeanty to DEN 43 for 31 yards (9-T.Hufanga). DEN-49-A.Singleton was injured during the play."
+    },
+    {
+      "player": "B.Bowers",
+      "team": "LV",
+      "quarter": 2,
+      "play_id": 1965,
+      "desc": "(1:18) (Shotgun) 15-F.Mendoza pass short middle to 89-B.Bowers to DEN 22 for 10 yards (40-J.Strnad; 55-J.Turner). LV-89-B.Bowers was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

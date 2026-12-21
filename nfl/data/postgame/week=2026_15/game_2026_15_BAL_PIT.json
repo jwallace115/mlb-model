@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_15_BAL_PIT",
+  "week": 15,
+  "home": "PIT",
+  "away": "BAL",
+  "final_score": {
+    "home": 13,
+    "away": 13
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 13,
+        "away": 13
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 13,
+        "away": 13
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": true
+  },
+  "volume": {
+    "home": {
+      "plays": 78,
+      "dropbacks": 44,
+      "rush_attempts": 34,
+      "pass_rate": 0.5641025641025641,
+      "run_rate": 0.4358974358974359,
+      "pass_oe": -7.247572746127844
+    },
+    "away": {
+      "plays": 62,
+      "dropbacks": 40,
+      "rush_attempts": 22,
+      "pass_rate": 0.6451612903225806,
+      "run_rate": 0.3548387096774194,
+      "pass_oe": 2.366122411143395
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 1,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 1,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.Hill",
+      "team": "BAL",
+      "quarter": 1,
+      "play_id": 423,
+      "desc": "(11:32) (Shotgun) 11-J.Brissett pass short right to 43-J.Hill to BAL 20 for 2 yards (6-P.Queen). BAL-85-J.Cuevas was injured during the play."
+    },
+    {
+      "player": "D.Metcalf",
+      "team": "PIT",
+      "quarter": 3,
+      "play_id": 2675,
+      "desc": "(4:29) (Shotgun) 2-M.Rudolph pass short right to 4-D.Metcalf to BAL 35 for 6 yards (44-M.Humphrey). BAL-44-M.Humphrey was injured during the play."
+    },
+    {
+      "player": "J.Hill",
+      "team": "BAL",
+      "quarter": 4,
+      "play_id": 3924,
+      "desc": "(2:00) (Shotgun) 43-J.Hill left tackle to BAL 48 for 7 yards (3-J.Brisker). BAL-43-J.Hill was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

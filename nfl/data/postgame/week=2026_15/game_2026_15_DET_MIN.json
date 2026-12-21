@@ -1,0 +1,107 @@
+{
+  "game_id": "2026_15_DET_MIN",
+  "week": 15,
+  "home": "MIN",
+  "away": "DET",
+  "final_score": {
+    "home": 24,
+    "away": 27
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 24,
+        "away": 27
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 24,
+        "away": 27
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 69,
+      "dropbacks": 51,
+      "rush_attempts": 18,
+      "pass_rate": 0.7391304347826086,
+      "run_rate": 0.26086956521739135,
+      "pass_oe": 5.45291006565094
+    },
+    "away": {
+      "plays": 56,
+      "dropbacks": 27,
+      "rush_attempts": 29,
+      "pass_rate": 0.48214285714285715,
+      "run_rate": 0.5178571428571428,
+      "pass_oe": -12.075212730893067
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 1,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "A.St. Brown",
+      "team": "DET",
+      "quarter": 2,
+      "play_id": 1106,
+      "desc": "(12:02) (Shotgun) 16-J.Goff pass short right to 14-A.St. Brown to DET 19 for 9 yards (51-B.Cashman; 44-J.Metellus). DET-14-A.St. Brown was injured during the play."
+    },
+    {
+      "player": "S.LaPorta",
+      "team": "DET",
+      "quarter": 2,
+      "play_id": 1164,
+      "desc": "(11:34) (Shotgun) 16-J.Goff pass short left to 87-S.LaPorta to DET 31 for 12 yards (44-J.Metellus) [15-D.Turner]. Minnesota challenged the pass completion ruling, and the play was REVERSED. (Shotgun) "
+    },
+    {
+      "player": "J.Gibbs",
+      "team": "DET",
+      "quarter": 3,
+      "play_id": 2557,
+      "desc": "(8:00) 0-J.Gibbs left end to DET 23 for 3 yards (90-T.Ingram-Dawkins; 23-J.Pierre). MIN-23-J.Pierre was injured during the play. PENALTY on MIN-90-T.Ingram-Dawkins, Face Mask, 15 yards, enforced at DE"
+    },
+    {
+      "player": "A.Jones",
+      "team": "MIN",
+      "quarter": 4,
+      "play_id": 3741,
+      "desc": "(2:28) (Shotgun) 8-K.Cousins pass short right to 33-A.Jones to DET 4 for 3 yards (21-R.McCreary). MIN-33-A.Jones was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
