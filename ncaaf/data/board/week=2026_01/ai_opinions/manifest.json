@@ -4018,5 +4018,90 @@
     "ebb4c46adec63fa370e60207b51e0400": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261221T020403Z.parquet",
+  "sha256": "7ba30dca177f9c477d69df00d5463ee47375f2124f9e3260a8d10de14048bfb1",
+  "logged_utc": "2026-12-21T02:04:03.981937+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 0,
+  "oldest_source_age_min": 12183.9,
+  "first_kickoff_utc": "2026-12-23T01:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"d677fdea16b36a6b8db435d9decff508\": \"316ba17f41fc980a\"}",
+   "components": {
+    "d677fdea16b36a6b8db435d9decff508": {
+     "pinnacle_h2h": [
+      [
+       "Arizona State Sun Devils",
+       0,
+       189
+      ],
+      [
+       "Washington Huskies",
+       0,
+       -213
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona State Sun Devils",
+       5.0,
+       -101
+      ],
+      [
+       "Washington Huskies",
+       -5.0,
+       -115
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.0,
+       -108
+      ],
+      [
+       "Under",
+       50.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Arizona State Sun Devils vs. Arizona Wildcats: Ful",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Noah Fifita accounts for 4 TDs in home finale, No.",
+      "Oregon sees Big Ten title, CFP hopes dashed with 2",
+      "Ranking the top 75 college football recruiting cla",
+      "Sources: Arizona State lands Oklahoma State's Sean",
+      "Sources: Marcus Arroyo out as Arizona State offens",
+      "Washington beats No. 14 Oregon 33-27 in 2OT to lea",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261221T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "d677fdea16b36a6b8db435d9decff508": "anchor_morning"
+   }
+  }
  }
 ]
