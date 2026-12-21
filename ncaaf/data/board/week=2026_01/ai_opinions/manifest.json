@@ -4172,5 +4172,342 @@
     "8bf72d4cb8d7d39f79e05702829dedd9": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261221T150403Z.parquet",
+  "sha256": "f8ac96e158101c2994fb87e880e01b3b9f2c0ebe08b45ec90b2aa959f02e4c45",
+  "logged_utc": "2026-12-21T15:04:03.650684+00:00",
+  "rows": 15,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 5,
+  "no_view_share": 0.6,
+  "revised_rows": 15,
+  "oldest_source_age_min": 12963.9,
+  "first_kickoff_utc": "2026-12-21T16:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"8bf72d4cb8d7d39f79e05702829dedd9\": \"c54d5abac2216ce7\", \"be5b68d6fff3371df67b57000711f8ea\": \"78806519ff6a7f06\", \"f009fa70a49dbbb086cac6fd37683994\": \"7fa7a8b02f34cce9\", \"ebb4c46adec63fa370e60207b51e0400\": \"8761709db13f2d3f\", \"d677fdea16b36a6b8db435d9decff508\": \"31e43803830dc373\"}",
+   "components": {
+    "8bf72d4cb8d7d39f79e05702829dedd9": {
+     "pinnacle_h2h": [
+      [
+       "Appalachian State Mountaineers",
+       0,
+       -201
+      ],
+      [
+       "Middle Tennessee Blue Raiders",
+       0,
+       178
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Appalachian State Mountaineers",
+       -4.5,
+       -109
+      ],
+      [
+       "Middle Tennessee Blue Raiders",
+       4.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.0,
+       -107
+      ],
+      [
+       "Under",
+       53.0,
+       -109
+      ]
+     ],
+     "news": [
+      "Gagliano throws 5 TD passes, Brown scores 3 times ",
+      "New Mexico State Aggies vs. Middle Tennessee Blue "
+     ],
+     "kalshi_snap": "snap_20261221T1507Z.parquet"
+    },
+    "be5b68d6fff3371df67b57000711f8ea": {
+     "pinnacle_h2h": [
+      [
+       "Texas State Bobcats",
+       0,
+       -403
+      ],
+      [
+       "Western Michigan Broncos",
+       0,
+       335
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Texas State Bobcats",
+       -12.5,
+       -107
+      ],
+      [
+       "Western Michigan Broncos",
+       12.5,
+       -109
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       55.5,
+       -118
+      ],
+      [
+       "Under",
+       55.5,
+       101
+      ]
+     ],
+     "news": [
+      "McCae Hillstead throws for 326 yards and a TD, Uta",
+      "Sources: Maryland targeting Western Michigan's Tay"
+     ],
+     "kalshi_snap": "snap_20261221T1507Z.parquet"
+    },
+    "f009fa70a49dbbb086cac6fd37683994": {
+     "pinnacle_h2h": [
+      [
+       "Delaware Blue Hens",
+       0,
+       -141
+      ],
+      [
+       "Miami (OH) RedHawks",
+       0,
+       127
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Delaware Blue Hens",
+       -2.5,
+       -116
+      ],
+      [
+       "Miami (OH) RedHawks",
+       2.5,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       56.0,
+       -103
+      ],
+      [
+       "Under",
+       56.0,
+       -113
+      ]
+     ],
+     "news": [
+      "Auburn's jab at Alabama leads college football riv",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14",
+      "Texas' jab at Texas A&M leads college football riv"
+     ],
+     "kalshi_snap": "snap_20261221T1507Z.parquet"
+    },
+    "ebb4c46adec63fa370e60207b51e0400": {
+     "pinnacle_h2h": [
+      [
+       "Georgia Southern Eagles",
+       0,
+       -289
+      ],
+      [
+       "Toledo Rockets",
+       0,
+       249
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Georgia Southern Eagles",
+       -7.5,
+       -108
+      ],
+      [
+       "Toledo Rockets",
+       7.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -101
+      ],
+      [
+       "Under",
+       51.5,
+       -116
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Georgia Southern's 12 sacks, Weston Bryan's 3 tota",
+      "Griffith kicks 22-yard FG as time expires, Toledo ",
+      "Louisiana Tech Bulldogs vs. Georgia Southern Eagle",
+      "Toledo Rockets vs. Ohio Bobcats: Full Highlights",
+      "What rivalries have the biggest stakes? Connelly l"
+     ],
+     "kalshi_snap": "snap_20261221T1507Z.parquet"
+    },
+    "d677fdea16b36a6b8db435d9decff508": {
+     "pinnacle_h2h": [
+      [
+       "Arizona State Sun Devils",
+       0,
+       189
+      ],
+      [
+       "Washington Huskies",
+       0,
+       -213
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona State Sun Devils",
+       5.0,
+       -101
+      ],
+      [
+       "Washington Huskies",
+       -5.0,
+       -115
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.0,
+       -108
+      ],
+      [
+       "Under",
+       50.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Arizona State Sun Devils vs. Arizona Wildcats: Ful",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Noah Fifita accounts for 4 TDs in home finale, No.",
+      "Oregon sees Big Ten title, CFP hopes dashed with 2",
+      "Ranking the top 75 college football recruiting cla",
+      "Sources: Arizona State lands Oklahoma State's Sean",
+      "Sources: Marcus Arroyo out as Arizona State offens",
+      "Washington beats No. 14 Oregon 33-27 in 2OT to lea",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261221T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "8bf72d4cb8d7d39f79e05702829dedd9": "anchor_morning",
+    "be5b68d6fff3371df67b57000711f8ea": "anchor_morning",
+    "f009fa70a49dbbb086cac6fd37683994": "anchor_morning",
+    "ebb4c46adec63fa370e60207b51e0400": "anchor_morning",
+    "d677fdea16b36a6b8db435d9decff508": "anchor_morning"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261221T151903Z.parquet",
+  "sha256": "d69465c03cbeb0e49102b341c1561b4e317b455e0b06cbbc4b232d85ebe5397c",
+  "logged_utc": "2026-12-21T15:19:03.617947+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 12978.9,
+  "first_kickoff_utc": "2026-12-21T16:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"8bf72d4cb8d7d39f79e05702829dedd9\": \"c54d5abac2216ce7\"}",
+   "components": {
+    "8bf72d4cb8d7d39f79e05702829dedd9": {
+     "pinnacle_h2h": [
+      [
+       "Appalachian State Mountaineers",
+       0,
+       -201
+      ],
+      [
+       "Middle Tennessee Blue Raiders",
+       0,
+       178
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Appalachian State Mountaineers",
+       -4.5,
+       -109
+      ],
+      [
+       "Middle Tennessee Blue Raiders",
+       4.5,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.0,
+       -107
+      ],
+      [
+       "Under",
+       53.0,
+       -109
+      ]
+     ],
+     "news": [
+      "Gagliano throws 5 TD passes, Brown scores 3 times ",
+      "New Mexico State Aggies vs. Middle Tennessee Blue "
+     ],
+     "kalshi_snap": "snap_20261221T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "8bf72d4cb8d7d39f79e05702829dedd9": "anchor_close"
+   }
+  }
  }
 ]
