@@ -5343,5 +5343,76 @@
     "33c9688a56ae6199caaa2686d405f3c6": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261222T153403Z.parquet",
+  "sha256": "4929da262b46379a8c613b019d14c871db98c8c05c59b2c9957daafbe51a33e5",
+  "logged_utc": "2026-12-22T15:34:03.827075+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 14433.9,
+  "first_kickoff_utc": "2026-12-22T18:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"f009fa70a49dbbb086cac6fd37683994\": \"90fde3a97b7d9d47\"}",
+   "components": {
+    "f009fa70a49dbbb086cac6fd37683994": {
+     "pinnacle_h2h": [
+      [
+       "Delaware Blue Hens",
+       0,
+       -141
+      ],
+      [
+       "Miami (OH) RedHawks",
+       0,
+       127
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Delaware Blue Hens",
+       -2.5,
+       -116
+      ],
+      [
+       "Miami (OH) RedHawks",
+       2.5,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       56.0,
+       -103
+      ],
+      [
+       "Under",
+       56.0,
+       -113
+      ]
+     ],
+     "news": [
+      "Auburn's jab at Alabama leads college football riv",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14",
+      "Texas' jab at Texas A&M leads college football riv"
+     ],
+     "kalshi_snap": "snap_20261222T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "f009fa70a49dbbb086cac6fd37683994": "anchor_prekick"
+   }
+  }
  }
 ]
