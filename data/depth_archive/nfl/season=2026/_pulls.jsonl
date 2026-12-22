@@ -541,3 +541,5 @@
 {"utc": "20261221T0901Z", "feed": "nflverse_depth", "file": "depth_charts.parquet", "sha256": "cbc795c3115a7dff0c4528cd0670356210ce5aa4f1a20c2a141b0846a346b289", "max_dt": "2026-12-21T07:01:27+00:00", "rows": 4970, "status": "delta"}
 {"utc":"20261221T0900Z","feed":"nflverse_injuries","file":"injuries.parquet","sha256":"0e78c446d379667793152dab697f516d7db7ff5dde7f5891f77097f314d59d1a","status":"unchanged"}
 {"utc":"20261221T0900Z","feed":"nflverse_rosters","file":"rosters_weekly.parquet","sha256":"8be0a5bf76f7a70c7e37d9192481b45d7c658d2517ad83546797c819dabadf24","status":"written"}
+{"utc": "20261222T0901Z", "feed": "nflverse_depth", "file": "depth_charts.parquet", "sha256": "9e8a64c021987fa8563e67016ed44f87382dadba57fc4ac40a400dbe73a37550", "max_dt": "2026-12-22T07:01:17+00:00", "rows": 4929, "status": "delta"}
+{"utc":"20261222T0900Z","feed":"nflverse_injuries","file":"injuries.parquet","sha256":"0e78c446d379667793152dab697f516d7db7ff5dde7f5891f77097f314d59d1a","status":"unchanged"}
