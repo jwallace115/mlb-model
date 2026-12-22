@@ -4796,5 +4796,81 @@
     "af8900e946a6840c2f6e9b3af9282d8e": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261222T010403Z.parquet",
+  "sha256": "a37def7c134d9d1dfc29d89c8a353d85d88ec3e3cc5f6692a9d365d964d0373f",
+  "logged_utc": "2026-12-22T01:04:03.623832+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 13563.9,
+  "first_kickoff_utc": "2026-12-24T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"3194427132e289fee47770503fb20f06\": \"cf83bba827f6996d\"}",
+   "components": {
+    "3194427132e289fee47770503fb20f06": {
+     "pinnacle_h2h": [
+      [
+       "Oregon State Beavers",
+       0,
+       -129
+      ],
+      [
+       "Stanford Cardinal",
+       0,
+       117
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Oregon State Beavers",
+       -2.5,
+       -105
+      ],
+      [
+       "Stanford Cardinal",
+       2.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       66.0,
+       -103
+      ],
+      [
+       "Under",
+       66.0,
+       -113
+      ]
+     ],
+     "news": [
+      "Murphy, Reichle help Oregon State close out regula",
+      "Oregon State Beavers vs. Fresno State Bulldogs: Fu",
+      "Ranking the top 75 college football recruiting cla",
+      "SMU Mustangs vs. Stanford Cardinal: Full Highlight",
+      "Sources: Paisios Polamalu, son of Troy, flips comm",
+      "Stanford rallies past SMU 35-34 on Davis Warren\u2019s ",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261222T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "3194427132e289fee47770503fb20f06": "anchor_morning"
+   }
+  }
  }
 ]
