@@ -42,8 +42,8 @@
  {
   "sport": "nfl",
   "window": "event",
-  "started_utc": "2026-12-22T20:47:04.201183+00:00",
-  "finished_utc": "2026-12-22T20:47:04.201183+00:00",
+  "started_utc": "2026-12-22T21:17:04.222112+00:00",
+  "finished_utc": "2026-12-22T21:17:04.222112+00:00",
   "result": "no_triggers",
   "step": "window_watch",
   "message": "",
@@ -52,11 +52,11 @@
  {
   "sport": "ncaaf",
   "window": "event",
-  "started_utc": "2026-12-22T20:52:37.387766+00:00",
-  "finished_utc": "2026-12-22T20:52:37.387766+00:00",
-  "result": "no_triggers",
+  "started_utc": "2026-12-22T21:27:25.965299+00:00",
+  "finished_utc": "2026-12-22T21:27:25.965299+00:00",
+  "result": "COMPLETE",
   "step": "window_watch",
-  "message": "",
-  "freeze_file": null
+  "message": "['anchor_close']",
+  "freeze_file": "ai_opinions_20261222T211903Z.parquet"
  }
 ]
