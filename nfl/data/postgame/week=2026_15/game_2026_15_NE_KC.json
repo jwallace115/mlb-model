@@ -1,0 +1,107 @@
+{
+  "game_id": "2026_15_NE_KC",
+  "week": 15,
+  "home": "KC",
+  "away": "NE",
+  "final_score": {
+    "home": 20,
+    "away": 23
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 23
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 23
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 63,
+      "dropbacks": 29,
+      "rush_attempts": 34,
+      "pass_rate": 0.4603174603174603,
+      "run_rate": 0.5396825396825398,
+      "pass_oe": -5.916061342665643
+    },
+    "away": {
+      "plays": 73,
+      "dropbacks": 40,
+      "rush_attempts": 33,
+      "pass_rate": 0.547945205479452,
+      "run_rate": 0.452054794520548,
+      "pass_oe": -13.659212640241572
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "E.Johnson",
+      "team": "KC",
+      "quarter": 3,
+      "play_id": 2469,
+      "desc": "(11:26) (Shotgun) 10-E.Johnson up the middle to KC 47 for 3 yards (4-C.Woodson). KC-52-C.Humphrey was injured during the play."
+    },
+    {
+      "player": "C.Kiner",
+      "team": "NE",
+      "quarter": 3,
+      "play_id": 3056,
+      "desc": "(2:29) 9-C.Kiner up the middle to NE 24 for no gain (27-C.Conner). NE-9-C.Kiner was injured during the play."
+    },
+    {
+      "player": "R.Stevenson",
+      "team": "NE",
+      "quarter": 3,
+      "play_id": 3078,
+      "desc": "(2:09) (Shotgun) 77-B.Brown reported in as eligible. Direct snap to 38-R.Stevenson. 38-R.Stevenson left tackle to NE 31 for 7 yards (20-N.Williams; 5-M.Delane). NE-44-R.Gilliam was injured during the "
+    },
+    {
+      "player": "R.Stevenson",
+      "team": "NE",
+      "quarter": 4,
+      "play_id": 3640,
+      "desc": "(5:53) 38-R.Stevenson up the middle to NE 37 for 1 yard (32-N.Bolton; 23-D.Tranquill). KC-91-F.Anudike-Uzomah was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
