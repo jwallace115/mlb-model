@@ -6279,5 +6279,75 @@
     "f035cad2bdb8b19bf0938d18f4915676": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261223T181903Z.parquet",
+  "sha256": "dff36e9ec7053cd55a7e2b46769a7493b210f384d63d85e7fc55a206857398cc",
+  "logged_utc": "2026-12-23T18:19:03.772841+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 3,
+  "oldest_source_age_min": 16038.9,
+  "first_kickoff_utc": "2026-12-23T19:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"f035cad2bdb8b19bf0938d18f4915676\": \"115362a361d67746\"}",
+   "components": {
+    "f035cad2bdb8b19bf0938d18f4915676": {
+     "pinnacle_h2h": [
+      [
+       "Jacksonville State Gamecocks",
+       0,
+       119
+      ],
+      [
+       "Louisiana Ragin Cajuns",
+       0,
+       -131
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville State Gamecocks",
+       2.5,
+       -105
+      ],
+      [
+       "Louisiana Ragin Cajuns",
+       -2.5,
+       -111
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -101
+      ],
+      [
+       "Under",
+       51.5,
+       -116
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14"
+     ],
+     "kalshi_snap": "snap_20261223T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "f035cad2bdb8b19bf0938d18f4915676": "anchor_close"
+   }
+  }
  }
 ]
