@@ -1,6 +1,6 @@
 # WHY Summary — Week 7
 
-Generated: 2026-12-22T12:57:36.847499+00:00
+Generated: 2026-12-23T12:42:54.609660+00:00
 
 
 ## Graded rows

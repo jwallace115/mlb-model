@@ -1,6 +1,6 @@
 # WHY Summary — Week 10
 
-Generated: 2026-12-22T12:57:37.486461+00:00
+Generated: 2026-12-23T12:42:55.118981+00:00
 
 
 ## Graded rows
