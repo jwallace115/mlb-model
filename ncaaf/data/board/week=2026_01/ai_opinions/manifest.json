@@ -6349,5 +6349,84 @@
     "f035cad2bdb8b19bf0938d18f4915676": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261223T193403Z.parquet",
+  "sha256": "760bee9408b70ce999ee69c86058a59a397de75b3d8e556ee838db05e7b85921",
+  "logged_utc": "2026-12-23T19:34:03.788489+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 16113.9,
+  "first_kickoff_utc": "2026-12-23T22:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"af8900e946a6840c2f6e9b3af9282d8e\": \"1bb88d50e26b3d57\"}",
+   "components": {
+    "af8900e946a6840c2f6e9b3af9282d8e": {
+     "pinnacle_h2h": [
+      [
+       "Air Force Falcons",
+       0,
+       -306
+      ],
+      [
+       "UTSA Roadrunners",
+       0,
+       263
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Air Force Falcons",
+       -7.5,
+       -114
+      ],
+      [
+       "UTSA Roadrunners",
+       7.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.5,
+       -107
+      ],
+      [
+       "Under",
+       53.5,
+       -109
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261223T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "af8900e946a6840c2f6e9b3af9282d8e": "anchor_prekick"
+   }
+  }
  }
 ]
