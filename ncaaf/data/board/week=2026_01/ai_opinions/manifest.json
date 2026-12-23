@@ -5879,5 +5879,335 @@
     "d677fdea16b36a6b8db435d9decff508": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261223T150403Z.parquet",
+  "sha256": "68fa2c46b246b792d5dcbaed5c558098e41d39459ed5f639806bf6c63761f0dc",
+  "logged_utc": "2026-12-23T15:04:03.986240+00:00",
+  "rows": 18,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 6,
+  "no_view_share": 0.722,
+  "revised_rows": 18,
+  "oldest_source_age_min": 15843.9,
+  "first_kickoff_utc": "2026-12-23T19:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"f035cad2bdb8b19bf0938d18f4915676\": \"e6766416f022c105\", \"af8900e946a6840c2f6e9b3af9282d8e\": \"b7377ab06d8aba68\", \"3194427132e289fee47770503fb20f06\": \"fa9341cc26f745a7\", \"33c9688a56ae6199caaa2686d405f3c6\": \"26896fa73a63a620\", \"1d8ed3ff037e6fa3ff36d672ef0468ee\": \"9268c34122774045\", \"6fd97de30fbff4a569670f4fd117c34f\": \"c53b4210b2e1ec5d\"}",
+   "components": {
+    "f035cad2bdb8b19bf0938d18f4915676": {
+     "pinnacle_h2h": [
+      [
+       "Jacksonville State Gamecocks",
+       0,
+       119
+      ],
+      [
+       "Louisiana Ragin Cajuns",
+       0,
+       -131
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Jacksonville State Gamecocks",
+       2.5,
+       -105
+      ],
+      [
+       "Louisiana Ragin Cajuns",
+       -2.5,
+       -111
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -101
+      ],
+      [
+       "Under",
+       51.5,
+       -116
+      ]
+     ],
+     "news": [
+      "Betting lines for conference championships: Utes, ",
+      "Caden Creel runs for 2-yard TD",
+      "Creel leads Jacksonville State over Delaware 28-14"
+     ],
+     "kalshi_snap": "snap_20261223T1507Z.parquet"
+    },
+    "af8900e946a6840c2f6e9b3af9282d8e": {
+     "pinnacle_h2h": [
+      [
+       "Air Force Falcons",
+       0,
+       -306
+      ],
+      [
+       "UTSA Roadrunners",
+       0,
+       263
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Air Force Falcons",
+       -7.5,
+       -114
+      ],
+      [
+       "UTSA Roadrunners",
+       7.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       53.5,
+       -107
+      ],
+      [
+       "Under",
+       53.5,
+       -109
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "Auburn's jab at Alabama leads college football riv",
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Owen McCown, AJ Wilson lead UTSA to 28-22 win over",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Tulsa Golden Hurricane vs. UTSA Roadrunners: Full ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261223T1507Z.parquet"
+    },
+    "3194427132e289fee47770503fb20f06": {
+     "pinnacle_h2h": [
+      [
+       "Oregon State Beavers",
+       0,
+       -129
+      ],
+      [
+       "Stanford Cardinal",
+       0,
+       117
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Oregon State Beavers",
+       -2.5,
+       -105
+      ],
+      [
+       "Stanford Cardinal",
+       2.5,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       66.0,
+       -103
+      ],
+      [
+       "Under",
+       66.0,
+       -113
+      ]
+     ],
+     "news": [
+      "Murphy, Reichle help Oregon State close out regula",
+      "Oregon State Beavers vs. Fresno State Bulldogs: Fu",
+      "Ranking the top 75 college football recruiting cla",
+      "SMU Mustangs vs. Stanford Cardinal: Full Highlight",
+      "Sources: Paisios Polamalu, son of Troy, flips comm",
+      "Stanford rallies past SMU 35-34 on Davis Warren\u2019s ",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261223T1507Z.parquet"
+    },
+    "33c9688a56ae6199caaa2686d405f3c6": {
+     "pinnacle_h2h": [
+      [
+       "Liberty Flames",
+       0,
+       -149
+      ],
+      [
+       "New Mexico Lobos",
+       0,
+       134
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Liberty Flames",
+       -3.0,
+       -109
+      ],
+      [
+       "New Mexico Lobos",
+       3.0,
+       -107
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.0,
+       -108
+      ],
+      [
+       "Under",
+       42.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "Betting lines for conference championships: Utes, ",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "Liberty Flames vs. Missouri State Bears: Full High",
+      "New Mexico's Jason Eck reaches deal to become TCU ",
+      "No. 21 Liberty beats Missouri State 52-29 to clinc",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "Sibley runs for 2 TDs as New Mexico beats Air Forc",
+      "Sources: New Mexico's Jason Eck finalizes deal to ",
+      "TCU eyes New Mexico's Jason Eck for next coach, so",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Which teams have the best odds to make the College",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261223T1507Z.parquet"
+    },
+    "1d8ed3ff037e6fa3ff36d672ef0468ee": {
+     "pinnacle_h2h": [
+      [
+       "Tulane Green Wave",
+       0,
+       119
+      ],
+      [
+       "Wyoming Cowboys",
+       0,
+       -131
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Tulane Green Wave",
+       2.5,
+       -108
+      ],
+      [
+       "Wyoming Cowboys",
+       -2.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       45.5,
+       -108
+      ],
+      [
+       "Under",
+       45.5,
+       -108
+      ]
+     ],
+     "news": [
+      "Allstate Playoff Predictor",
+      "Cyncir Bowers scores twice, runs for 134 yards and",
+      "Hamilton's late pick-6 helps South Florida pull aw",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "Ranking the top 75 college football recruiting cla",
+      "Tulane Green Wave vs. South Florida Bulls: Full Hi"
+     ],
+     "kalshi_snap": "snap_20261223T1507Z.parquet"
+    },
+    "6fd97de30fbff4a569670f4fd117c34f": {
+     "pinnacle_h2h": [
+      [
+       "San Diego State Aztecs",
+       0,
+       115
+      ],
+      [
+       "UNLV Rebels",
+       0,
+       -128
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "San Diego State Aztecs",
+       2.5,
+       -111
+      ],
+      [
+       "UNLV Rebels",
+       -2.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -106
+      ],
+      [
+       "Under",
+       51.5,
+       -110
+      ]
+     ],
+     "news": [
+      "Allstate Playoff Predictor",
+      "Backup QB Julian Dugger guides Washington State pa",
+      "Betting lines for conference championships: Utes, ",
+      "Jackson Arnold, Jai'Den Thomas propel UNLV to 34-1",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "Ranking the top 75 college football recruiting cla",
+      "San Diego State Aztecs vs. Washington State Cougar"
+     ],
+     "kalshi_snap": "snap_20261223T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "f035cad2bdb8b19bf0938d18f4915676": "anchor_morning",
+    "af8900e946a6840c2f6e9b3af9282d8e": "anchor_morning",
+    "3194427132e289fee47770503fb20f06": "anchor_morning",
+    "33c9688a56ae6199caaa2686d405f3c6": "anchor_morning",
+    "1d8ed3ff037e6fa3ff36d672ef0468ee": "anchor_morning",
+    "6fd97de30fbff4a569670f4fd117c34f": "anchor_morning"
+   }
+  }
  }
 ]
