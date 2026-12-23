@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:30:02.339654+00:00",
+  "generated_at": "2026-12-23T10:30:01.472767+00:00",
   "overall_status": "RED",
   "checks": {
     "cron_jobs": {
@@ -9,115 +9,115 @@
           "job": "mlb_prelim",
           "status": "STALE",
           "last_run": "2026-10-08T06:00:21.810749+00:00",
-          "hours_since_run": 1804.5
+          "hours_since_run": 1828.5
         },
         {
           "job": "mlb_confirm",
           "status": "STALE",
           "last_run": "2026-10-07T11:00:09.560030+00:00",
-          "hours_since_run": 1823.5
+          "hours_since_run": 1847.5
         },
         {
           "job": "nhl_morning",
           "status": "OK",
-          "last_run": "2026-12-21T11:09:29.761142+00:00",
+          "last_run": "2026-12-22T11:11:01.213643+00:00",
           "hours_since_run": 23.3
         },
         {
           "job": "nhl_evening",
           "status": "OK",
-          "last_run": "2026-12-21T22:31:00.435401+00:00",
+          "last_run": "2026-12-22T22:31:00.167817+00:00",
           "hours_since_run": 12.0
         },
         {
           "job": "soccer",
           "status": "OK",
-          "last_run": "2026-12-21T14:00:16.930789+00:00",
+          "last_run": "2026-12-22T14:00:21.077129+00:00",
           "hours_since_run": 20.5
         },
         {
           "job": "results",
           "status": "STALE",
           "last_run": "2026-10-08T05:55:01.734185+00:00",
-          "hours_since_run": 1804.6
+          "hours_since_run": 1828.6
         },
         {
           "job": "lines_open",
           "status": "OK",
-          "last_run": "2026-12-22T06:05:02.841535+00:00",
+          "last_run": "2026-12-23T06:05:03.454530+00:00",
           "hours_since_run": 4.4
         },
         {
           "job": "lines_closing",
           "status": "OK",
-          "last_run": "2026-12-22T03:00:06.038541+00:00",
+          "last_run": "2026-12-23T03:00:06.665478+00:00",
           "hours_since_run": 7.5
         },
         {
           "job": "scratch_check",
           "status": "STALE",
           "last_run": "2026-10-01T22:30:09.047421+00:00",
-          "hours_since_run": 1956.0
+          "hours_since_run": 1980.0
         },
         {
           "job": "nrfi_helper",
           "status": "OK",
-          "last_run": "2026-12-22T10:06:12.128770+00:00",
+          "last_run": "2026-12-23T10:06:06.845663+00:00",
           "hours_since_run": 0.4
         },
         {
           "job": "pitcher_logs_update",
           "status": "OK",
-          "last_run": "2026-12-22T05:50:15.411404+00:00",
+          "last_run": "2026-12-23T05:50:15.826928+00:00",
           "hours_since_run": 4.7
         },
         {
           "job": "statcast_update",
           "status": "OK",
-          "last_run": "2026-12-22T04:01:10.989650+00:00",
+          "last_run": "2026-12-23T04:01:12.131105+00:00",
           "hours_since_run": 6.5
         },
         {
           "job": "team_totals_pull",
           "status": "OK",
-          "last_run": "2026-12-21T11:05:10.016463+00:00",
+          "last_run": "2026-12-22T11:05:11.148337+00:00",
           "hours_since_run": 23.4
         },
         {
           "job": "push_daemon",
           "status": "OK",
-          "last_run": "2026-12-22T10:00:08.377597+00:00",
+          "last_run": "2026-12-23T10:00:07.915588+00:00",
           "hours_since_run": 0.5
         },
         {
           "job": "wnba_features",
           "status": "STALE",
           "last_run": "2026-10-01T12:00:17.998154+00:00",
-          "hours_since_run": 1966.5
+          "hours_since_run": 1990.5
         },
         {
           "job": "wnba_model",
           "status": "STALE",
           "last_run": "2026-10-01T12:30:14.447929+00:00",
-          "hours_since_run": 1966.0
+          "hours_since_run": 1990.0
         },
         {
           "job": "wnba_archetypes",
           "status": "STALE",
           "last_run": "2026-10-01T13:00:32.285915+00:00",
-          "hours_since_run": 1965.5
+          "hours_since_run": 1989.5
         },
         {
           "job": "wnba_live",
           "status": "STALE",
           "last_run": "2026-10-01T02:00:01.352143+00:00",
-          "hours_since_run": 1976.5
+          "hours_since_run": 2000.5
         },
         {
           "job": "wnba_push",
           "status": "STALE",
           "last_run": "2026-10-01T03:00:01.985975+00:00",
-          "hours_since_run": 1975.5
+          "hours_since_run": 1999.5
         }
       ]
     },
@@ -129,7 +129,7 @@
           "status": "STALE",
           "size_kb": 75.9,
           "last_modified": "2026-10-08T06:00:21.810749+00:00",
-          "hours_since_modified": 1804.5,
+          "hours_since_modified": 1828.5,
           "record_count": 129
         },
         {
@@ -137,23 +137,23 @@
           "status": "STALE",
           "size_kb": 85.4,
           "last_modified": "2026-12-13T11:00:21.322003+00:00",
-          "hours_since_modified": 215.5,
+          "hours_since_modified": 239.5,
           "record_count": 962
         },
         {
           "file": "golf_shadow",
           "status": "OK",
-          "size_kb": 3330.4,
-          "last_modified": "2026-12-21T12:01:09.452317+00:00",
-          "hours_since_modified": 22.5,
-          "record_count": 188295
+          "size_kb": 3333.3,
+          "last_modified": "2026-12-22T13:00:57.241513+00:00",
+          "hours_since_modified": 21.5,
+          "record_count": 189905
         },
         {
           "file": "wnba_matchup_board",
           "status": "STALE",
           "size_kb": 38.3,
           "last_modified": "2026-04-02T18:01:13+00:00",
-          "hours_since_modified": 6328.5,
+          "hours_since_modified": 6352.5,
           "record_count": 959
         },
         {
@@ -166,7 +166,7 @@
           "status": "STALE",
           "size_kb": 58.4,
           "last_modified": "2026-10-25T20:00:17.342210+00:00",
-          "hours_since_modified": 1382.5,
+          "hours_since_modified": 1406.5,
           "record_count": 107
         },
         {
@@ -174,7 +174,7 @@
           "status": "STALE",
           "size_kb": 34.2,
           "last_modified": "2026-10-25T20:00:17.344210+00:00",
-          "hours_since_modified": 1382.5,
+          "hours_since_modified": 1406.5,
           "record_count": 84
         },
         {
@@ -182,7 +182,7 @@
           "status": "STALE",
           "size_kb": 43.7,
           "last_modified": "2026-10-25T20:00:17.340210+00:00",
-          "hours_since_modified": 1382.5,
+          "hours_since_modified": 1406.5,
           "record_count": 107
         },
         {
@@ -190,7 +190,7 @@
           "status": "STALE",
           "size_kb": 77.4,
           "last_modified": "2026-10-25T20:00:17.348210+00:00",
-          "hours_since_modified": 1382.5,
+          "hours_since_modified": 1406.5,
           "record_count": 185
         },
         {
@@ -198,7 +198,7 @@
           "status": "STALE",
           "size_kb": 45.8,
           "last_modified": "2026-10-25T20:00:17.340210+00:00",
-          "hours_since_modified": 1382.5,
+          "hours_since_modified": 1406.5,
           "record_count": 107
         },
         {
@@ -206,7 +206,7 @@
           "status": "STALE",
           "size_kb": 186.5,
           "last_modified": "2026-10-25T20:00:17.383210+00:00",
-          "hours_since_modified": 1382.5,
+          "hours_since_modified": 1406.5,
           "record_count": 396
         },
         {
@@ -214,7 +214,7 @@
           "status": "STALE",
           "size_kb": 1498.9,
           "last_modified": "2026-10-29T11:05:11.537598+00:00",
-          "hours_since_modified": 1295.4,
+          "hours_since_modified": 1319.4,
           "record_count": 1577
         },
         {
@@ -222,7 +222,7 @@
           "status": "STALE",
           "size_kb": 56.4,
           "last_modified": "2026-12-13T11:00:09.842834+00:00",
-          "hours_since_modified": 215.5,
+          "hours_since_modified": 239.5,
           "record_count": 4
         },
         {
@@ -230,7 +230,7 @@
           "status": "STALE",
           "size_kb": 711.9,
           "last_modified": "2026-10-08T06:00:09.106568+00:00",
-          "hours_since_modified": 1804.5,
+          "hours_since_modified": 1828.5,
           "record_count": 4
         },
         {
@@ -238,7 +238,7 @@
           "status": "STALE",
           "size_kb": 34.5,
           "last_modified": "2026-10-08T06:05:03.626769+00:00",
-          "hours_since_modified": 1804.4,
+          "hours_since_modified": 1828.4,
           "record_count": 4
         },
         {
@@ -246,7 +246,7 @@
           "status": "STALE",
           "size_kb": 22.1,
           "last_modified": "2026-10-08T06:05:03.634769+00:00",
-          "hours_since_modified": 1804.4,
+          "hours_since_modified": 1828.4,
           "record_count": 4
         },
         {
@@ -303,7 +303,7 @@
     },
     "dashboard": {
       "status": "GREEN",
-      "last_push": "2026-12-22 10:00:04 +0000",
+      "last_push": "2026-12-23 10:00:03 +0000",
       "hours_ago": 0.5
     },
     "signal_activity": {
@@ -327,35 +327,35 @@
     "nba_macbook_sync": {
       "status": "YELLOW",
       "last_sync": "2026-10-04T11:30:12.648865+00:00",
-      "hours_ago": 1895.0
+      "hours_ago": 1919.0
     }
   },
   "warnings": [
-    "Cron stale: mlb_prelim (1804h ago)",
-    "Cron stale: mlb_confirm (1823h ago)",
-    "Cron stale: results (1805h ago)",
-    "Cron stale: scratch_check (1956h ago)",
-    "Cron stale: wnba_features (1966h ago)",
-    "Cron stale: wnba_model (1966h ago)",
-    "Cron stale: wnba_archetypes (1965h ago)",
-    "Cron stale: wnba_live (1977h ago)",
-    "Cron stale: wnba_push (1976h ago)",
-    "Signal file stale: mlb_v1 (1804h)",
-    "Signal file stale: nhl (215h)",
-    "Signal file stale: wnba_matchup_board (6328h)",
-    "Shadow log stale: cs013_shadow (1382h)",
-    "Shadow log stale: cs028_shadow (1382h)",
-    "Shadow log stale: cs004_shadow (1382h)",
-    "Shadow log stale: kp04_shadow (1382h)",
-    "Shadow log stale: combined_short_exit_shadow (1382h)",
-    "Shadow log stale: shadow_signals (1382h)",
-    "Shadow log stale: team_total_shadow (1295h)",
-    "Shadow log stale: nhl_shadow_aligned (215h)",
-    "Shadow log stale: nrfi_selector (1804h)",
-    "Shadow log stale: mlb_night_dog_shadow (1804h)",
-    "Shadow log stale: mlb_bp_adv_dog_shadow (1804h)",
+    "Cron stale: mlb_prelim (1828h ago)",
+    "Cron stale: mlb_confirm (1847h ago)",
+    "Cron stale: results (1829h ago)",
+    "Cron stale: scratch_check (1980h ago)",
+    "Cron stale: wnba_features (1990h ago)",
+    "Cron stale: wnba_model (1990h ago)",
+    "Cron stale: wnba_archetypes (1989h ago)",
+    "Cron stale: wnba_live (2001h ago)",
+    "Cron stale: wnba_push (1999h ago)",
+    "Signal file stale: mlb_v1 (1828h)",
+    "Signal file stale: nhl (239h)",
+    "Signal file stale: wnba_matchup_board (6352h)",
+    "Shadow log stale: cs013_shadow (1406h)",
+    "Shadow log stale: cs028_shadow (1406h)",
+    "Shadow log stale: cs004_shadow (1406h)",
+    "Shadow log stale: kp04_shadow (1406h)",
+    "Shadow log stale: combined_short_exit_shadow (1406h)",
+    "Shadow log stale: shadow_signals (1406h)",
+    "Shadow log stale: team_total_shadow (1319h)",
+    "Shadow log stale: nhl_shadow_aligned (239h)",
+    "Shadow log stale: nrfi_selector (1828h)",
+    "Shadow log stale: mlb_night_dog_shadow (1828h)",
+    "Shadow log stale: mlb_bp_adv_dog_shadow (1828h)",
     "Ungraded signals: nba (53 gaps)",
-    "NBA MacBook sync stale (1895h)"
+    "NBA MacBook sync stale (1919h)"
   ],
   "errors": [
     "Soccer canonical empty \u2014 pipeline likely broken"
