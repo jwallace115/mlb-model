@@ -7252,5 +7252,79 @@
     "81b0c9d71581164c4ad3a7649eb2eb90": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261224T210403Z.parquet",
+  "sha256": "737677e590abb5080035eecd479d973898f5a959e3540c98e46f1583a21201d9",
+  "logged_utc": "2026-12-24T21:04:03.811366+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 17643.9,
+  "first_kickoff_utc": "2026-12-25T00:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"6fd97de30fbff4a569670f4fd117c34f\": \"9760c13d90120299\"}",
+   "components": {
+    "6fd97de30fbff4a569670f4fd117c34f": {
+     "pinnacle_h2h": [
+      [
+       "San Diego State Aztecs",
+       0,
+       115
+      ],
+      [
+       "UNLV Rebels",
+       0,
+       -128
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "San Diego State Aztecs",
+       2.5,
+       -111
+      ],
+      [
+       "UNLV Rebels",
+       -2.5,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -106
+      ],
+      [
+       "Under",
+       51.5,
+       -110
+      ]
+     ],
+     "news": [
+      "Allstate Playoff Predictor",
+      "Backup QB Julian Dugger guides Washington State pa",
+      "Betting lines for conference championships: Utes, ",
+      "Jackson Arnold, Jai'Den Thomas propel UNLV to 34-1",
+      "North Dakota St. wins tiebreaker over UNLV, Wyomin",
+      "Ranking the top 75 college football recruiting cla",
+      "San Diego State Aztecs vs. Washington State Cougar"
+     ],
+     "kalshi_snap": "snap_20261224T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "6fd97de30fbff4a569670f4fd117c34f": "anchor_prekick"
+   }
+  }
  }
 ]
