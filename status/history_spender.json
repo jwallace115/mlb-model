@@ -1,29 +1,17 @@
 {
  "latest": {
-  "run_utc": "2026-12-23T06:10:03Z",
-  "finished_utc": "2026-12-23T06:10:08Z",
+  "run_utc": "2026-12-24T06:10:02Z",
+  "finished_utc": "2026-12-24T06:10:07Z",
   "key_fp": "ac6e89a0",
   "remaining_start": 0,
   "remaining_end": 0,
-  "reserve": 122000,
+  "reserve": 114000,
   "spent": 0,
   "calls": 0,
-  "stop_reason": "reserve reached (remaining 0 <= reserve 122000)",
+  "stop_reason": "reserve reached (remaining 0 <= reserve 114000)",
   "jobs": {}
  },
  "runs": [
-  {
-   "run_utc": "2026-10-24T06:10:03Z",
-   "finished_utc": "2026-10-24T06:10:09Z",
-   "key_fp": "ac6e89a0",
-   "remaining_start": 113062,
-   "remaining_end": 113062,
-   "reserve": 114000,
-   "spent": 0,
-   "calls": 0,
-   "stop_reason": "reserve reached (remaining 113062 <= reserve 114000)",
-   "jobs": {}
-  },
   {
    "run_utc": "2026-10-25T06:10:03Z",
    "finished_utc": "2026-10-25T06:15:37Z",
@@ -3887,6 +3875,18 @@
    "spent": 0,
    "calls": 0,
    "stop_reason": "reserve reached (remaining 0 <= reserve 122000)",
+   "jobs": {}
+  },
+  {
+   "run_utc": "2026-12-24T06:10:02Z",
+   "finished_utc": "2026-12-24T06:10:07Z",
+   "key_fp": "ac6e89a0",
+   "remaining_start": 0,
+   "remaining_end": 0,
+   "reserve": 114000,
+   "spent": 0,
+   "calls": 0,
+   "stop_reason": "reserve reached (remaining 0 <= reserve 114000)",
    "jobs": {}
   }
  ]
