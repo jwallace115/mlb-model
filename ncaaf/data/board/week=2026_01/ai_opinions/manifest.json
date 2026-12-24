@@ -7326,5 +7326,77 @@
     "6fd97de30fbff4a569670f4fd117c34f": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261224T223403Z.parquet",
+  "sha256": "7abdb52fda2524eeaf1995c59551b771a44af68e0ceabc13aebb1ae3dbda02cc",
+  "logged_utc": "2026-12-24T22:34:03.351136+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 0,
+  "oldest_source_age_min": 17733.9,
+  "first_kickoff_utc": "2026-12-26T22:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"68a4f15bd92b2fba6805710e62db9180\": \"b5835856282e2936\"}",
+   "components": {
+    "68a4f15bd92b2fba6805710e62db9180": {
+     "pinnacle_h2h": [
+      [
+       "Central Michigan Chippewas",
+       0,
+       113
+      ],
+      [
+       "Marshall Thundering Herd",
+       0,
+       -125
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Central Michigan Chippewas",
+       2.0,
+       -106
+      ],
+      [
+       "Marshall Thundering Herd",
+       -2.0,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       49.0,
+       -106
+      ],
+      [
+       "Under",
+       49.0,
+       -110
+      ]
+     ],
+     "news": [
+      "Central Michigan Chippewas vs. Ball State Cardinal",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Hitchens makes late interception and Central Michi",
+      "Marshall Thundering Herd vs. UL Monroe Warhawks: F",
+      "TJ Lester powers Marshall past UL Monroe 27-17"
+     ],
+     "kalshi_snap": "snap_20261224T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "68a4f15bd92b2fba6805710e62db9180": "anchor_morning"
+   }
+  }
  }
 ]
