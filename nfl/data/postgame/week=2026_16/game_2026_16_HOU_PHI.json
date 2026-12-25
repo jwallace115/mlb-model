@@ -1,0 +1,93 @@
+{
+  "game_id": "2026_16_HOU_PHI",
+  "week": 16,
+  "home": "PHI",
+  "away": "HOU",
+  "final_score": {
+    "home": 13,
+    "away": 17
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 13,
+        "away": 17
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 13,
+        "away": 17
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 57,
+      "dropbacks": 29,
+      "rush_attempts": 28,
+      "pass_rate": 0.5087719298245614,
+      "run_rate": 0.49122807017543857,
+      "pass_oe": -12.258155088303452
+    },
+    "away": {
+      "plays": 65,
+      "dropbacks": 28,
+      "rush_attempts": 37,
+      "pass_rate": 0.4307692307692308,
+      "run_rate": 0.5692307692307692,
+      "pass_oe": -20.878090994323003
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "W.Marks",
+      "team": "HOU",
+      "quarter": 2,
+      "play_id": 1012,
+      "desc": "(12:56) 4-W.Marks left end to HOU 18 for no gain (11-J.Campbell; 57-A.Epenesa). PHI-54-J.Trotter was injured during the play. PENALTY on HOU-64-F.Nwaiwu, Offensive Holding, 9 yards, enforced at HOU 18"
+    },
+    {
+      "player": "E.Demercado",
+      "team": "HOU",
+      "quarter": 3,
+      "play_id": 2222,
+      "desc": "(14:19) 21-E.Demercado right guard to HOU 46 for 2 yards (98-J.Carter). HOU-71-B.Smith was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
