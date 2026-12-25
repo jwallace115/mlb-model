@@ -7398,5 +7398,79 @@
     "68a4f15bd92b2fba6805710e62db9180": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261225T031903Z.parquet",
+  "sha256": "f366c51ac6bcab5091359ba1e1f8d5748a3c5beb01728672f2735af6288cd303",
+  "logged_utc": "2026-12-25T03:19:03.090465+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 18018.9,
+  "first_kickoff_utc": "2026-12-27T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"91cd365f6b05c2b79cfade8a41549b89\": \"8827b26b888adbfa\"}",
+   "components": {
+    "91cd365f6b05c2b79cfade8a41549b89": {
+     "pinnacle_h2h": [
+      [
+       "Minnesota Golden Gophers",
+       0,
+       150
+      ],
+      [
+       "UCF Knights",
+       0,
+       -167
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Minnesota Golden Gophers",
+       3.5,
+       -114
+      ],
+      [
+       "UCF Knights",
+       -3.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.5,
+       -108
+      ],
+      [
+       "Under",
+       41.5,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Colorado runs through UCF in 47-28 win as speculat",
+      "Minnesota QB Drake Lindsey planning to enter trans",
+      "Ranking the top 75 college football recruiting cla",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Wisconsin trounces Minnesota 28-5 to regain posses"
+     ],
+     "kalshi_snap": "snap_20261225T0307Z.parquet"
+    }
+   },
+   "triggers": {
+    "91cd365f6b05c2b79cfade8a41549b89": "anchor_morning"
+   }
+  }
  }
 ]
