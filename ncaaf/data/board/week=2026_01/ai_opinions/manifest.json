@@ -7472,5 +7472,286 @@
     "91cd365f6b05c2b79cfade8a41549b89": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261225T150403Z.parquet",
+  "sha256": "ad975d087c04b4cf2e5f2d173c3e72e21496a68c4dfde2f8b35383eb7e2e62d8",
+  "logged_utc": "2026-12-25T15:04:03.677008+00:00",
+  "rows": 15,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 5,
+  "no_view_share": 0.667,
+  "revised_rows": 15,
+  "oldest_source_age_min": 18723.9,
+  "first_kickoff_utc": "2026-12-26T17:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"e69eb022c3cc916714a48e311539e72e\": \"e3db0daf2413c508\", \"59f9bd5bf7d7825ad41dc7ac9d7a331d\": \"daeacb566d38a7fd\", \"81b0c9d71581164c4ad3a7649eb2eb90\": \"c07c6d3d51f04e53\", \"68a4f15bd92b2fba6805710e62db9180\": \"e6c37d0501752ef7\", \"91cd365f6b05c2b79cfade8a41549b89\": \"93e9e01940f958e0\"}",
+   "components": {
+    "e69eb022c3cc916714a48e311539e72e": {
+     "pinnacle_h2h": [
+      [
+       "Northwestern Wildcats",
+       0,
+       -118
+      ],
+      [
+       "Virginia Cavaliers",
+       0,
+       107
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Northwestern Wildcats",
+       -1.0,
+       -112
+      ],
+      [
+       "Virginia Cavaliers",
+       1.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.5,
+       -109
+      ],
+      [
+       "Under",
+       42.5,
+       -107
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Nicco Marchiol passes for 2 TDs, runs in one; Nort",
+      "Ranking the top 75 college football recruiting cla",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Virginia Cavaliers vs. Virginia Tech Hokies: Full ",
+      "Virginia defense scores twice in 37-13 rout of Vir",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261225T1507Z.parquet"
+    },
+    "59f9bd5bf7d7825ad41dc7ac9d7a331d": {
+     "pinnacle_h2h": [
+      [
+       "James Madison Dukes",
+       0,
+       -170
+      ],
+      [
+       "Pittsburgh Panthers",
+       0,
+       152
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "James Madison Dukes",
+       -3.5,
+       -108
+      ],
+      [
+       "Pittsburgh Panthers",
+       3.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -108
+      ],
+      [
+       "Under",
+       51.5,
+       -108
+      ]
+     ],
+     "news": [
+      "Coastal Carolina Chanticleers vs. James Madison Du",
+      "Cromwell dashes for 156 as James Madison routs Coa",
+      "Pittsburgh Panthers vs. California Golden Bears: F",
+      "Ranking the top 75 college football recruiting cla",
+      "Sagapolutele throws for 356 yards and 2 TDs, Dunn ",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261225T1507Z.parquet"
+    },
+    "81b0c9d71581164c4ad3a7649eb2eb90": {
+     "pinnacle_h2h": [
+      [
+       "Illinois Fighting Illini",
+       0,
+       219
+      ],
+      [
+       "North Carolina Tar Heels",
+       0,
+       -250
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Illinois Fighting Illini",
+       6.5,
+       -102
+      ],
+      [
+       "North Carolina Tar Heels",
+       -6.5,
+       -114
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       48.0,
+       -108
+      ],
+      [
+       "Under",
+       48.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Belichick lands ESPN top 300 QB Blake Roskopf for ",
+      "Illinois announces another 3-year extension for OC",
+      "NC State Wolfpack vs. North Carolina Tar Heels: Fu",
+      "Nicco Marchiol passes for 2 TDs, runs in one; Nort",
+      "North Carolina gains bowl eligibility in Belichick",
+      "Ranking the top 75 college football recruiting cla",
+      "UNC becomes bowl eligible for first time with Bill",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261225T1507Z.parquet"
+    },
+    "68a4f15bd92b2fba6805710e62db9180": {
+     "pinnacle_h2h": [
+      [
+       "Central Michigan Chippewas",
+       0,
+       113
+      ],
+      [
+       "Marshall Thundering Herd",
+       0,
+       -125
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Central Michigan Chippewas",
+       2.0,
+       -106
+      ],
+      [
+       "Marshall Thundering Herd",
+       -2.0,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       49.0,
+       -106
+      ],
+      [
+       "Under",
+       49.0,
+       -110
+      ]
+     ],
+     "news": [
+      "Central Michigan Chippewas vs. Ball State Cardinal",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Hitchens makes late interception and Central Michi",
+      "Marshall Thundering Herd vs. UL Monroe Warhawks: F",
+      "TJ Lester powers Marshall past UL Monroe 27-17"
+     ],
+     "kalshi_snap": "snap_20261225T1507Z.parquet"
+    },
+    "91cd365f6b05c2b79cfade8a41549b89": {
+     "pinnacle_h2h": [
+      [
+       "Minnesota Golden Gophers",
+       0,
+       150
+      ],
+      [
+       "UCF Knights",
+       0,
+       -167
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Minnesota Golden Gophers",
+       3.5,
+       -114
+      ],
+      [
+       "UCF Knights",
+       -3.5,
+       -102
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       41.5,
+       -108
+      ],
+      [
+       "Under",
+       41.5,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Colorado runs through UCF in 47-28 win as speculat",
+      "Minnesota QB Drake Lindsey planning to enter trans",
+      "Ranking the top 75 college football recruiting cla",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Wisconsin trounces Minnesota 28-5 to regain posses"
+     ],
+     "kalshi_snap": "snap_20261225T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "e69eb022c3cc916714a48e311539e72e": "anchor_morning",
+    "59f9bd5bf7d7825ad41dc7ac9d7a331d": "anchor_morning",
+    "81b0c9d71581164c4ad3a7649eb2eb90": "anchor_morning",
+    "68a4f15bd92b2fba6805710e62db9180": "anchor_morning",
+    "91cd365f6b05c2b79cfade8a41549b89": "anchor_morning"
+   }
+  }
  }
 ]
