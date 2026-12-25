@@ -1,17 +1,12 @@
 {
- "started_utc": "2026-12-25T03:19:03.090465+00:00",
- "finished_utc": "2026-12-25T03:28:33.994420+00:00",
+ "started_utc": "2026-12-25T03:49:03.034365+00:00",
+ "finished_utc": "2026-12-25T03:49:03.418243+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [
-  {
-   "game": "91cd365f6b05c2b79cfade8a41549b89",
-   "text": "anchor_morning"
-  }
- ],
- "games_read": 1,
- "frozen_file": "ai_opinions_20261225T031903Z.parquet",
- "spend_usd": 5.0625,
- "result": "COMPLETE"
+ "triggers": [],
+ "games_read": 0,
+ "frozen_file": null,
+ "spend_usd": null,
+ "result": "no_triggers"
 }
