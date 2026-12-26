@@ -8465,5 +8465,158 @@
     "a4b7793adf371b39719d8a86e500e038": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261226T193403Z.parquet",
+  "sha256": "b3cbce7e06dbb51ce955017506ef9cca661441353c4198edf1429281404abb2b",
+  "logged_utc": "2026-12-26T19:34:03.974162+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 20433.9,
+  "first_kickoff_utc": "2026-12-26T22:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"68a4f15bd92b2fba6805710e62db9180\": \"207b633965afd451\"}",
+   "components": {
+    "68a4f15bd92b2fba6805710e62db9180": {
+     "pinnacle_h2h": [
+      [
+       "Central Michigan Chippewas",
+       0,
+       113
+      ],
+      [
+       "Marshall Thundering Herd",
+       0,
+       -125
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Central Michigan Chippewas",
+       2.0,
+       -106
+      ],
+      [
+       "Marshall Thundering Herd",
+       -2.0,
+       -110
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       49.0,
+       -106
+      ],
+      [
+       "Under",
+       49.0,
+       -110
+      ]
+     ],
+     "news": [
+      "Central Michigan Chippewas vs. Ball State Cardinal",
+      "Connelly: Who rose to the occasion on Rivalry Week",
+      "Hitchens makes late interception and Central Michi",
+      "Marshall Thundering Herd vs. UL Monroe Warhawks: F",
+      "TJ Lester powers Marshall past UL Monroe 27-17"
+     ],
+     "kalshi_snap": "snap_20261226T1937Z.parquet"
+    }
+   },
+   "triggers": {
+    "68a4f15bd92b2fba6805710e62db9180": "anchor_prekick"
+   }
+  }
+ },
+ {
+  "file": "ai_opinions_20261226T194903Z.parquet",
+  "sha256": "329e488f8d4a340c0d128d39ee142d89d63616089bc01d455ea33d5d8785323f",
+  "logged_utc": "2026-12-26T19:49:03.141647+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 3,
+  "oldest_source_age_min": 20448.9,
+  "first_kickoff_utc": "2026-12-26T20:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"81b0c9d71581164c4ad3a7649eb2eb90\": \"8d213d6e3e99ca98\"}",
+   "components": {
+    "81b0c9d71581164c4ad3a7649eb2eb90": {
+     "pinnacle_h2h": [
+      [
+       "Illinois Fighting Illini",
+       0,
+       219
+      ],
+      [
+       "North Carolina Tar Heels",
+       0,
+       -250
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Illinois Fighting Illini",
+       6.5,
+       -102
+      ],
+      [
+       "North Carolina Tar Heels",
+       -6.5,
+       -114
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       48.0,
+       -108
+      ],
+      [
+       "Under",
+       48.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Belichick lands ESPN top 300 QB Blake Roskopf for ",
+      "Illinois announces another 3-year extension for OC",
+      "NC State Wolfpack vs. North Carolina Tar Heels: Fu",
+      "Nicco Marchiol passes for 2 TDs, runs in one; Nort",
+      "North Carolina gains bowl eligibility in Belichick",
+      "Ranking the top 75 college football recruiting cla",
+      "UNC becomes bowl eligible for first time with Bill",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261226T1937Z.parquet"
+    }
+   },
+   "triggers": {
+    "81b0c9d71581164c4ad3a7649eb2eb90": "anchor_close"
+   }
+  }
  }
 ]
