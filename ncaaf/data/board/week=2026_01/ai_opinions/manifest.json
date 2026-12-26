@@ -8423,5 +8423,47 @@
     "59f9bd5bf7d7825ad41dc7ac9d7a331d": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261226T190403Z.parquet",
+  "sha256": "dde27943866dbe8edf57b0cb679f06304d3e093af39fbd735653b4da9f7482fb",
+  "logged_utc": "2026-12-26T19:04:03.211473+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 0,
+  "oldest_source_age_min": 20403.9,
+  "first_kickoff_utc": "2026-12-28T19:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"a4b7793adf371b39719d8a86e500e038\": \"48705d3b05e9a7d4\"}",
+   "components": {
+    "a4b7793adf371b39719d8a86e500e038": {
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Army Black Knights vs. Rice Owls: Full Highlights",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cale Hellums 2 TDs help Army beat Rice 35-17, clin",
+      "Ranking the top 75 college football recruiting cla",
+      "Virginia Cavaliers vs. Virginia Tech Hokies: Full ",
+      "Virginia defense scores twice in 37-13 rout of Vir",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261226T1907Z.parquet"
+    }
+   },
+   "triggers": {
+    "a4b7793adf371b39719d8a86e500e038": "anchor_morning"
+   }
+  }
  }
 ]
