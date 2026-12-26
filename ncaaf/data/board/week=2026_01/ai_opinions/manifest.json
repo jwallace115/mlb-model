@@ -8113,5 +8113,80 @@
     "91cd365f6b05c2b79cfade8a41549b89": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261226T160403Z.parquet",
+  "sha256": "7d8605fcb7571a4730aff88a03b938df4148c99cbd68d29ff64f41be6b6a9816",
+  "logged_utc": "2026-12-26T16:04:03.422691+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 20223.9,
+  "first_kickoff_utc": "2026-12-26T19:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"59f9bd5bf7d7825ad41dc7ac9d7a331d\": \"67a882328615c916\"}",
+   "components": {
+    "59f9bd5bf7d7825ad41dc7ac9d7a331d": {
+     "pinnacle_h2h": [
+      [
+       "James Madison Dukes",
+       0,
+       -170
+      ],
+      [
+       "Pittsburgh Panthers",
+       0,
+       152
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "James Madison Dukes",
+       -3.5,
+       -108
+      ],
+      [
+       "Pittsburgh Panthers",
+       3.5,
+       -108
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -108
+      ],
+      [
+       "Under",
+       51.5,
+       -108
+      ]
+     ],
+     "news": [
+      "Coastal Carolina Chanticleers vs. James Madison Du",
+      "Cromwell dashes for 156 as James Madison routs Coa",
+      "Pittsburgh Panthers vs. California Golden Bears: F",
+      "Ranking the top 75 college football recruiting cla",
+      "Sagapolutele throws for 356 yards and 2 TDs, Dunn ",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261226T1607Z.parquet"
+    }
+   },
+   "triggers": {
+    "59f9bd5bf7d7825ad41dc7ac9d7a331d": "anchor_prekick"
+   }
+  }
  }
 ]
