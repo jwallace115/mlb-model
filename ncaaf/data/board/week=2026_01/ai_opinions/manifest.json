@@ -7753,5 +7753,84 @@
     "91cd365f6b05c2b79cfade8a41549b89": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261226T140403Z.parquet",
+  "sha256": "0a14c8f0a5144e7e45d7a8020b7c38224290954cc5dae4e573d1b7debd3a61d3",
+  "logged_utc": "2026-12-26T14:04:03.762148+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 20103.9,
+  "first_kickoff_utc": "2026-12-26T17:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"e69eb022c3cc916714a48e311539e72e\": \"3f18e5c656cddd17\"}",
+   "components": {
+    "e69eb022c3cc916714a48e311539e72e": {
+     "pinnacle_h2h": [
+      [
+       "Northwestern Wildcats",
+       0,
+       -118
+      ],
+      [
+       "Virginia Cavaliers",
+       0,
+       107
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Northwestern Wildcats",
+       -1.0,
+       -112
+      ],
+      [
+       "Virginia Cavaliers",
+       1.0,
+       -105
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.5,
+       -109
+      ],
+      [
+       "Under",
+       42.5,
+       -107
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Nicco Marchiol passes for 2 TDs, runs in one; Nort",
+      "Ranking the top 75 college football recruiting cla",
+      "Texas' jab at Texas A&M leads college football riv",
+      "Virginia Cavaliers vs. Virginia Tech Hokies: Full ",
+      "Virginia defense scores twice in 37-13 rout of Vir",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261226T1407Z.parquet"
+    }
+   },
+   "triggers": {
+    "e69eb022c3cc916714a48e311539e72e": "anchor_prekick"
+   }
+  }
  }
 ]
