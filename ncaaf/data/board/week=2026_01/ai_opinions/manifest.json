@@ -8267,5 +8267,86 @@
     "e69eb022c3cc916714a48e311539e72e": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261226T173403Z.parquet",
+  "sha256": "cd2cdf30bbe57fd5d82afa6829f91d4b70b7411554a3f38caf3b6359736800ba",
+  "logged_utc": "2026-12-26T17:34:03.611465+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 3,
+  "oldest_source_age_min": 20313.9,
+  "first_kickoff_utc": "2026-12-26T20:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"81b0c9d71581164c4ad3a7649eb2eb90\": \"9829f15a637b149e\"}",
+   "components": {
+    "81b0c9d71581164c4ad3a7649eb2eb90": {
+     "pinnacle_h2h": [
+      [
+       "Illinois Fighting Illini",
+       0,
+       219
+      ],
+      [
+       "North Carolina Tar Heels",
+       0,
+       -250
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Illinois Fighting Illini",
+       6.5,
+       -102
+      ],
+      [
+       "North Carolina Tar Heels",
+       -6.5,
+       -114
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       48.0,
+       -108
+      ],
+      [
+       "Under",
+       48.0,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Belichick lands ESPN top 300 QB Blake Roskopf for ",
+      "Illinois announces another 3-year extension for OC",
+      "NC State Wolfpack vs. North Carolina Tar Heels: Fu",
+      "Nicco Marchiol passes for 2 TDs, runs in one; Nort",
+      "North Carolina gains bowl eligibility in Belichick",
+      "Ranking the top 75 college football recruiting cla",
+      "UNC becomes bowl eligible for first time with Bill",
+      "What rivalries have the biggest stakes? Connelly l",
+      "What to watch for during recruiting's early signin",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261226T1737Z.parquet"
+    }
+   },
+   "triggers": {
+    "81b0c9d71581164c4ad3a7649eb2eb90": "anchor_prekick"
+   }
+  }
  }
 ]
