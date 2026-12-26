@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_16_GB_CHI",
+  "week": 16,
+  "home": "CHI",
+  "away": "GB",
+  "final_score": {
+    "home": 21,
+    "away": 19
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 21,
+        "away": 19
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 21,
+        "away": 19
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 68,
+      "dropbacks": 31,
+      "rush_attempts": 37,
+      "pass_rate": 0.45588235294117646,
+      "run_rate": 0.5441176470588236,
+      "pass_oe": -6.569684789899518
+    },
+    "away": {
+      "plays": 58,
+      "dropbacks": 41,
+      "rush_attempts": 17,
+      "pass_rate": 0.7068965517241379,
+      "run_rate": 0.2931034482758621,
+      "pass_oe": -3.7244604259240823
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 3
+    },
+    "away": {
+      "trips": 5,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "C.Williams",
+      "team": "CHI",
+      "quarter": 4,
+      "play_id": 3206,
+      "desc": "(13:45) (Shotgun) 18-C.Williams pass incomplete short right. CHI-25-K.Monangai was injured during the play."
+    },
+    {
+      "player": "J.Jacobs",
+      "team": "GB",
+      "quarter": 4,
+      "play_id": 3660,
+      "desc": "(7:36) 8-J.Jacobs left guard to CHI 41 for 4 yards (99-J.Simmons; 48-D.Jackson). GB-70-K.Zeitler was injured during the play."
+    },
+    {
+      "player": "K.Monangai",
+      "team": "CHI",
+      "quarter": 4,
+      "play_id": 3881,
+      "desc": "(3:08) 18-C.Williams pass short right to 25-K.Monangai to CHI 31 for 1 yard (44-Z.Franklin). CHI-25-K.Monangai was injured during the play. PENALTY on GB-90-L.Van Ness, Unnecessary Roughness, 15 yards"
+    }
+  ],
+  "ftn": "not covered"
+}

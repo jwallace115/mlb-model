@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_16_BUF_DEN",
+  "week": 16,
+  "home": "DEN",
+  "away": "BUF",
+  "final_score": {
+    "home": 20,
+    "away": 24
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 24
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 24
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 67,
+      "dropbacks": 46,
+      "rush_attempts": 21,
+      "pass_rate": 0.6865671641791045,
+      "run_rate": 0.31343283582089554,
+      "pass_oe": 10.140586623123713
+    },
+    "away": {
+      "plays": 65,
+      "dropbacks": 43,
+      "rush_attempts": 22,
+      "pass_rate": 0.6615384615384615,
+      "run_rate": 0.3384615384615385,
+      "pass_oe": 8.198680751251452
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 2,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 4,
+      "touchdowns": 2
+    }
+  },
+  "injuries": [
+    {
+      "player": "D.Kincaid",
+      "team": "BUF",
+      "quarter": 2,
+      "play_id": 1543,
+      "desc": "(5:04) (Shotgun) 17-J.Allen pass short left to 86-D.Kincaid to DEN 6 for 5 yards (29-J.McMillian; 55-J.Turner). BUF-79-S.Brown was injured during the play."
+    },
+    {
+      "player": "D.Moore",
+      "team": "BUF",
+      "quarter": 3,
+      "play_id": 2494,
+      "desc": "(11:30) 17-J.Allen pass short left to 2-D.Moore to DEN 17 for 12 yards (40-J.Strnad). FUMBLES (40-J.Strnad), RECOVERED by DEN-2-P.Surtain at DEN 14. 2-P.Surtain to DEN 26 for 12 yards (73-D.Dawkins). "
+    },
+    {
+      "player": "K.Shakir",
+      "team": "BUF",
+      "quarter": 4,
+      "play_id": 3604,
+      "desc": "(7:08) (Shotgun) 17-J.Allen pass short left to 10-K.Shakir pushed ob at DEN 42 for 6 yards (31-K.Abrams-Draine). DEN-99-Z.Allen was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

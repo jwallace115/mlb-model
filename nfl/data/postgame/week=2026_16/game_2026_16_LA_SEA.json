@@ -1,0 +1,93 @@
+{
+  "game_id": "2026_16_LA_SEA",
+  "week": 16,
+  "home": "SEA",
+  "away": "LA",
+  "final_score": {
+    "home": 20,
+    "away": 13
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 167,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 13
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 167,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 13
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 61,
+      "dropbacks": 24,
+      "rush_attempts": 37,
+      "pass_rate": 0.39344262295081966,
+      "run_rate": 0.6065573770491803,
+      "pass_oe": -14.155830100911562
+    },
+    "away": {
+      "plays": 59,
+      "dropbacks": 41,
+      "rush_attempts": 18,
+      "pass_rate": 0.6949152542372882,
+      "run_rate": 0.30508474576271183,
+      "pass_oe": 1.559741050004959
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 2,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 2,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "A.Barner",
+      "team": "SEA",
+      "quarter": 1,
+      "play_id": 442,
+      "desc": "(7:25) (Shotgun) 14-S.Darnold pass short right to 88-A.Barner to SEA 29 for 7 yards (3-K.Curl; 0-B.Young). LA-1-E.Forbes was injured during the play."
+    },
+    {
+      "player": "E.Wilson",
+      "team": "SEA",
+      "quarter": 3,
+      "play_id": 2606,
+      "desc": "(4:30) 23-E.Wilson right end to LA 34 for 4 yards (53-N.Landman). LA-53-N.Landman was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
