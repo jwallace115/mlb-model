@@ -8920,5 +8920,104 @@
     "91cd365f6b05c2b79cfade8a41549b89": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261227T150403Z.parquet",
+  "sha256": "b54d81920a1682499e455e0f793cf2e2bca1645427ebcf5bfd6fd5827b4e07b0",
+  "logged_utc": "2026-12-27T15:04:03.176282+00:00",
+  "rows": 6,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 2,
+  "no_view_share": 0.667,
+  "revised_rows": 6,
+  "oldest_source_age_min": 21603.9,
+  "first_kickoff_utc": "2026-12-28T19:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"a4b7793adf371b39719d8a86e500e038\": \"ba75ea9a72295da0\", \"300f25965fc41a09de342864c6acebca\": \"31a4ef8733ab1bba\"}",
+   "components": {
+    "a4b7793adf371b39719d8a86e500e038": {
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Army Black Knights vs. Rice Owls: Full Highlights",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Cale Hellums 2 TDs help Army beat Rice 35-17, clin",
+      "Ranking the top 75 college football recruiting cla",
+      "Virginia Cavaliers vs. Virginia Tech Hokies: Full ",
+      "Virginia defense scores twice in 37-13 rout of Vir",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261227T1507Z.parquet"
+    },
+    "300f25965fc41a09de342864c6acebca": {
+     "pinnacle_h2h": [
+      [
+       "Arizona Wildcats",
+       0,
+       -196
+      ],
+      [
+       "Duke Blue Devils",
+       0,
+       175
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona Wildcats",
+       -5.5,
+       101
+      ],
+      [
+       "Duke Blue Devils",
+       5.5,
+       -118
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.0,
+       -106
+      ],
+      [
+       "Under",
+       51.0,
+       -110
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Arizona State Sun Devils vs. Arizona Wildcats: Ful",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Duke Blue Devils vs. Wake Forest Demon Deacons: Fu",
+      "Eli Potts' TD return of an onside kick sparks No. ",
+      "Noah Fifita accounts for 4 TDs in home finale, No.",
+      "Ranking the top 75 college football recruiting cla",
+      "Wake Forest Demon Deacons vs. Duke Blue Devils Gam",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261227T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "a4b7793adf371b39719d8a86e500e038": "anchor_morning",
+    "300f25965fc41a09de342864c6acebca": "anchor_morning"
+   }
+  }
  }
 ]
