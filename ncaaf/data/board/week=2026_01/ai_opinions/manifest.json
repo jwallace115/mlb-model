@@ -9103,5 +9103,90 @@
     "1959255d1e50cb582a1aaece9ae0fa0e": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261227T224903Z.parquet",
+  "sha256": "1ba9b96795439a5c4ee9a010045b81198397225b00f7058b4af20df95c28c470",
+  "logged_utc": "2026-12-27T22:49:03.699093+00:00",
+  "rows": 2,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.5,
+  "revised_rows": 0,
+  "oldest_source_age_min": 22068.9,
+  "first_kickoff_utc": "2026-12-29T22:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"c19bc0f5ff3f1da6ee3a1f6bc9ea570d\": \"04416721e49826b4\"}",
+   "components": {
+    "c19bc0f5ff3f1da6ee3a1f6bc9ea570d": {
+     "pinnacle_h2h": [
+      [
+       "Clemson Tigers",
+       0,
+       -129
+      ],
+      [
+       "Oklahoma State Cowboys",
+       0,
+       117
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Clemson Tigers",
+       -2.0,
+       -113
+      ],
+      [
+       "Oklahoma State Cowboys",
+       2.0,
+       -103
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.5,
+       -110
+      ],
+      [
+       "Under",
+       51.5,
+       -106
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Allstate Playoff Predictor",
+      "Auburn's jab at Alabama leads college football riv",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Clemson WR Tristan Smith carted off in third quart",
+      "Clemson bans South Carolina mascot, Sir Big Spur, ",
+      "Kansas Jayhawks vs. Oklahoma State Cowboys: Full H",
+      "Oklahoma State caps historic turnaround with 2OT w",
+      "Pearman's 1-yard TD pass to Wesco with 2 seconds l",
+      "Ranking the top 75 college football recruiting cla",
+      "Sources: Arizona State lands Oklahoma State's Sean",
+      "South Carolina Gamecocks vs. Clemson Tigers: Full ",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261227T2107Z.parquet"
+    }
+   },
+   "triggers": {
+    "c19bc0f5ff3f1da6ee3a1f6bc9ea570d": "anchor_morning"
+   }
+  }
  }
 ]
