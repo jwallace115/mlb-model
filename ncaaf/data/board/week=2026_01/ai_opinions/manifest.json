@@ -9742,5 +9742,87 @@
     "a4b7793adf371b39719d8a86e500e038": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261228T190403Z.parquet",
+  "sha256": "ae551ad36b8d4525d4dc08f05e59ff1a7e3c2438e6bd8e689040c056c96ab3d7",
+  "logged_utc": "2026-12-28T19:04:03.271485+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 3,
+  "oldest_source_age_min": 23283.9,
+  "first_kickoff_utc": "2026-12-28T22:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"300f25965fc41a09de342864c6acebca\": \"00f8ada269a9280f\"}",
+   "components": {
+    "300f25965fc41a09de342864c6acebca": {
+     "pinnacle_h2h": [
+      [
+       "Arizona Wildcats",
+       0,
+       -196
+      ],
+      [
+       "Duke Blue Devils",
+       0,
+       175
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Arizona Wildcats",
+       -5.5,
+       101
+      ],
+      [
+       "Duke Blue Devils",
+       5.5,
+       -118
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       51.0,
+       -106
+      ],
+      [
+       "Under",
+       51.0,
+       -110
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Arizona State Sun Devils vs. Arizona Wildcats: Ful",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Duke Blue Devils vs. Wake Forest Demon Deacons: Fu",
+      "Eli Potts' TD return of an onside kick sparks No. ",
+      "Noah Fifita accounts for 4 TDs in home finale, No.",
+      "Ranking the top 75 college football recruiting cla",
+      "Wake Forest Demon Deacons vs. Duke Blue Devils Gam",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261228T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "300f25965fc41a09de342864c6acebca": "anchor_prekick"
+   }
+  }
  }
 ]
