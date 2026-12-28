@@ -1,12 +1,17 @@
 {
- "started_utc": "2026-12-28T15:49:03.465439+00:00",
- "finished_utc": "2026-12-28T15:49:03.983566+00:00",
+ "started_utc": "2026-12-28T16:04:03.473723+00:00",
+ "finished_utc": "2026-12-28T16:15:27.591096+00:00",
  "mode": "auto",
  "requested_by": "cron",
  "games_checked": 0,
- "triggers": [],
- "games_read": 0,
- "frozen_file": null,
- "spend_usd": null,
- "result": "no_triggers"
+ "triggers": [
+  {
+   "game": "a4b7793adf371b39719d8a86e500e038",
+   "text": "anchor_prekick"
+  }
+ ],
+ "games_read": 1,
+ "frozen_file": "ai_opinions_20261228T160403Z.parquet",
+ "spend_usd": 5.4333,
+ "result": "COMPLETE"
 }
