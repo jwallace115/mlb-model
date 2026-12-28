@@ -1,6 +1,6 @@
 # WHY Summary — Week 12
 
-Generated: 2026-12-27T12:40:02.569398+00:00
+Generated: 2026-12-28T12:50:18.897024+00:00
 
 
 ## Graded rows
