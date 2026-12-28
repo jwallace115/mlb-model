@@ -1,0 +1,135 @@
+{
+  "game_id": "2026_16_JAX_DAL",
+  "week": 16,
+  "home": "DAL",
+  "away": "JAX",
+  "final_score": {
+    "home": 24,
+    "away": 30
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 24,
+        "away": 30
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 24,
+        "away": 30
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 64,
+      "dropbacks": 43,
+      "rush_attempts": 21,
+      "pass_rate": 0.671875,
+      "run_rate": 0.328125,
+      "pass_oe": 6.497882328171661
+    },
+    "away": {
+      "plays": 61,
+      "dropbacks": 26,
+      "rush_attempts": 35,
+      "pass_rate": 0.4262295081967213,
+      "run_rate": 0.5737704918032787,
+      "pass_oe": -10.89228565087084
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 5,
+      "touchdowns": 3
+    },
+    "away": {
+      "trips": 3,
+      "touchdowns": 3
+    }
+  },
+  "injuries": [
+    {
+      "player": "T.Lawrence",
+      "team": "JAX",
+      "quarter": 1,
+      "play_id": 73,
+      "desc": "(14:55) 16-T.Lawrence scrambles left end pushed ob at JAX 42 for 2 yards (25-J.Porter). DAL-25-J.Porter was injured during the play."
+    },
+    {
+      "player": "B.Strange",
+      "team": "JAX",
+      "quarter": 1,
+      "play_id": 493,
+      "desc": "(9:52) (Shotgun) 16-T.Lawrence pass short right to 85-B.Strange to JAX 42 for 12 yards (34-J.Thompson; 92-Q.Williams). JAX-64-W.Milum was injured during the play."
+    },
+    {
+      "player": "L.Schoonmaker",
+      "team": "DAL",
+      "quarter": 1,
+      "play_id": 895,
+      "desc": "(2:40) (No Huddle) 4-D.Prescott pass short left to 86-L.Schoonmaker to JAX 42 for -1 yards (0-J.Bates). DAL-86-L.Schoonmaker was injured during the play. The player down by contact was assisted by rep"
+    },
+    {
+      "player": "B.Aubrey",
+      "team": "JAX",
+      "quarter": 1,
+      "play_id": 1007,
+      "desc": "17-B.Aubrey kicks 64 yards from DAL 35 to JAX 1. 19-J.Cameron to JAX 40 for 39 yards (13-C.Downs). DAL-28-S.Revel was injured during the play."
+    },
+    {
+      "player": "J.Williams",
+      "team": "DAL",
+      "quarter": 3,
+      "play_id": 2583,
+      "desc": "(12:46) 33-J.Williams up the middle to JAX 38 for 6 yards (51-V.Miller; 1-M.Brown). JAX-47-D.Gardeck was injured during the play."
+    },
+    {
+      "player": "B.Spann-Ford",
+      "team": "DAL",
+      "quarter": 3,
+      "play_id": 2608,
+      "desc": "(12:17) (Shotgun) 4-D.Prescott pass deep right to 89-B.Spann-Ford to JAX 14 for 24 yards (0-J.Bates). JAX-0-J.Bates was injured during the play."
+    },
+    {
+      "player": "B.Aubrey",
+      "team": "JAX",
+      "quarter": 3,
+      "play_id": 2773,
+      "desc": "17-B.Aubrey kicks 60 yards from DAL 35 to JAX 5. 19-J.Cameron pushed ob at JAX 25 for 20 yards (55-J.Barham; 35-M.Liufau). JAX-19-J.Cameron was injured during the play."
+    },
+    {
+      "player": "C.Lamb",
+      "team": "DAL",
+      "quarter": 4,
+      "play_id": 4248,
+      "desc": "(3:10) (Shotgun) 4-D.Prescott pass incomplete deep middle to 88-C.Lamb. DAL-88-C.Lamb was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

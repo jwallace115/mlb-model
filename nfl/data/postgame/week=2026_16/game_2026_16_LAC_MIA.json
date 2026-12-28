@@ -1,0 +1,114 @@
+{
+  "game_id": "2026_16_LAC_MIA",
+  "week": 16,
+  "home": "MIA",
+  "away": "LAC",
+  "final_score": {
+    "home": 20,
+    "away": 22
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 22
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 22
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 60,
+      "dropbacks": 34,
+      "rush_attempts": 26,
+      "pass_rate": 0.5666666666666667,
+      "run_rate": 0.43333333333333335,
+      "pass_oe": -9.458653250383952
+    },
+    "away": {
+      "plays": 65,
+      "dropbacks": 35,
+      "rush_attempts": 30,
+      "pass_rate": 0.5384615384615384,
+      "run_rate": 0.46153846153846156,
+      "pass_oe": -1.8445409942364348
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 2,
+      "fumbles_lost": 0,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 5,
+      "touchdowns": 2
+    }
+  },
+  "injuries": [
+    {
+      "player": "C.Bell",
+      "team": "MIA",
+      "quarter": 2,
+      "play_id": 1164,
+      "desc": "(12:35) (Shotgun) 2-M.Willis pass short left to 18-C.Bell pushed ob at MIA 43 for 6 yards (4-T.Still). MIA-73-A.Jackson was injured during the play."
+    },
+    {
+      "player": "D.Njoku",
+      "team": "LAC",
+      "quarter": 2,
+      "play_id": 1575,
+      "desc": "(6:08) (Shotgun) 10-J.Herbert pass short middle to 83-D.Njoku to MIA 17 for 15 yards (4-J.Marshall). MIA-4-J.Marshall was injured during the play."
+    },
+    {
+      "player": "K.Mitchell",
+      "team": "LAC",
+      "quarter": 2,
+      "play_id": 1603,
+      "desc": "(5:50) (Shotgun) 34-K.Mitchell left end to MIA 9 for 8 yards (43-M.Burns). MIA-43-M.Burns was injured during the play."
+    },
+    {
+      "player": "J.Herbert",
+      "team": "LAC",
+      "quarter": 3,
+      "play_id": 3042,
+      "desc": "(:27) (Shotgun) 10-J.Herbert scrambles right end for 12 yards, TOUCHDOWN. MIA-32-J.Simpson was injured during the play."
+    },
+    {
+      "player": "O.Gordon",
+      "team": "MIA",
+      "quarter": 4,
+      "play_id": 3221,
+      "desc": "(12:47) 0-O.Gordon left tackle to LAC 34 for 1 yard (23-T.Jefferson). LAC-93-T.Tart was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

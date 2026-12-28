@@ -1,0 +1,121 @@
+{
+  "game_id": "2026_16_TEN_LV",
+  "week": 16,
+  "home": "LV",
+  "away": "TEN",
+  "final_score": {
+    "home": 16,
+    "away": 10
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 16,
+        "away": 10
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 16,
+        "away": 10
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 70,
+      "dropbacks": 37,
+      "rush_attempts": 33,
+      "pass_rate": 0.5285714285714286,
+      "run_rate": 0.4714285714285714,
+      "pass_oe": 0.9585781680310473
+    },
+    "away": {
+      "plays": 61,
+      "dropbacks": 39,
+      "rush_attempts": 22,
+      "pass_rate": 0.639344262295082,
+      "run_rate": 0.360655737704918,
+      "pass_oe": -1.679865258638976
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 1,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 1,
+      "fumbles_lost": 1,
+      "total": 2
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 4,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 1,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "M.Washington",
+      "team": "LV",
+      "quarter": 1,
+      "play_id": 541,
+      "desc": "(5:26) 4-M.Washington right tackle to TEN 31 for 16 yards (29-T.Adams). TEN-18-C.Flott was injured during the play."
+    },
+    {
+      "player": "T.Pollard",
+      "team": "TEN",
+      "quarter": 1,
+      "play_id": 764,
+      "desc": "(1:31) (No Huddle, Shotgun) 20-T.Pollard right guard to TEN 28 for 2 yards (3-T.Johnson). LV-3-T.Johnson was injured during the play."
+    },
+    {
+      "player": "A.Jeanty",
+      "team": "LV",
+      "quarter": 3,
+      "play_id": 2058,
+      "desc": "(13:31) 2-A.Jeanty up the middle to TEN 31 for 4 yards (93-N.Stackhouse; 7-O.Oladejo). LV-65-T.Linderbaum was injured during the play."
+    },
+    {
+      "player": "I.Thomas",
+      "team": "LV",
+      "quarter": 3,
+      "play_id": 2142,
+      "desc": "(11:52) 15-F.Mendoza pass short middle to 80-I.Thomas to TEN 9 for 7 yards (99-J.Laulu). LV-80-I.Thomas was injured during the play."
+    },
+    {
+      "player": "C.Ward",
+      "team": "TEN",
+      "quarter": 3,
+      "play_id": 2860,
+      "desc": "(1:42) (No Huddle, Shotgun) 1-C.Ward sacked at LV 35 for -4 yards (95-K.Paye). LV-95-K.Paye was injured during the play. The player down by contact was assisted by replay."
+    },
+    {
+      "player": "A.Jeanty",
+      "team": "LV",
+      "quarter": 4,
+      "play_id": 3384,
+      "desc": "(11:36) 2-A.Jeanty right tackle to LV 17 for 1 yard (25-Jo.Williams). TEN-11-J.Johnson was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

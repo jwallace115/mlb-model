@@ -1,0 +1,107 @@
+{
+  "game_id": "2026_16_CLE_BAL",
+  "week": 16,
+  "home": "BAL",
+  "away": "CLE",
+  "final_score": {
+    "home": 23,
+    "away": 20
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 23,
+        "away": 20
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 23,
+        "away": 20
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": true
+  },
+  "volume": {
+    "home": {
+      "plays": 77,
+      "dropbacks": 40,
+      "rush_attempts": 37,
+      "pass_rate": 0.5194805194805194,
+      "run_rate": 0.48051948051948057,
+      "pass_oe": -1.1748544588873657
+    },
+    "away": {
+      "plays": 66,
+      "dropbacks": 44,
+      "rush_attempts": 22,
+      "pass_rate": 0.6666666666666666,
+      "run_rate": 0.33333333333333337,
+      "pass_oe": -1.990998725392925
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 1,
+      "fumbles_lost": 1,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 1,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 1
+    },
+    "away": {
+      "trips": 2,
+      "touchdowns": 1
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.Lane",
+      "team": "BAL",
+      "quarter": 1,
+      "play_id": 265,
+      "desc": "(11:29) (Shotgun) 11-J.Brissett pass deep middle to 6-J.Lane to CLE 25 for 25 yards (28-E.McNeil-Warren) [5-Q.Williams]. BAL-11-J.Brissett was injured during the play."
+    },
+    {
+      "player": "C.Bojorquez",
+      "team": "CLE",
+      "quarter": 4,
+      "play_id": 3289,
+      "desc": "(10:36) 13-C.Bojorquez punts 62 yards to BAL 37, Center-50-R.Sunahara. 18-D.Duvernay to CLE 39 for 24 yards (24-D.Thomas). BAL-56-K.Rucker was injured during the play."
+    },
+    {
+      "player": "D.Boston",
+      "team": "CLE",
+      "quarter": 4,
+      "play_id": 3782,
+      "desc": "(3:44) (No Huddle, Shotgun) 2-S.Sanders pass short right to 12-D.Boston to BAL 10 for 14 yards (24-M.Starks). CLE-12-D.Boston was injured during the play."
+    },
+    {
+      "player": "J.Brissett",
+      "team": "BAL",
+      "quarter": 5,
+      "play_id": 4462,
+      "desc": "(9:26) (No Huddle, Shotgun) 11-J.Brissett sacked at BAL 33 for -5 yards (42-E.Mascarenas-Arnold). FUMBLES (42-E.Mascarenas-Arnold), and recovers at BAL 30. CLE-96-M.Collins was injured during the play"
+    }
+  ],
+  "ftn": "not covered"
+}

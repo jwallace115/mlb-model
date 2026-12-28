@@ -1,0 +1,107 @@
+{
+  "game_id": "2026_16_NE_NYJ",
+  "week": 16,
+  "home": "NYJ",
+  "away": "NE",
+  "final_score": {
+    "home": 34,
+    "away": 0
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 157,
+      "plays_leading_14": 157,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 34,
+        "away": 0
+      },
+      "garbage_time_plays": 30
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 157,
+      "plays_trailing_14": 157,
+      "halftime_score": {
+        "home": 34,
+        "away": 0
+      },
+      "garbage_time_plays": 30
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 76,
+      "dropbacks": 32,
+      "rush_attempts": 44,
+      "pass_rate": 0.42105263157894735,
+      "run_rate": 0.5789473684210527,
+      "pass_oe": -2.149953861243841
+    },
+    "away": {
+      "plays": 34,
+      "dropbacks": 17,
+      "rush_attempts": 17,
+      "pass_rate": 0.5,
+      "run_rate": 0.5,
+      "pass_oe": -14.939714442281161
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 2,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 7,
+      "touchdowns": 3
+    },
+    "away": {
+      "trips": 0,
+      "touchdowns": 0
+    }
+  },
+  "injuries": [
+    {
+      "player": "G.Smith",
+      "team": "NYJ",
+      "quarter": 1,
+      "play_id": 689,
+      "desc": "(1:27) (Shotgun) 7-G.Smith pass incomplete short right to 85-M.Taylor. NYJ-7-G.Smith was injured during the play. PENALTY on NE-97-M.Williams, Roughing the Passer, 15 yards, enforced at NYJ 7 - No Pla"
+    },
+    {
+      "player": "B.Allen",
+      "team": "NYJ",
+      "quarter": 3,
+      "play_id": 2297,
+      "desc": "(15:00) 0-B.Allen up the middle to NYJ 49 for 9 yards (53-C.Elliss). NE-53-C.Elliss was injured during the play."
+    },
+    {
+      "player": "B.Allen",
+      "team": "NYJ",
+      "quarter": 3,
+      "play_id": 2356,
+      "desc": "(13:46) (Shotgun) 10-C.Klubnik pass short right to 0-B.Allen to NE 26 for 25 yards (31-K.Byard). NE-54-D.Muasau was injured during the play."
+    },
+    {
+      "player": "G.Wilson",
+      "team": "NYJ",
+      "quarter": 3,
+      "play_id": 2905,
+      "desc": "(4:49) (Shotgun) 10-C.Klubnik pass deep left to 5-G.Wilson to NE 14 for 27 yards (31-K.Byard). NYJ-71-J.Myers was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}

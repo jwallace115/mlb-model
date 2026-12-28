@@ -1,0 +1,100 @@
+{
+  "game_id": "2026_16_SF_KC",
+  "week": 16,
+  "home": "KC",
+  "away": "SF",
+  "final_score": {
+    "home": 20,
+    "away": 9
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 158,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 9
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 158,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 20,
+        "away": 9
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 67,
+      "dropbacks": 36,
+      "rush_attempts": 31,
+      "pass_rate": 0.5373134328358209,
+      "run_rate": 0.4626865671641791,
+      "pass_oe": 7.837974862195551
+    },
+    "away": {
+      "plays": 52,
+      "dropbacks": 36,
+      "rush_attempts": 16,
+      "pass_rate": 0.6923076923076923,
+      "run_rate": 0.3076923076923077,
+      "pass_oe": 6.4364374216113776
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 1,
+      "fumbles_lost": 0,
+      "total": 1
+    },
+    "away": {
+      "interceptions": 2,
+      "fumbles_lost": 1,
+      "total": 3
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 5,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 2,
+      "touchdowns": 0
+    }
+  },
+  "injuries": [
+    {
+      "player": "M.Araiza",
+      "team": "KC",
+      "quarter": 3,
+      "play_id": 2905,
+      "desc": "(:01) 14-M.Araiza punts 56 yards to SF 31, Center-41-J.Winchester. 4-J.Cowing to SF 47 for 16 yards (41-J.Winchester). KC-26-D.Perkins-McAllister was injured during the play. PENALTY on KC-22-J.Canady"
+    },
+    {
+      "player": "K.Walker",
+      "team": "KC",
+      "quarter": 4,
+      "play_id": 3370,
+      "desc": "(7:21) (Shotgun) 9-K.Walker right guard to SF 21 for 3 yards (98-M.Williams). SF-94-R.Height was injured during the play."
+    },
+    {
+      "player": "C.McCaffrey",
+      "team": "SF",
+      "quarter": 4,
+      "play_id": 3769,
+      "desc": "(3:28) (Shotgun) 13-B.Purdy pass short left to 23-C.McCaffrey pushed ob at SF 29 for 10 yards (22-J.Canady). KC-22-J.Canady was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
