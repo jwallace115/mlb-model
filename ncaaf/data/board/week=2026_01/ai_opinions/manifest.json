@@ -9599,5 +9599,106 @@
     "a4b7793adf371b39719d8a86e500e038": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261228T163403Z.parquet",
+  "sha256": "969691ec5f82f3112b97b26c1775504515ece388a47669dd51dcaf8c082cd5b5",
+  "logged_utc": "2026-12-28T16:34:03.784752+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 0,
+  "oldest_source_age_min": 23133.9,
+  "first_kickoff_utc": "2026-12-30T16:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"bf2ce709283431569460ec0071bc947b\": \"c97a8ea7a5e89dd5\"}",
+   "components": {
+    "bf2ce709283431569460ec0071bc947b": {
+     "pinnacle_h2h": [
+      [
+       "Auburn Tigers",
+       0,
+       -265
+      ],
+      [
+       "Louisville Cardinals",
+       0,
+       231
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Auburn Tigers",
+       -7.0,
+       -115
+      ],
+      [
+       "Louisville Cardinals",
+       7.0,
+       -101
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       50.0,
+       -109
+      ],
+      [
+       "Under",
+       50.0,
+       -107
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "A dive into the separating factors that fueled Aub",
+      "Adam Zouagui kicks winning field goal as time expi",
+      "Alabama drops to No. 13 in AP poll after costly lo",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Alabama's CFP hopes in peril after shocking loss t",
+      "Alex Golesh discusses importance of Auburn beating",
+      "Auburn Tigers vs. Alabama Crimson Tide: Full Highl",
+      "Auburn beats No. 6 Alabama 30-23 and potentially k",
+      "Auburn wins Iron Bowl with upset victory over Alab",
+      "Auburn's Brown delivers on his Iron Bowl promise t",
+      "Auburn's jab at Alabama leads college football riv",
+      "Bill Connelly dissects dynamic College Football Pl",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Cubelic brings Iron Bowl receipts for Harper",
+      "Golesh soaks in historical Iron Bowl win, calls Br",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "Lauren Sisler highlights what's at stake in the Go",
+      "Louisville Cardinals vs. Kentucky Wildcats: Full H",
+      "Louisville top RB Isaac Brown hurts knee on openin",
+      "Matt Barrie analyzes the weight of upcoming Iron B",
+      "Mike Lutzenkirchen shares son's legacy after tribu",
+      "QB Byrum Brown spotlights Auburn's will to win, dr",
+      "QB Lincoln Kienholz re-signs with Louisville for 2",
+      "Ranking the top 75 college football recruiting cla",
+      "Russell sits down with Harper ahead of his first I",
+      "Taylor Hicks explains new song 'Iron Bowl Dreams'",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an",
+      "Will Stein gets emotional, says he loves Big Blue "
+     ],
+     "kalshi_snap": "snap_20261228T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "bf2ce709283431569460ec0071bc947b": "anchor_morning"
+   }
+  }
  }
 ]
