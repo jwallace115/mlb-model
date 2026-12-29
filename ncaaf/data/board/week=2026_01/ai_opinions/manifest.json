@@ -10340,5 +10340,89 @@
     "2e4a59a16f781cbe48729602229c826b": "anchor_morning"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261229T160403Z.parquet",
+  "sha256": "3758610340b5798c67814aa081f982cfd5fa13cfaf1698229911a284df6936df",
+  "logged_utc": "2026-12-29T16:04:03.889301+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 24543.9,
+  "first_kickoff_utc": "2026-12-29T19:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"1959255d1e50cb582a1aaece9ae0fa0e\": \"ccba01bf5c1d2785\"}",
+   "components": {
+    "1959255d1e50cb582a1aaece9ae0fa0e": {
+     "pinnacle_h2h": [
+      [
+       "East Carolina Pirates",
+       0,
+       388
+      ],
+      [
+       "South Carolina Gamecocks",
+       0,
+       -477
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "East Carolina Pirates",
+       11.5,
+       -110
+      ],
+      [
+       "South Carolina Gamecocks",
+       -11.5,
+       -106
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       45.5,
+       -107
+      ],
+      [
+       "Under",
+       45.5,
+       -109
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Allstate Playoff Predictor",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Clemson WR Tristan Smith carted off in third quart",
+      "Clemson bans South Carolina mascot, Sir Big Spur, ",
+      "College football Power Rankings: Top 25 changes fo",
+      "Ervin rushes for 3 TDs, special teams score 2 and ",
+      "Florida Atlantic Owls vs. East Carolina Pirates: F",
+      "Pearman's 1-yard TD pass to Wesco with 2 seconds l",
+      "Ranking the top 75 college football recruiting cla",
+      "Shane Beamer to return as South Carolina's coach i",
+      "South Carolina Gamecocks vs. Clemson Tigers: Full ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261229T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "1959255d1e50cb582a1aaece9ae0fa0e": "anchor_prekick"
+   }
+  }
  }
 ]
