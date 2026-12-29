@@ -10424,5 +10424,91 @@
     "1959255d1e50cb582a1aaece9ae0fa0e": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261229T170403Z.parquet",
+  "sha256": "fa77ae165c667d8e5ddcde6d693ac0d1fd0cad1c87ecfef523ee078affeb86f5",
+  "logged_utc": "2026-12-29T17:04:03.794158+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 24603.9,
+  "first_kickoff_utc": "2026-12-31T17:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"74d55d760fa01449a948b2394e5f9b75\": \"19016f015f2480f5\"}",
+   "components": {
+    "74d55d760fa01449a948b2394e5f9b75": {
+     "pinnacle_h2h": [
+      [
+       "Florida Gators",
+       0,
+       -145
+      ],
+      [
+       "Nebraska Cornhuskers",
+       0,
+       131
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Florida Gators",
+       -3.0,
+       -105
+      ],
+      [
+       "Nebraska Cornhuskers",
+       3.0,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       47.0,
+       -107
+      ],
+      [
+       "Under",
+       47.0,
+       -109
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Florida Gators vs. Florida State Seminoles: Full H",
+      "Florida QB Aaron Philo exits in third quarter with",
+      "Florida QB Aaron Philo injured, exits in third qua",
+      "Hank Brown rushes for three touchdowns, throws for",
+      "Jadan Baugh helps No. 20 Florida beat Florida Stat",
+      "Nebraska Cornhuskers vs. Iowa Hawkeyes: Full Highl",
+      "Nebraska Cornhuskers vs. Iowa Hawkeyes: Game Highl",
+      "Ranking the top 75 college football recruiting cla",
+      "Tim Tebow reveals 'welcome to the rivalry moment' ",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an"
+     ],
+     "kalshi_snap": "snap_20261229T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "74d55d760fa01449a948b2394e5f9b75": "anchor_morning"
+   }
+  }
  }
 ]
