@@ -1,0 +1,114 @@
+{
+  "game_id": "2026_16_NYG_DET",
+  "week": 16,
+  "home": "DET",
+  "away": "NYG",
+  "final_score": {
+    "home": 17,
+    "away": 10
+  },
+  "script": {
+    "home": {
+      "plays_leading_7": 165,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 0,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 17,
+        "away": 10
+      },
+      "garbage_time_plays": 0
+    },
+    "away": {
+      "plays_leading_7": 0,
+      "plays_leading_14": 0,
+      "plays_trailing_7": 165,
+      "plays_trailing_14": 0,
+      "halftime_score": {
+        "home": 17,
+        "away": 10
+      },
+      "garbage_time_plays": 0
+    },
+    "overtime": false
+  },
+  "volume": {
+    "home": {
+      "plays": 65,
+      "dropbacks": 35,
+      "rush_attempts": 30,
+      "pass_rate": 0.5384615384615384,
+      "run_rate": 0.46153846153846156,
+      "pass_oe": 1.0452396181576393
+    },
+    "away": {
+      "plays": 54,
+      "dropbacks": 34,
+      "rush_attempts": 20,
+      "pass_rate": 0.6296296296296297,
+      "run_rate": 0.37037037037037035,
+      "pass_oe": -8.694023599750118
+    }
+  },
+  "turnovers": {
+    "home": {
+      "interceptions": 0,
+      "fumbles_lost": 2,
+      "total": 2
+    },
+    "away": {
+      "interceptions": 0,
+      "fumbles_lost": 0,
+      "total": 0
+    }
+  },
+  "non_offensive_tds": 0,
+  "red_zone": {
+    "home": {
+      "trips": 3,
+      "touchdowns": 2
+    },
+    "away": {
+      "trips": 2,
+      "touchdowns": 0
+    }
+  },
+  "injuries": [
+    {
+      "player": "J.Gibbs",
+      "team": "DET",
+      "quarter": 2,
+      "play_id": 1154,
+      "desc": "(11:48) 68-K.Beachum reported in as eligible. 0-J.Gibbs right tackle to NYG 4 for 1 yard (12-C.Hood). DET-75-C.Hubbard was injured during the play."
+    },
+    {
+      "player": "T.Tracy",
+      "team": "NYG",
+      "quarter": 2,
+      "play_id": 1469,
+      "desc": "(7:31) 29-T.Tracy up the middle to NYG 42 for 5 yards (53-T.Nowaske; 40-K.Britt). NYG-65-F.Mauigoa was injured during the play."
+    },
+    {
+      "player": "J.McCarthy",
+      "team": "NYG",
+      "quarter": 2,
+      "play_id": 2010,
+      "desc": "(:02) (Shotgun) 18-J.McCarthy scrambles right end to DET 2 for 1 yard (32-B.Branch; 55-D.Barnes). DET-32-B.Branch was injured during the play. NYG-18-J.McCarthy was injured during the play."
+    },
+    {
+      "player": "S.Vaki",
+      "team": "DET",
+      "quarter": 4,
+      "play_id": 3545,
+      "desc": "(9:06) 33-S.Vaki right end to DET 39 for 3 yards (24-A.Washington; 97-B.Jamison-Travis). NYG-98-D.Reader was injured during the play."
+    },
+    {
+      "player": "M.Nabers",
+      "team": "NYG",
+      "quarter": 4,
+      "play_id": 4086,
+      "desc": "(:35) (No Huddle, Shotgun) 18-J.McCarthy pass incomplete deep left to 1-M.Nabers (4-D.Reed) [98-D.Wonnum]. NYG-18-J.McCarthy was injured during the play."
+    }
+  ],
+  "ftn": "not covered"
+}
