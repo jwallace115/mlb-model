@@ -11954,5 +11954,93 @@
     "2e4a59a16f781cbe48729602229c826b": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261230T191904Z.parquet",
+  "sha256": "a5cfce77821f6b3245d7b3948296c6fc2fca3562598bc6d4726f10fc02fbe99b",
+  "logged_utc": "2026-12-30T19:19:04.091598+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 1.0,
+  "revised_rows": 3,
+  "oldest_source_age_min": 26178.9,
+  "first_kickoff_utc": "2026-12-30T20:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"2e4a59a16f781cbe48729602229c826b\": \"4434e30b82ac7bed\"}",
+   "components": {
+    "2e4a59a16f781cbe48729602229c826b": {
+     "pinnacle_h2h": [
+      [
+       "Kentucky Wildcats",
+       0,
+       -148
+      ],
+      [
+       "Penn State Nittany Lions",
+       0,
+       133
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Kentucky Wildcats",
+       -3.0,
+       -103
+      ],
+      [
+       "Penn State Nittany Lions",
+       3.0,
+       -113
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       46.5,
+       -107
+      ],
+      [
+       "Under",
+       46.5,
+       -109
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "AP college football Week 13 poll reaction: What's ",
+      "Adam Zouagui kicks winning field goal as time expi",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "Allstate Playoff Predictor",
+      "Auburn's jab at Alabama leads college football riv",
+      "College football Power Rankings: Top 25 changes fo",
+      "Kentucky rewards coach Will Stein with new deal th",
+      "Kentucky's Adam Zouagui on game-winning kick: 'Yea",
+      "Lauren Sisler highlights what's at stake in the Go",
+      "Louisville Cardinals vs. Kentucky Wildcats: Full H",
+      "Penn State rallies from 20-point deficit, wins 27-",
+      "Ranking the top 75 college football recruiting cla",
+      "Sources: Kentucky, trying to snap losing streak, w",
+      "Texas' jab at Texas A&M leads college football riv",
+      "What rivalries have the biggest stakes? Connelly l",
+      "Who are the winningest college football coaches of",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an",
+      "Will Stein gets emotional, says he loves Big Blue "
+     ],
+     "kalshi_snap": "snap_20261230T1807Z.parquet"
+    }
+   },
+   "triggers": {
+    "2e4a59a16f781cbe48729602229c826b": "anchor_close"
+   }
+  }
  }
 ]
