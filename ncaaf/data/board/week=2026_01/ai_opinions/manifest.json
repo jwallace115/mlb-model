@@ -11058,5 +11058,86 @@
     "6c1917fc0261e4f15e82c480e4eccedc": "anchor_prekick"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261230T003403Z.parquet",
+  "sha256": "5b231f5ed15fd7ac5ba2be05682e6229f3db576f330fc025845598b592fc6955",
+  "logged_utc": "2026-12-30T00:34:03.915052+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.333,
+  "revised_rows": 0,
+  "oldest_source_age_min": 25053.9,
+  "first_kickoff_utc": "2027-01-01T00:30:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"ed40f38985b21820efafde652ce12530\": \"ad2be3bfca725237\"}",
+   "components": {
+    "ed40f38985b21820efafde652ce12530": {
+     "pinnacle_h2h": [
+      [
+       "Baylor Bears",
+       0,
+       139
+      ],
+      [
+       "Missouri Tigers",
+       0,
+       -154
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Baylor Bears",
+       3.0,
+       -103
+      ],
+      [
+       "Missouri Tigers",
+       -3.0,
+       -114
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       42.0,
+       -108
+      ],
+      [
+       "Under",
+       42.0,
+       -109
+      ]
+     ],
+     "news": [
+      "2026 college football coaching carousel: Tracking ",
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "AP college football Week 13 poll reaction: What's ",
+      "Baylor Bears vs. Houston Cougars: Full Highlights",
+      "Baylor expected to hire UTSA's Jeff Traylor as Bea",
+      "CFB's Rivalry Week remains one of the best on the ",
+      "Dimas hits 50-yard field goal as time expires and ",
+      "Heisman race after Week 13: Jeremiah Smith will be",
+      "Oklahoma Sooners vs. Missouri Tigers: Full Highlig",
+      "Oklahoma rallies from a 20-0 first-half deficit to",
+      "Ranking the top 75 college football recruiting cla",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead"
+     ],
+     "kalshi_snap": "snap_20261230T0007Z.parquet"
+    }
+   },
+   "triggers": {
+    "ed40f38985b21820efafde652ce12530": "anchor_morning"
+   }
+  }
  }
 ]
