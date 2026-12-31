@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T20:17:01.600301+00:00",
+ "generated_utc": "2026-12-31T20:47:01.199137+00:00",
  "counts": {
   "ERRORING": 1,
   "NO_JOB": 21,
@@ -19,7 +19,7 @@
    "last_due_utc": "2026-12-31T09:00:00+00:00",
    "newest_file": "data/depth_archive/nfl/season=2026/nflverse_depth_delta_20261231T0901Z.parquet",
    "newest_utc": "2026-12-31T09:01:00+00:00",
-   "age_min": 676,
+   "age_min": 706,
    "log": "/root/mlb-model/logs/nflverse_refresh.log",
    "log_last_line": "depth delta: delta rows=4953 max_dt=2026-12-31T07:01:28+00:00 sha=258b9777c018",
    "push": "OK",
@@ -61,10 +61,10 @@
    "schedule": [
     "every 15 min"
    ],
-   "last_due_utc": "2026-12-31T19:02:01.600301+00:00",
+   "last_due_utc": "2026-12-31T19:32:01.199137+00:00",
    "newest_file": "data/injury_archive/nba/season=2026/espn/injuries_20261105T224505Z.json.gz",
    "newest_utc": "2026-11-05T22:45:05+00:00",
-   "age_min": 80492,
+   "age_min": 80522,
    "log": null,
    "log_last_line": null,
    "push": "OK",
@@ -88,10 +88,10 @@
    "schedule": [
     "every 1440 min"
    ],
-   "last_due_utc": "2026-12-31T16:17:01.600301+00:00",
+   "last_due_utc": "2026-12-31T16:47:01.199137+00:00",
    "newest_file": "nba_results.json",
    "newest_utc": "2026-11-05T22:03:11.076077+00:00",
-   "age_min": 80534,
+   "age_min": 80564,
    "log": null,
    "log_last_line": null,
    "push": "OK",
@@ -146,7 +146,7 @@
    "last_due_utc": "2026-12-31T18:30:00+00:00",
    "newest_file": "data/injury_archive/nfl/season=2026/injuries_20261202T1230Z.json.gz",
    "newest_utc": "2026-12-02T12:30:00+00:00",
-   "age_min": 42227,
+   "age_min": 42257,
    "log": "/root/mlb-model/logs/espn_nfl_status.log",
    "log_last_line": "HALT: injuries endpoint HTTP 403",
    "push": "OK",
@@ -389,7 +389,7 @@
    "last_due_utc": "2026-12-31T18:20:00+00:00",
    "newest_file": "data/news_archive/ncaaf/season=2026/news_20261202T1220Z.json.gz",
    "newest_utc": "2026-12-02T12:20:00+00:00",
-   "age_min": 42237,
+   "age_min": 42267,
    "log": "/root/mlb-model/logs/espn_ncaaf_news.log",
    "log_last_line": "HALT: 146/146 teams failed (100% > 5%) \u2014 writing nothing",
    "push": "OK",
@@ -407,7 +407,7 @@
    "last_due_utc": "2026-12-31T18:10:00+00:00",
    "newest_file": "data/news_archive/nfl/season=2026/news_20261202T1210Z.json.gz",
    "newest_utc": "2026-12-02T12:10:00+00:00",
-   "age_min": 42247,
+   "age_min": 42277,
    "log": "/root/mlb-model/logs/espn_nfl_news.log",
    "log_last_line": "HALT: 32/32 teams failed (100% > 5%) \u2014 writing nothing",
    "push": "OK",
@@ -425,7 +425,7 @@
    "last_due_utc": "2026-12-31T18:00:00+00:00",
    "newest_file": "data/weather_archive/nws/forecasts/season=2026/snap_20261231T180008Z.parquet",
    "newest_utc": "2026-12-31T18:00:08+00:00",
-   "age_min": 137,
+   "age_min": 167,
    "log": "/root/logs/nws_capture.log",
    "log_last_line": "2026-12-31 18:03:17,870 [INFO] APPEND-ONLY: this snapshot is part of the tape. Never overwrite it.",
    "push": "OK",
@@ -443,7 +443,7 @@
    "last_due_utc": "2026-12-31T09:30:00+00:00",
    "newest_file": "data/results_archive/nfl/schedules_2026_20261231T093007Z.parquet",
    "newest_utc": "2026-12-31T09:30:07+00:00",
-   "age_min": 647,
+   "age_min": 677,
    "log": "/root/logs/nfl_results.log",
    "log_last_line": "wrote /root/mlb-model/data/results_archive/nfl/schedules_2026_20261231T093007Z.parquet (272 rows, 240 completed)",
    "push": "OK",
@@ -461,7 +461,7 @@
    "last_due_utc": "2026-12-31T05:35:00+00:00",
    "newest_file": "/root/private/ledger_backup/picks_20261231T053501Z.jsonl.gz",
    "newest_utc": "2026-12-31T05:35:02.964379+00:00",
-   "age_min": 882,
+   "age_min": 912,
    "log": "/root/logs/picks_backup.log",
    "log_last_line": "backed up picks.jsonl -> picks_20261231T053501Z.jsonl.gz (30 kept)",
    "push": null,
@@ -476,12 +476,12 @@
    "schedule": [
     "2-59/15 * * * *"
    ],
-   "last_due_utc": "2026-12-31T19:47:00+00:00",
+   "last_due_utc": "2026-12-31T20:17:00+00:00",
    "newest_file": "status/pipeline_health.json",
-   "newest_utc": "2026-12-31T20:02:08.607071+00:00",
+   "newest_utc": "2026-12-31T20:32:03.248855+00:00",
    "age_min": 15,
    "log": "/root/logs/pipeline_health.log",
-   "log_last_line": "pipeline_health 2026-12-31T20:02:01.936196+00:00  {'ERRORING': 7, 'SILENT': 4, 'QUIET': 32, 'FIRING': 9, 'OFF': 1}  problems={'ERRORING': 7, 'SILENT': 4}",
+   "log_last_line": "pipeline_health 2026-12-31T20:32:01.484856+00:00  {'ERRORING': 1, 'NO_JOB': 21, 'SILENT': 3, 'QUIET': 8, 'FIRING': 5}  problems={'ERRORING': 1, 'NO_JOB': 21, 'SILENT': 3}",
    "push": "OK",
    "status": "FIRING",
    "note": ""
@@ -494,12 +494,12 @@
    "schedule": [
     "4-59/5 * * * *"
    ],
-   "last_due_utc": "2026-12-31T19:54:00+00:00",
+   "last_due_utc": "2026-12-31T20:24:00+00:00",
    "newest_file": "/var/www/iamnotuncertain/index.html",
-   "newest_utc": "2026-12-31T20:14:14.307561+00:00",
+   "newest_utc": "2026-12-31T20:44:13.099287+00:00",
    "age_min": 3,
    "log": "/root/logs/site_build.log",
-   "log_last_line": "site built 2026-12-31 20:14Z -> /var/www/iamnotuncertain: archive.html, forward.html, health.html, index.html, nba.html, ncaaf.html, nfl.html, nhl.html, signal-nhl_aligned.html, today.html, tracking.h",
+   "log_last_line": "site built 2026-12-31 20:44Z -> /var/www/iamnotuncertain: archive.html, forward.html, health.html, index.html, nba.html, ncaaf.html, nfl.html, nhl.html, signal-nhl_aligned.html, today.html, tracking.h",
    "push": "LOCAL_ONLY",
    "status": "FIRING",
    "note": ""
@@ -593,13 +593,13 @@
  ],
  "vm": {
   "ram_total_mb": 1967,
-  "ram_available_mb": 1420,
+  "ram_available_mb": 1426,
   "swap_used_mb": 108,
   "disk_used_gb": 30.6,
   "disk_total_gb": 50.9
  },
  "push_daemon": {
-  "last_ok_utc": "2026-12-31T20:00:02+00:00",
+  "last_ok_utc": "2026-12-31T20:30:01+00:00",
   "failures_24h": 0
  },
  "credits": null
