@@ -12615,5 +12615,85 @@
     "74d55d760fa01449a948b2394e5f9b75": "anchor_close"
    }
   }
+ },
+ {
+  "file": "ai_opinions_20261231T170403Z.parquet",
+  "sha256": "80aa505f3652c4167b01d9a7fa9e3636cb89b66854121e79c7f1f892b757b659",
+  "logged_utc": "2026-12-31T17:04:03.286493+00:00",
+  "rows": 3,
+  "sport": "ncaaf",
+  "book": "hardrockbet",
+  "reader_model": "ai_reader_v1b/claude-sonnet-5-5",
+  "pilot": false,
+  "window": "event",
+  "games": 1,
+  "no_view_share": 0.667,
+  "revised_rows": 0,
+  "oldest_source_age_min": 27483.9,
+  "first_kickoff_utc": "2027-01-02T17:00:00Z",
+  "reader_sha256": "91944d5fa63a1aa0dbae343415995505b107a20206394c41630d44b344bdc114",
+  "inputs": {
+   "lines_file": "/root/mlb-model/data/odds_archive/ncaaf/line_history/season=2026/snap_20261212T150011Z.parquet",
+   "inputs_digest": "{\"497a309c88d6879588346836f8b74c4f\": \"9c143287f79a46ae\"}",
+   "components": {
+    "497a309c88d6879588346836f8b74c4f": {
+     "pinnacle_h2h": [
+      [
+       "Oklahoma Sooners",
+       0,
+       -186
+      ],
+      [
+       "Wisconsin Badgers",
+       0,
+       166
+      ]
+     ],
+     "pinnacle_spreads": [
+      [
+       "Oklahoma Sooners",
+       -4.0,
+       -104
+      ],
+      [
+       "Wisconsin Badgers",
+       4.0,
+       -112
+      ]
+     ],
+     "pinnacle_totals": [
+      [
+       "Over",
+       37.5,
+       -108
+      ],
+      [
+       "Under",
+       37.5,
+       -108
+      ]
+     ],
+     "news": [
+      "2026-27 Week 13 College Football Playoff, bowl pro",
+      "2027 NFL draft questions, latest intel, risers, CF",
+      "Alabama plummets out of 12-team CFP field, Indiana",
+      "College football Power Rankings: Top 25 changes fo",
+      "Oklahoma Sooners vs. Missouri Tigers: Full Highlig",
+      "Oklahoma promotes Witten to offensive coordinator;",
+      "Oklahoma rallies from a 20-0 first-half deficit to",
+      "Ranking the top 75 college football recruiting cla",
+      "Who's on the College Football Playoff bubble after",
+      "Who's on the College Football Playoff bubble ahead",
+      "Who's on the move? CFP committee's fifth top 25 an",
+      "Wisconsin coach Luke Fickell returning after 4-win",
+      "Wisconsin trounces Minnesota 28-5 to regain posses"
+     ],
+     "kalshi_snap": "snap_20261231T1507Z.parquet"
+    }
+   },
+   "triggers": {
+    "497a309c88d6879588346836f8b74c4f": "anchor_morning"
+   }
+  }
  }
 ]
