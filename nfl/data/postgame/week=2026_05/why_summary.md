@@ -1,6 +1,6 @@
 # WHY Summary — Week 5
 
-Generated: 2026-12-30T12:50:01.240305+00:00
+Generated: 2026-12-31T12:51:53.519668+00:00
 
 
 ## Graded rows
@@ -44,10 +44,10 @@ Generated: 2026-12-30T12:50:01.240305+00:00
 
 ## why_code_auto (losses)
 
-- EFFICIENCY: 252
-- SCRIPT: 236
+- EFFICIENCY: 257
+- SCRIPT: 238
 - ROLE_SHIFT: 189
-- SHARE_OTHER: 103
+- SHARE_OTHER: 96
 - UNDEFINED: 43
 - TURNOVERS: 29
 - NOISE: 23

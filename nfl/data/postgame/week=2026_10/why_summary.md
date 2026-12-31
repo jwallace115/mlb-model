@@ -1,6 +1,6 @@
 # WHY Summary — Week 10
 
-Generated: 2026-12-30T12:50:02.486782+00:00
+Generated: 2026-12-31T12:51:54.346018+00:00
 
 
 ## Graded rows
@@ -37,8 +37,8 @@ Generated: 2026-12-30T12:50:02.486782+00:00
 ## why_code_auto (losses)
 
 - ROLE_SHIFT: 194
-- SCRIPT: 157
-- EFFICIENCY: 146
+- SCRIPT: 156
+- EFFICIENCY: 147
 - UNDEFINED: 58
 - TURNOVERS: 51
 - SHARE_OTHER: 48
@@ -48,9 +48,9 @@ Generated: 2026-12-30T12:50:02.486782+00:00
 
 ## why_code_auto (wins)
 
-- ROLE_SHIFT: 194
+- ROLE_SHIFT: 195
 - SCRIPT: 151
-- EFFICIENCY: 128
+- EFFICIENCY: 127
 - UNDEFINED: 85
 - SHARE_OTHER: 47
 - NOISE: 27
@@ -617,7 +617,7 @@ Generated: 2026-12-30T12:50:02.486782+00:00
 - 791fa240cc7dc71f: prop:rec_yds Tyler Warren A=1.0 L=46.5 |ln|=3.839
 - c8c2ad21f26729ec: prop:rec_yds Tyler Warren A=1.0 L=45.5 |ln|=3.818
 
-### AVAILABILITY / ROLE_SHIFT (388 rows)
+### AVAILABILITY / ROLE_SHIFT (389 rows)
 
 - 48a8ee2b210daaa0: ROLE_SHIFT prop:pass_att J.J. McCarthy
 - 5d1e1bcb92523f0d: ROLE_SHIFT prop:pass_att Jayden Daniels
@@ -761,6 +761,7 @@ Generated: 2026-12-30T12:50:02.486782+00:00
 - c5d97e021510e7c3: ROLE_SHIFT prop:rec_yds Elic Ayomanor
 - 19e52d31e05ce83e: ROLE_SHIFT prop:rec Bhayshul Tuten
 - 0e89b385ba12db11: ROLE_SHIFT prop:rec Brenton Strange
+- 5c4c2283818ed788: ROLE_SHIFT prop:rec Chimere Dike
 - 69072fa35a16a66f: ROLE_SHIFT prop:rec Daniel Bellinger
 - 6ad1b3ecd774e664: ROLE_SHIFT prop:rec Elic Ayomanor
 - c6e0f69d8d3f5148: ROLE_SHIFT prop:rec Wan'Dale Robinson
@@ -1008,4 +1009,4 @@ Generated: 2026-12-30T12:50:02.486782+00:00
 - 2dc1b13c0bdf88d3: ROLE_SHIFT prop:rush_att Omarion Hampton
 - 084e8fbc158526f9: ROLE_SHIFT prop:rec Tre Harris
 
-Total flagged: 882
+Total flagged: 883

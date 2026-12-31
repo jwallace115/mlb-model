@@ -1,6 +1,6 @@
 # WHY Summary — Week 3
 
-Generated: 2026-12-30T12:50:01.094832+00:00
+Generated: 2026-12-31T12:51:53.427125+00:00
 
 
 ## Graded rows
@@ -62,8 +62,8 @@ Generated: 2026-12-30T12:50:01.094832+00:00
 
 ## why_code_auto (wins)
 
-- EFFICIENCY: 114
-- SHARE_OTHER: 100
+- EFFICIENCY: 115
+- SHARE_OTHER: 99
 - SCRIPT: 94
 - UNDEFINED: 65
 - ROLE_SHIFT: 56

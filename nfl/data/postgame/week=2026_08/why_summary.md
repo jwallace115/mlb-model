@@ -1,6 +1,6 @@
 # WHY Summary — Week 8
 
-Generated: 2026-12-30T12:50:02.093692+00:00
+Generated: 2026-12-31T12:51:54.039063+00:00
 
 
 ## Graded rows
@@ -41,9 +41,9 @@ Generated: 2026-12-30T12:50:02.093692+00:00
 
 ## why_code_auto (losses)
 
-- ROLE_SHIFT: 174
+- ROLE_SHIFT: 176
 - SCRIPT: 168
-- EFFICIENCY: 148
+- EFFICIENCY: 146
 - UNDEFINED: 38
 - NOISE: 28
 - TURNOVERS: 25
@@ -614,7 +614,7 @@ Generated: 2026-12-30T12:50:02.093692+00:00
 - 87b3e77ef3d9b968: prop:rec Chris Godwin A=0.0 L=4.5 |ln|=6.109
 - cf11bb311539f082: prop:rec Chris Godwin A=0.0 L=4.5 |ln|=6.109
 
-### AVAILABILITY / ROLE_SHIFT (376 rows)
+### AVAILABILITY / ROLE_SHIFT (378 rows)
 
 - 8b1d28c49a2645dc: ROLE_SHIFT prop:pass_att Daniel Jones
 - 4b4d2d5a98bbcb42: ROLE_SHIFT prop:pass_att Jacoby Brissett
@@ -669,6 +669,7 @@ Generated: 2026-12-30T12:50:02.093692+00:00
 - af40e39b06dc3320: ROLE_SHIFT prop:pass_att Lamar Jackson
 - f11662eb1728f71d: ROLE_SHIFT prop:rec_yds Dallas Goedert
 - 1cd9f2cab3cec0ba: ROLE_SHIFT prop:rec Makai Lemon
+- f108028153b81363: ROLE_SHIFT prop:rec_yds Chris Bell
 - 4b27126d9328d91a: ROLE_SHIFT prop:rec_yds Malik Washington
 - f01f27b63ba7c6a8: ROLE_SHIFT prop:rec Efton Chism III
 - e34a908c22aaea9b: ROLE_SHIFT prop:rec Malik Washington
@@ -851,6 +852,7 @@ Generated: 2026-12-30T12:50:02.093692+00:00
 - 95905d342a542c0a: ROLE_SHIFT prop:rush_att Rhamondre Stevenson
 - c940c6ab46bcd8d2: ROLE_SHIFT prop:rush_att Bo Nix
 - d7ba4b5a67440047: ROLE_SHIFT prop:rush_att Jonah Coleman
+- e8f9d0e88f0c0b96: ROLE_SHIFT prop:rec_yds Chris Bell
 - 544edf36744878d7: ROLE_SHIFT prop:rec_yds Efton Chism III
 - 434b07ca5b549a1c: ROLE_SHIFT prop:rec_yds Malik Washington
 - 7fb9f679c7203284: ROLE_SHIFT prop:rec Efton Chism III
@@ -993,4 +995,4 @@ Generated: 2026-12-30T12:50:02.093692+00:00
 - bce01e908b56316b: ROLE_SHIFT prop:rush_att D'Andre Swift
 - 5863da208c121867: ROLE_SHIFT prop:rush_att D'Andre Swift
 
-Total flagged: 859
+Total flagged: 861
