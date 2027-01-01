@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T01:47:01.370019+00:00",
+ "generated_utc": "2027-01-01T02:17:01.604037+00:00",
  "counts": {
   "ERRORING": 1,
   "NO_JOB": 21,
@@ -19,7 +19,7 @@
    "last_due_utc": "2026-12-31T09:00:00+00:00",
    "newest_file": "data/depth_archive/nfl/season=2026/nflverse_depth_delta_20261231T0901Z.parquet",
    "newest_utc": "2026-12-31T09:01:00+00:00",
-   "age_min": 1006,
+   "age_min": 1036,
    "log": "/root/mlb-model/logs/nflverse_refresh.log",
    "log_last_line": "depth delta: delta rows=4953 max_dt=2026-12-31T07:01:28+00:00 sha=258b9777c018",
    "push": "OK",
@@ -61,10 +61,10 @@
    "schedule": [
     "every 15 min"
    ],
-   "last_due_utc": "2027-01-01T00:32:01.370019+00:00",
+   "last_due_utc": "2027-01-01T01:02:01.604037+00:00",
    "newest_file": "data/injury_archive/nba/season=2026/espn/injuries_20261105T224505Z.json.gz",
    "newest_utc": "2026-11-05T22:45:05+00:00",
-   "age_min": 80822,
+   "age_min": 80852,
    "log": null,
    "log_last_line": null,
    "push": "OK",
@@ -88,10 +88,10 @@
    "schedule": [
     "every 1440 min"
    ],
-   "last_due_utc": "2026-12-31T21:47:01.370019+00:00",
+   "last_due_utc": "2026-12-31T22:17:01.604037+00:00",
    "newest_file": "nba_results.json",
    "newest_utc": "2026-11-05T22:03:11.076077+00:00",
-   "age_min": 80864,
+   "age_min": 80894,
    "log": null,
    "log_last_line": null,
    "push": "OK",
@@ -146,7 +146,7 @@
    "last_due_utc": "2027-01-01T00:30:00+00:00",
    "newest_file": "data/injury_archive/nfl/season=2026/injuries_20261202T1230Z.json.gz",
    "newest_utc": "2026-12-02T12:30:00+00:00",
-   "age_min": 42557,
+   "age_min": 42587,
    "log": "/root/mlb-model/logs/espn_nfl_status.log",
    "log_last_line": "HALT: injuries endpoint HTTP 403",
    "push": "OK",
@@ -278,7 +278,7 @@
    "schedule": [
     "45 * * * *"
    ],
-   "last_due_utc": "2027-01-01T00:45:00+00:00",
+   "last_due_utc": "2027-01-01T01:45:00+00:00",
    "newest_file": null,
    "newest_utc": null,
    "age_min": null,
@@ -389,7 +389,7 @@
    "last_due_utc": "2027-01-01T00:20:00+00:00",
    "newest_file": "data/news_archive/ncaaf/season=2026/news_20261202T1220Z.json.gz",
    "newest_utc": "2026-12-02T12:20:00+00:00",
-   "age_min": 42567,
+   "age_min": 42597,
    "log": "/root/mlb-model/logs/espn_ncaaf_news.log",
    "log_last_line": "HALT: 146/146 teams failed (100% > 5%) \u2014 writing nothing",
    "push": "OK",
@@ -407,7 +407,7 @@
    "last_due_utc": "2027-01-01T00:10:00+00:00",
    "newest_file": "data/news_archive/nfl/season=2026/news_20261202T1210Z.json.gz",
    "newest_utc": "2026-12-02T12:10:00+00:00",
-   "age_min": 42577,
+   "age_min": 42607,
    "log": "/root/mlb-model/logs/espn_nfl_news.log",
    "log_last_line": "HALT: 32/32 teams failed (100% > 5%) \u2014 writing nothing",
    "push": "OK",
@@ -425,7 +425,7 @@
    "last_due_utc": "2027-01-01T00:00:00+00:00",
    "newest_file": "data/weather_archive/nws/forecasts/season=2026/snap_20270101T000005Z.parquet",
    "newest_utc": "2027-01-01T00:00:05+00:00",
-   "age_min": 107,
+   "age_min": 137,
    "log": "/root/logs/nws_capture.log",
    "log_last_line": "2027-01-01 00:03:43,120 [INFO] APPEND-ONLY: this snapshot is part of the tape. Never overwrite it.",
    "push": "OK",
@@ -443,7 +443,7 @@
    "last_due_utc": "2026-12-31T09:30:00+00:00",
    "newest_file": "data/results_archive/nfl/schedules_2026_20261231T093007Z.parquet",
    "newest_utc": "2026-12-31T09:30:07+00:00",
-   "age_min": 977,
+   "age_min": 1007,
    "log": "/root/logs/nfl_results.log",
    "log_last_line": "wrote /root/mlb-model/data/results_archive/nfl/schedules_2026_20261231T093007Z.parquet (272 rows, 240 completed)",
    "push": "OK",
@@ -461,7 +461,7 @@
    "last_due_utc": "2026-12-31T05:35:00+00:00",
    "newest_file": "/root/private/ledger_backup/picks_20261231T053501Z.jsonl.gz",
    "newest_utc": "2026-12-31T05:35:02.964379+00:00",
-   "age_min": 1212,
+   "age_min": 1242,
    "log": "/root/logs/picks_backup.log",
    "log_last_line": "backed up picks.jsonl -> picks_20261231T053501Z.jsonl.gz (30 kept)",
    "push": null,
@@ -476,12 +476,12 @@
    "schedule": [
     "2-59/15 * * * *"
    ],
-   "last_due_utc": "2027-01-01T01:17:00+00:00",
+   "last_due_utc": "2027-01-01T01:47:00+00:00",
    "newest_file": "status/pipeline_health.json",
-   "newest_utc": "2027-01-01T01:32:03.226639+00:00",
+   "newest_utc": "2027-01-01T02:02:03.658440+00:00",
    "age_min": 15,
    "log": "/root/logs/pipeline_health.log",
-   "log_last_line": "pipeline_health 2027-01-01T01:32:01.365567+00:00  {'ERRORING': 1, 'NO_JOB': 21, 'SILENT': 3, 'QUIET': 8, 'FIRING': 5}  problems={'ERRORING': 1, 'NO_JOB': 21, 'SILENT': 3}",
+   "log_last_line": "pipeline_health 2027-01-01T02:02:01.902357+00:00  {'ERRORING': 1, 'NO_JOB': 21, 'SILENT': 3, 'QUIET': 8, 'FIRING': 5}  problems={'ERRORING': 1, 'NO_JOB': 21, 'SILENT': 3}",
    "push": "OK",
    "status": "FIRING",
    "note": ""
@@ -494,12 +494,12 @@
    "schedule": [
     "4-59/5 * * * *"
    ],
-   "last_due_utc": "2027-01-01T01:24:00+00:00",
+   "last_due_utc": "2027-01-01T01:54:00+00:00",
    "newest_file": "/var/www/iamnotuncertain/index.html",
-   "newest_utc": "2027-01-01T01:44:14.365175+00:00",
+   "newest_utc": "2027-01-01T02:14:13.331043+00:00",
    "age_min": 3,
    "log": "/root/logs/site_build.log",
-   "log_last_line": "site built 2027-01-01 01:44Z -> /var/www/iamnotuncertain: archive.html, forward.html, health.html, index.html, nba.html, ncaaf.html, nfl.html, nhl.html, signal-nhl_aligned.html, today.html, tracking.h",
+   "log_last_line": "site built 2027-01-01 02:14Z -> /var/www/iamnotuncertain: archive.html, forward.html, health.html, index.html, nba.html, ncaaf.html, nfl.html, nhl.html, signal-nhl_aligned.html, today.html, tracking.h",
    "push": "LOCAL_ONLY",
    "status": "FIRING",
    "note": ""
@@ -593,13 +593,13 @@
  ],
  "vm": {
   "ram_total_mb": 1967,
-  "ram_available_mb": 1522,
+  "ram_available_mb": 1527,
   "swap_used_mb": 104,
   "disk_used_gb": 30.4,
   "disk_total_gb": 50.9
  },
  "push_daemon": {
-  "last_ok_utc": "2027-01-01T01:30:01+00:00",
+  "last_ok_utc": "2027-01-01T02:00:01+00:00",
   "failures_24h": 0
  },
  "credits": null
